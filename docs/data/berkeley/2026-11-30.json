@@ -1,7 +1,7 @@
 {
   "school": "berkeley",
   "date": "2026-11-30",
-  "scraped_at": "2026-11-29T21:22:05+00:00",
+  "scraped_at": "2026-11-30T04:14:22+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -15261,145 +15261,6 @@
               "source_id": "1023"
             },
             {
-              "name": "Brown Rice",
-              "station": "Center Plate",
-              "station_type": "main",
-              "dish_key": "berkeley:brown-rice",
-              "nutrition": {
-                "kcal": 149.7,
-                "protein_g": 3.1,
-                "carbs_g": 31.1,
-                "fat_g": 1.3,
-                "fiber_g": 1.5,
-                "sugar_g": 0.3,
-                "sodium_mg": 2.0,
-                "serving": "4 oz",
-                "sat_fat_g": 0.2,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 3.7,
-                "iron_mg": 0.5,
-                "potassium_mg": 102.1,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.0,
-              "source_id": "1034"
-            },
-            {
-              "name": "Jasmine Rice",
-              "station": "Center Plate",
-              "station_type": "main",
-              "dish_key": "berkeley:jasmine-rice",
-              "nutrition": {
-                "kcal": 125.7,
-                "protein_g": 2.8,
-                "carbs_g": 27.9,
-                "fat_g": 0.0,
-                "fiber_g": 0.7,
-                "sugar_g": 0.0,
-                "sodium_mg": 0.0,
-                "serving": "3.2 oz",
-                "sat_fat_g": 0.0,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 0.0,
-                "iron_mg": 0.0,
-                "potassium_mg": 17.4,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.1,
-              "source_id": "672"
-            },
-            {
-              "name": "Shakshuka",
-              "station": "Breakfast Special",
-              "station_type": "main",
-              "dish_key": "berkeley:shakshuka",
-              "nutrition": {
-                "kcal": 492.5,
-                "protein_g": 28.1,
-                "carbs_g": 37.9,
-                "fat_g": 25.3,
-                "fiber_g": 9.5,
-                "sugar_g": 13.6,
-                "sodium_mg": 1232.0,
-                "serving": "14 oz",
-                "sat_fat_g": 8.2,
-                "cholesterol_mg": 596.4,
-                "calcium_mg": 212.9,
-                "iron_mg": 4.6,
-                "potassium_mg": 1397.0,
-                "vitamin_c_mg": 82.3,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 99.7
-              },
-              "allergens": [
-                "milk",
-                "egg"
-              ],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "high_protein",
-                "vegetarian"
-              ],
-              "carbon_kg": 0.9,
-              "source_id": "2152"
-            },
-            {
-              "name": "Spicy Vegan Shakshuka",
-              "station": "Breakfast Special",
-              "station_type": "main",
-              "dish_key": "berkeley:spicy-vegan-shakshuka",
-              "nutrition": {
-                "kcal": 277.5,
-                "protein_g": 13.2,
-                "carbs_g": 32.4,
-                "fat_g": 11.4,
-                "fiber_g": 9.0,
-                "sugar_g": 12.7,
-                "sodium_mg": 1240.5,
-                "serving": "12 oz",
-                "sat_fat_g": 0.6,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 19.0,
-                "iron_mg": 3.2,
-                "potassium_mg": 1344.2,
-                "vitamin_c_mg": 47.4,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 39.4
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.3,
-              "source_id": "2705"
-            },
-            {
               "name": "Pancakes",
               "station": "Griddle/Grill",
               "station_type": "main",
@@ -15534,6 +15395,72 @@
               "tags": [],
               "carbon_kg": 0.1,
               "source_id": "590"
+            },
+            {
+              "name": "Brown Rice",
+              "station": "Hot Cereal/Grains",
+              "station_type": "bar",
+              "dish_key": "berkeley:brown-rice",
+              "nutrition": {
+                "kcal": 149.7,
+                "protein_g": 3.1,
+                "carbs_g": 31.1,
+                "fat_g": 1.3,
+                "fiber_g": 1.5,
+                "sugar_g": 0.3,
+                "sodium_mg": 2.0,
+                "serving": "4 oz",
+                "sat_fat_g": 0.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 3.7,
+                "iron_mg": 0.5,
+                "potassium_mg": 102.1,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1034"
+            },
+            {
+              "name": "Jasmine Rice",
+              "station": "Hot Cereal/Grains",
+              "station_type": "bar",
+              "dish_key": "berkeley:jasmine-rice",
+              "nutrition": {
+                "kcal": 125.7,
+                "protein_g": 2.8,
+                "carbs_g": 27.9,
+                "fat_g": 0.0,
+                "fiber_g": 0.7,
+                "sugar_g": 0.0,
+                "sodium_mg": 0.0,
+                "serving": "3.2 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 0.0,
+                "potassium_mg": 17.4,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "672"
             },
             {
               "name": "Chive Cream Cheese",

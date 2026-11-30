@@ -1,7 +1,7 @@
 {
   "school": "ucd",
   "date": "2026-11-29",
-  "scraped_at": "2026-11-29T21:22:22+00:00",
+  "scraped_at": "2026-11-30T04:14:39+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -54,45 +54,6 @@
               "source_id": ""
             },
             {
-              "name": "Seasoned Waffle Fries",
-              "station": "Red Zone",
-              "station_type": "main",
-              "dish_key": "ucd:seasoned-waffle-fries",
-              "nutrition": {
-                "kcal": 299.7,
-                "protein_g": 2.7,
-                "carbs_g": 31.1,
-                "fat_g": 18.1,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "4.4 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "wheat",
-                "gluten"
-              ],
-              "diets": [
-                "vegan",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
               "name": "Grass-Fed Cheeseburger",
               "station": "Red Zone",
               "station_type": "main",
@@ -127,6 +88,43 @@
               ],
               "tags": [
                 "high_protein"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Shoestring Potatoes",
+              "station": "Red Zone",
+              "station_type": "main",
+              "dish_key": "ucd:shoestring-potatoes",
+              "nutrition": {
+                "kcal": 286.1,
+                "protein_g": 2.7,
+                "carbs_g": 31.1,
+                "fat_g": 17.4,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "4 oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy"
+              ],
+              "diets": [
+                "vegan",
+                "halal"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
               ],
               "carbon_kg": null,
               "source_id": ""
@@ -168,55 +166,19 @@
               "source_id": ""
             },
             {
-              "name": "Hawaiian Pizza",
+              "name": "Cheese Pizza",
               "station": "Yellow Zone",
               "station_type": "main",
-              "dish_key": "ucd:hawaiian-pizza",
+              "dish_key": "ucd:cheese-pizza",
               "nutrition": {
-                "kcal": 202.3,
-                "protein_g": 8.5,
-                "carbs_g": 29.4,
-                "fat_g": 5.8,
+                "kcal": 201.7,
+                "protein_g": 8.6,
+                "carbs_g": 28.1,
+                "fat_g": 6.3,
                 "fiber_g": null,
-                "sugar_g": 2.3,
+                "sugar_g": 1.2,
                 "sodium_mg": null,
-                "serving": "3.7 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "soy",
-                "wheat",
-                "gluten"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "California Veggie Phesto Pizza",
-              "station": "Yellow Zone",
-              "station_type": "main",
-              "dish_key": "ucd:california-veggie-phesto-pizza",
-              "nutrition": {
-                "kcal": 242.8,
-                "protein_g": 8.9,
-                "carbs_g": 28.9,
-                "fat_g": 10.6,
-                "fiber_g": null,
-                "sugar_g": 1.3,
-                "sodium_mg": null,
-                "serving": "3.5 oz",
+                "serving": "3.2 oz",
                 "sat_fat_g": null,
                 "cholesterol_mg": null,
                 "calcium_mg": null,
@@ -239,6 +201,43 @@
               "tags": [
                 "lighter",
                 "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Sausage and Onion Pizza",
+              "station": "Yellow Zone",
+              "station_type": "main",
+              "dish_key": "ucd:sausage-and-onion-pizza",
+              "nutrition": {
+                "kcal": 223.4,
+                "protein_g": 10.3,
+                "carbs_g": 28.4,
+                "fat_g": 7.7,
+                "fiber_g": null,
+                "sugar_g": 1.4,
+                "sodium_mg": null,
+                "serving": "3.71 oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk",
+                "soy",
+                "wheat",
+                "gluten",
+                "alcohol"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
               ],
               "carbon_kg": null,
               "source_id": ""
@@ -320,297 +319,6 @@
               "source_id": ""
             },
             {
-              "name": "Tuna Salad",
-              "station": "Green Zone",
-              "station_type": "main",
-              "dish_key": "ucd:tuna-salad",
-              "nutrition": {
-                "kcal": 264.5,
-                "protein_g": 20.8,
-                "carbs_g": 1.6,
-                "fat_g": 19.7,
-                "fiber_g": null,
-                "sugar_g": 0.9,
-                "sodium_mg": null,
-                "serving": "100 g",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "egg",
-                "soy",
-                "fish"
-              ],
-              "diets": [
-                "halal"
-              ],
-              "tags": [
-                "high_protein",
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Traditional Hummus",
-              "station": "Green Zone",
-              "station_type": "main",
-              "dish_key": "ucd:traditional-hummus",
-              "nutrition": {
-                "kcal": 250.0,
-                "protein_g": 7.1,
-                "carbs_g": 17.9,
-                "fat_g": 16.1,
-                "fiber_g": null,
-                "sugar_g": 3.6,
-                "sodium_mg": null,
-                "serving": "100 g",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "sesame"
-              ],
-              "diets": [
-                "vegan",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Smoked Cheddar & Bacon Potato Salad",
-              "station": "Green Zone",
-              "station_type": "main",
-              "dish_key": "ucd:smoked-cheddar-bacon-potato-salad",
-              "nutrition": {
-                "kcal": 207.0,
-                "protein_g": null,
-                "carbs_g": 12.9,
-                "fat_g": 15.7,
-                "fiber_g": null,
-                "sugar_g": 1.4,
-                "sodium_mg": null,
-                "serving": "100 g",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "egg",
-                "soy"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Cowboy Macaroni Salad",
-              "station": "Green Zone",
-              "station_type": "main",
-              "dish_key": "ucd:cowboy-macaroni-salad",
-              "nutrition": {
-                "kcal": 171.0,
-                "protein_g": 3.6,
-                "carbs_g": 21.4,
-                "fat_g": 7.9,
-                "fiber_g": null,
-                "sugar_g": 2.1,
-                "sodium_mg": null,
-                "serving": "100 g",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "egg",
-                "soy",
-                "wheat",
-                "gluten"
-              ],
-              "diets": [
-                "vegetarian",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Tuscan Mushroom Bean Soup",
-              "station": "Green Zone",
-              "station_type": "main",
-              "dish_key": "ucd:tuscan-mushroom-bean-soup",
-              "nutrition": {
-                "kcal": 44.0,
-                "protein_g": 1.8,
-                "carbs_g": 8.4,
-                "fat_g": 0.4,
-                "fiber_g": null,
-                "sugar_g": 0.9,
-                "sodium_mg": null,
-                "serving": "100 g",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "wheat",
-                "gluten",
-                "alcohol"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Mexican Chicken Tortilla Soup",
-              "station": "Green Zone",
-              "station_type": "main",
-              "dish_key": "ucd:mexican-chicken-tortilla-soup",
-              "nutrition": {
-                "kcal": 49.0,
-                "protein_g": 4.5,
-                "carbs_g": 5.7,
-                "fat_g": 1.0,
-                "fiber_g": null,
-                "sugar_g": 1.6,
-                "sodium_mg": null,
-                "serving": "100 g",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Sautéed Yellow Squash",
-              "station": "Purple Zone",
-              "station_type": "main",
-              "dish_key": "ucd:saut-ed-yellow-squash",
-              "nutrition": {
-                "kcal": 21.1,
-                "protein_g": 1.1,
-                "carbs_g": 4.4,
-                "fat_g": 0.3,
-                "fiber_g": null,
-                "sugar_g": 3.3,
-                "sodium_mg": null,
-                "serving": "4.02 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Sautéed Garlic Green Beans",
-              "station": "Purple Zone",
-              "station_type": "main",
-              "dish_key": "ucd:saut-ed-garlic-green-beans",
-              "nutrition": {
-                "kcal": 337.1,
-                "protein_g": 17.1,
-                "carbs_g": 58.6,
-                "fat_g": 4.6,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "3.2 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
               "name": "Chicken Burrito Bowl",
               "station": "Purple Zone",
               "station_type": "main",
@@ -643,19 +351,19 @@
               "source_id": ""
             },
             {
-              "name": "Tiramisu",
-              "station": "Pink Zone",
+              "name": "Assorted Vegetables",
+              "station": "Purple Zone",
               "station_type": "main",
-              "dish_key": "ucd:tiramisu",
+              "dish_key": "ucd:assorted-vegetables",
               "nutrition": {
-                "kcal": 141.8,
-                "protein_g": 1.7,
-                "carbs_g": 17.1,
-                "fat_g": 7.1,
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
                 "fiber_g": null,
-                "sugar_g": 13.3,
+                "sugar_g": null,
                 "sodium_mg": null,
-                "serving": "1.56 oz",
+                "serving": "3.2 oz",
                 "sat_fat_g": null,
                 "cholesterol_mg": null,
                 "calcium_mg": null,
@@ -665,217 +373,12 @@
                 "vitamin_d_iu": null,
                 "vitamin_a_iu": null
               },
-              "allergens": [
-                "milk",
-                "egg",
-                "wheat",
-                "gluten",
-                "alcohol"
-              ],
+              "allergens": [],
               "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Orange Cake",
-              "station": "Pink Zone",
-              "station_type": "main",
-              "dish_key": "ucd:orange-cake",
-              "nutrition": {
-                "kcal": 299.0,
-                "protein_g": 4.0,
-                "carbs_g": 50.8,
-                "fat_g": 9.0,
-                "fiber_g": null,
-                "sugar_g": 32.9,
-                "sodium_mg": null,
-                "serving": "3.13 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "egg",
-                "soy",
-                "wheat",
-                "gluten"
-              ],
-              "diets": [
-                "vegetarian",
+                "vegan",
                 "halal"
               ],
               "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Double Chocolate Chip Mint Condition Cookie",
-              "station": "Pink Zone",
-              "station_type": "main",
-              "dish_key": "ucd:double-chocolate-chip-mint-condition-cookie",
-              "nutrition": {
-                "kcal": 242.7,
-                "protein_g": 3.0,
-                "carbs_g": 33.8,
-                "fat_g": 11.9,
-                "fiber_g": null,
-                "sugar_g": 20.9,
-                "sodium_mg": null,
-                "serving": "2 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "egg",
-                "wheat",
-                "gluten",
-                "alcohol"
-              ],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Macadamias and White Chocolate Chips Cookie",
-              "station": "Pink Zone",
-              "station_type": "main",
-              "dish_key": "ucd:macadamias-and-white-chocolate-chips-cookie",
-              "nutrition": {
-                "kcal": 241.5,
-                "protein_g": 3.0,
-                "carbs_g": 30.8,
-                "fat_g": 11.9,
-                "fiber_g": null,
-                "sugar_g": 18.9,
-                "sodium_mg": null,
-                "serving": "2 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "egg",
-                "tree_nuts",
-                "wheat",
-                "gluten",
-                "alcohol"
-              ],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Chocolate Chip Cookie",
-              "station": "Pink Zone",
-              "station_type": "main",
-              "dish_key": "ucd:chocolate-chip-cookie",
-              "nutrition": {
-                "kcal": 188.8,
-                "protein_g": 2.3,
-                "carbs_g": 37.8,
-                "fat_g": 10.9,
-                "fiber_g": null,
-                "sugar_g": 24.9,
-                "sodium_mg": null,
-                "serving": "2 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "wheat",
-                "gluten",
-                "alcohol"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Lemon Drop Cookie",
-              "station": "Pink Zone",
-              "station_type": "main",
-              "dish_key": "ucd:lemon-drop-cookie",
-              "nutrition": {
-                "kcal": 155.9,
-                "protein_g": 2.0,
-                "carbs_g": 36.8,
-                "fat_g": 9.9,
-                "fiber_g": null,
-                "sugar_g": 20.9,
-                "sodium_mg": null,
-                "serving": "2 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "wheat",
-                "gluten",
-                "alcohol"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
                 "vegan"
               ],
               "carbon_kg": null,
