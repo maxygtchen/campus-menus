@@ -1,7 +1,7 @@
 {
   "school": "uci",
   "date": "2026-12-01",
-  "scraped_at": "2026-11-30T04:15:18+00:00",
+  "scraped_at": "2026-12-01T03:58:20+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -1625,40 +1625,6 @@
               "source_id": "1923_101628_L248459_1_482650"
             },
             {
-              "name": "Texas Toast",
-              "station": "Noodle Bar",
-              "station_type": "main",
-              "dish_key": "uci:texas-toast",
-              "nutrition": {
-                "kcal": 120.0,
-                "protein_g": 3.0,
-                "carbs_g": 16.0,
-                "fat_g": 4.5,
-                "fiber_g": 2.0,
-                "sugar_g": 1.0,
-                "sodium_mg": 115.0,
-                "serving": "1 slice",
-                "sat_fat_g": 1.0,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 10.0,
-                "iron_mg": 1.0,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1923_101628_M20056_1_19113"
-            },
-            {
               "name": "Chicken Pesto Pizza - UCI",
               "station": "Oven",
               "station_type": "main",
@@ -2115,6 +2081,40 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "1923_101628_M33187_1_16363"
+            },
+            {
+              "name": "Texas Toast",
+              "station": "Noodle Bar",
+              "station_type": "main",
+              "dish_key": "uci:texas-toast",
+              "nutrition": {
+                "kcal": 120.0,
+                "protein_g": 3.0,
+                "carbs_g": 16.0,
+                "fat_g": 4.5,
+                "fiber_g": 2.0,
+                "sugar_g": 1.0,
+                "sodium_mg": 115.0,
+                "serving": "1 slice",
+                "sat_fat_g": 1.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 10.0,
+                "iron_mg": 1.0,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M20056_1_19113"
             }
           ]
         },
@@ -2832,6 +2832,40 @@
               "source_id": "1821_122168_M40391_1_28974"
             },
             {
+              "name": "Margherita Pizza",
+              "station": "Hearth",
+              "station_type": "main",
+              "dish_key": "uci:margherita-pizza",
+              "nutrition": {
+                "kcal": 340.6,
+                "protein_g": 14.5,
+                "carbs_g": 45.3,
+                "fat_g": 11.5,
+                "fiber_g": 2.0,
+                "sugar_g": 3.2,
+                "sodium_mg": 746.7,
+                "serving": "N/A cut",
+                "sat_fat_g": 6.7,
+                "cholesterol_mg": 25.5,
+                "calcium_mg": 186.0,
+                "iron_mg": 2.9,
+                "potassium_mg": null,
+                "vitamin_c_mg": 9.6,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 64.9
+              },
+              "allergens": [
+                "milk",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M40410_1_41179"
+            },
+            {
               "name": "Pepperoni Pizza",
               "station": "Hearth",
               "station_type": "main",
@@ -3040,37 +3074,35 @@
               "source_id": "1821_122168_M8295_1_10195"
             },
             {
-              "name": "Grilled Cheese Sandwich",
+              "name": "Classic Grilled Cheese",
               "station": "Ember",
               "station_type": "main",
-              "dish_key": "uci:grilled-cheese-sandwich",
+              "dish_key": "uci:classic-grilled-cheese",
               "nutrition": {
-                "kcal": 445.4,
-                "protein_g": 8.7,
-                "carbs_g": 44.7,
-                "fat_g": 25.7,
-                "fiber_g": 2.0,
-                "sugar_g": 4.8,
-                "sodium_mg": 712.8,
+                "kcal": 326.8,
+                "protein_g": 10.0,
+                "carbs_g": 27.0,
+                "fat_g": 20.1,
+                "fiber_g": 0.2,
+                "sugar_g": 3.0,
+                "sodium_mg": 475.4,
                 "serving": "1 each",
-                "sat_fat_g": 10.7,
-                "cholesterol_mg": 19.0,
-                "calcium_mg": 267.7,
-                "iron_mg": 0.5,
+                "sat_fat_g": 10.6,
+                "cholesterol_mg": 18.9,
+                "calcium_mg": 219.6,
+                "iron_mg": 1.4,
                 "potassium_mg": null,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": null,
                 "vitamin_a_iu": 223.0
               },
-              "allergens": [
-                "milk",
-                "egg",
-                "soy"
-              ],
+              "allergens": [],
               "diets": [],
-              "tags": [],
+              "tags": [
+                "lighter"
+              ],
               "carbon_kg": null,
-              "source_id": "1821_122168_M35712_1_4725"
+              "source_id": "1821_122168_M7941_1_36678"
             },
             {
               "name": "Crispy Homestyle French Fries",
@@ -3664,6 +3696,40 @@
               "source_id": "1821_122168_M40391_1_28974"
             },
             {
+              "name": "Margherita Pizza",
+              "station": "Hearth",
+              "station_type": "main",
+              "dish_key": "uci:margherita-pizza",
+              "nutrition": {
+                "kcal": 340.6,
+                "protein_g": 14.5,
+                "carbs_g": 45.3,
+                "fat_g": 11.5,
+                "fiber_g": 2.0,
+                "sugar_g": 3.2,
+                "sodium_mg": 746.7,
+                "serving": "N/A cut",
+                "sat_fat_g": 6.7,
+                "cholesterol_mg": 25.5,
+                "calcium_mg": 186.0,
+                "iron_mg": 2.9,
+                "potassium_mg": null,
+                "vitamin_c_mg": 9.6,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 64.9
+              },
+              "allergens": [
+                "milk",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M40410_1_41179"
+            },
+            {
               "name": "Pepperoni Pizza",
               "station": "Hearth",
               "station_type": "main",
@@ -3872,37 +3938,35 @@
               "source_id": "1821_122168_M8295_1_10195"
             },
             {
-              "name": "Grilled Cheese Sandwich",
+              "name": "Classic Grilled Cheese",
               "station": "Ember",
               "station_type": "main",
-              "dish_key": "uci:grilled-cheese-sandwich",
+              "dish_key": "uci:classic-grilled-cheese",
               "nutrition": {
-                "kcal": 445.4,
-                "protein_g": 8.7,
-                "carbs_g": 44.7,
-                "fat_g": 25.7,
-                "fiber_g": 2.0,
-                "sugar_g": 4.8,
-                "sodium_mg": 712.8,
+                "kcal": 326.8,
+                "protein_g": 10.0,
+                "carbs_g": 27.0,
+                "fat_g": 20.1,
+                "fiber_g": 0.2,
+                "sugar_g": 3.0,
+                "sodium_mg": 475.4,
                 "serving": "1 each",
-                "sat_fat_g": 10.7,
-                "cholesterol_mg": 19.0,
-                "calcium_mg": 267.7,
-                "iron_mg": 0.5,
+                "sat_fat_g": 10.6,
+                "cholesterol_mg": 18.9,
+                "calcium_mg": 219.6,
+                "iron_mg": 1.4,
                 "potassium_mg": null,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": null,
                 "vitamin_a_iu": 223.0
               },
-              "allergens": [
-                "milk",
-                "egg",
-                "soy"
-              ],
+              "allergens": [],
               "diets": [],
-              "tags": [],
+              "tags": [
+                "lighter"
+              ],
               "carbon_kg": null,
-              "source_id": "1821_122168_M35712_1_4725"
+              "source_id": "1821_122168_M7941_1_36678"
             },
             {
               "name": "Crispy Homestyle French Fries",
@@ -4562,6 +4626,40 @@
               "source_id": "1821_122168_M40391_1_28974"
             },
             {
+              "name": "Margherita Pizza",
+              "station": "Hearth",
+              "station_type": "main",
+              "dish_key": "uci:margherita-pizza",
+              "nutrition": {
+                "kcal": 340.6,
+                "protein_g": 14.5,
+                "carbs_g": 45.3,
+                "fat_g": 11.5,
+                "fiber_g": 2.0,
+                "sugar_g": 3.2,
+                "sodium_mg": 746.7,
+                "serving": "N/A cut",
+                "sat_fat_g": 6.7,
+                "cholesterol_mg": 25.5,
+                "calcium_mg": 186.0,
+                "iron_mg": 2.9,
+                "potassium_mg": null,
+                "vitamin_c_mg": 9.6,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 64.9
+              },
+              "allergens": [
+                "milk",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M40410_1_41179"
+            },
+            {
               "name": "Pepperoni Pizza",
               "station": "Hearth",
               "station_type": "main",
@@ -4770,37 +4868,35 @@
               "source_id": "1821_122168_M8295_1_10195"
             },
             {
-              "name": "Grilled Cheese Sandwich",
+              "name": "Classic Grilled Cheese",
               "station": "Ember",
               "station_type": "main",
-              "dish_key": "uci:grilled-cheese-sandwich",
+              "dish_key": "uci:classic-grilled-cheese",
               "nutrition": {
-                "kcal": 445.4,
-                "protein_g": 8.7,
-                "carbs_g": 44.7,
-                "fat_g": 25.7,
-                "fiber_g": 2.0,
-                "sugar_g": 4.8,
-                "sodium_mg": 712.8,
+                "kcal": 326.8,
+                "protein_g": 10.0,
+                "carbs_g": 27.0,
+                "fat_g": 20.1,
+                "fiber_g": 0.2,
+                "sugar_g": 3.0,
+                "sodium_mg": 475.4,
                 "serving": "1 each",
-                "sat_fat_g": 10.7,
-                "cholesterol_mg": 19.0,
-                "calcium_mg": 267.7,
-                "iron_mg": 0.5,
+                "sat_fat_g": 10.6,
+                "cholesterol_mg": 18.9,
+                "calcium_mg": 219.6,
+                "iron_mg": 1.4,
                 "potassium_mg": null,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": null,
                 "vitamin_a_iu": 223.0
               },
-              "allergens": [
-                "milk",
-                "egg",
-                "soy"
-              ],
+              "allergens": [],
               "diets": [],
-              "tags": [],
+              "tags": [
+                "lighter"
+              ],
               "carbon_kg": null,
-              "source_id": "1821_122168_M35712_1_4725"
+              "source_id": "1821_122168_M7941_1_36678"
             },
             {
               "name": "Crispy Homestyle French Fries",
@@ -5427,6 +5523,40 @@
               "source_id": "1821_122168_M40391_1_28974"
             },
             {
+              "name": "Margherita Pizza",
+              "station": "Hearth",
+              "station_type": "main",
+              "dish_key": "uci:margherita-pizza",
+              "nutrition": {
+                "kcal": 340.6,
+                "protein_g": 14.5,
+                "carbs_g": 45.3,
+                "fat_g": 11.5,
+                "fiber_g": 2.0,
+                "sugar_g": 3.2,
+                "sodium_mg": 746.7,
+                "serving": "N/A cut",
+                "sat_fat_g": 6.7,
+                "cholesterol_mg": 25.5,
+                "calcium_mg": 186.0,
+                "iron_mg": 2.9,
+                "potassium_mg": null,
+                "vitamin_c_mg": 9.6,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 64.9
+              },
+              "allergens": [
+                "milk",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M40410_1_41179"
+            },
+            {
               "name": "Pepperoni Pizza",
               "station": "Hearth",
               "station_type": "main",
@@ -5635,37 +5765,35 @@
               "source_id": "1821_122168_M8295_1_10195"
             },
             {
-              "name": "Grilled Cheese Sandwich",
+              "name": "Classic Grilled Cheese",
               "station": "Ember",
               "station_type": "main",
-              "dish_key": "uci:grilled-cheese-sandwich",
+              "dish_key": "uci:classic-grilled-cheese",
               "nutrition": {
-                "kcal": 445.4,
-                "protein_g": 8.7,
-                "carbs_g": 44.7,
-                "fat_g": 25.7,
-                "fiber_g": 2.0,
-                "sugar_g": 4.8,
-                "sodium_mg": 712.8,
+                "kcal": 326.8,
+                "protein_g": 10.0,
+                "carbs_g": 27.0,
+                "fat_g": 20.1,
+                "fiber_g": 0.2,
+                "sugar_g": 3.0,
+                "sodium_mg": 475.4,
                 "serving": "1 each",
-                "sat_fat_g": 10.7,
-                "cholesterol_mg": 19.0,
-                "calcium_mg": 267.7,
-                "iron_mg": 0.5,
+                "sat_fat_g": 10.6,
+                "cholesterol_mg": 18.9,
+                "calcium_mg": 219.6,
+                "iron_mg": 1.4,
                 "potassium_mg": null,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": null,
                 "vitamin_a_iu": 223.0
               },
-              "allergens": [
-                "milk",
-                "egg",
-                "soy"
-              ],
+              "allergens": [],
               "diets": [],
-              "tags": [],
+              "tags": [
+                "lighter"
+              ],
               "carbon_kg": null,
-              "source_id": "1821_122168_M35712_1_4725"
+              "source_id": "1821_122168_M7941_1_36678"
             },
             {
               "name": "Crispy Homestyle French Fries",
@@ -6110,6 +6238,39 @@
               "source_id": "287868_133409_M5360_1_21293"
             },
             {
+              "name": "Grilled Black Bean Burger",
+              "station": "Grill/Deli",
+              "station_type": "bar",
+              "dish_key": "uci:grilled-black-bean-burger",
+              "nutrition": {
+                "kcal": 257.2,
+                "protein_g": 16.5,
+                "carbs_g": 46.2,
+                "fat_g": 4.3,
+                "fiber_g": 9.0,
+                "sugar_g": 5.5,
+                "sodium_mg": 1000.6,
+                "serving": "1 each",
+                "sat_fat_g": 0.6,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 104.9,
+                "iron_mg": 4.3,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "soy",
+                "wheat",
+                "sesame"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M8170_1_36590"
+            },
+            {
               "name": "Hamburger",
               "station": "Grill/Deli",
               "station_type": "bar",
@@ -6270,6 +6431,37 @@
               "source_id": "287868_133409_M21174_1_22814"
             },
             {
+              "name": "Turkey Sandwich",
+              "station": "Grill/Deli",
+              "station_type": "bar",
+              "dish_key": "uci:turkey-sandwich",
+              "nutrition": {
+                "kcal": 227.2,
+                "protein_g": 21.6,
+                "carbs_g": 30.3,
+                "fat_g": 2.5,
+                "fiber_g": 3.4,
+                "sugar_g": 4.8,
+                "sodium_mg": 960.8,
+                "serving": "1 each",
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 38.0,
+                "calcium_mg": 69.6,
+                "iron_mg": 1.7,
+                "potassium_mg": null,
+                "vitamin_c_mg": 9.1,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 76.3
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": null,
+              "source_id": "287868_133409_A15353_1_500322"
+            },
+            {
               "name": "White Bread",
               "station": "Grill/Deli",
               "station_type": "bar",
@@ -6420,6 +6612,35 @@
               "source_id": "287868_133409_M6446_1_25893"
             },
             {
+              "name": "Chicken & Wild Rice Soup",
+              "station": "Salad & Soup",
+              "station_type": "bar",
+              "dish_key": "uci:chicken-wild-rice-soup",
+              "nutrition": {
+                "kcal": 150.9,
+                "protein_g": 3.8,
+                "carbs_g": 15.4,
+                "fat_g": 8.2,
+                "fiber_g": 0.8,
+                "sugar_g": 1.3,
+                "sodium_mg": 718.0,
+                "serving": "6 fl oz",
+                "sat_fat_g": 3.7,
+                "cholesterol_mg": 23.3,
+                "calcium_mg": 26.5,
+                "iron_mg": 0.5,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M39263_1_26798"
+            },
+            {
               "name": "Italian Wedding Soup",
               "station": "Salad & Soup",
               "station_type": "bar",
@@ -6447,35 +6668,6 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "287868_133409_M39264_1_20699"
-            },
-            {
-              "name": "Masala Tomato Lentil Soup",
-              "station": "Salad & Soup",
-              "station_type": "bar",
-              "dish_key": "uci:masala-tomato-lentil-soup",
-              "nutrition": {
-                "kcal": 52.1,
-                "protein_g": 3.3,
-                "carbs_g": 11.0,
-                "fat_g": 0.5,
-                "fiber_g": 3.2,
-                "sugar_g": 2.3,
-                "sodium_mg": 282.1,
-                "serving": "6 fl oz",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.1,
-                "calcium_mg": 32.3,
-                "iron_mg": 1.3,
-                "potassium_mg": null,
-                "vitamin_c_mg": 3.2,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "287868_133409_A3041_1_15250"
             }
           ]
         },
@@ -6652,6 +6844,39 @@
               "source_id": "287868_133409_M5360_1_21293"
             },
             {
+              "name": "Grilled Black Bean Burger",
+              "station": "Grill/Deli",
+              "station_type": "bar",
+              "dish_key": "uci:grilled-black-bean-burger",
+              "nutrition": {
+                "kcal": 257.2,
+                "protein_g": 16.5,
+                "carbs_g": 46.2,
+                "fat_g": 4.3,
+                "fiber_g": 9.0,
+                "sugar_g": 5.5,
+                "sodium_mg": 1000.6,
+                "serving": "1 each",
+                "sat_fat_g": 0.6,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 104.9,
+                "iron_mg": 4.3,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "soy",
+                "wheat",
+                "sesame"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M8170_1_36590"
+            },
+            {
               "name": "Hamburger",
               "station": "Grill/Deli",
               "station_type": "bar",
@@ -6812,6 +7037,37 @@
               "source_id": "287868_133409_M21174_1_22814"
             },
             {
+              "name": "Turkey Sandwich",
+              "station": "Grill/Deli",
+              "station_type": "bar",
+              "dish_key": "uci:turkey-sandwich",
+              "nutrition": {
+                "kcal": 227.2,
+                "protein_g": 21.6,
+                "carbs_g": 30.3,
+                "fat_g": 2.5,
+                "fiber_g": 3.4,
+                "sugar_g": 4.8,
+                "sodium_mg": 960.8,
+                "serving": "1 each",
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 38.0,
+                "calcium_mg": 69.6,
+                "iron_mg": 1.7,
+                "potassium_mg": null,
+                "vitamin_c_mg": 9.1,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 76.3
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": null,
+              "source_id": "287868_133409_A15353_1_500322"
+            },
+            {
               "name": "White Bread",
               "station": "Grill/Deli",
               "station_type": "bar",
@@ -6962,6 +7218,35 @@
               "source_id": "287868_133409_M6446_1_25893"
             },
             {
+              "name": "Chicken & Wild Rice Soup",
+              "station": "Salad & Soup",
+              "station_type": "bar",
+              "dish_key": "uci:chicken-wild-rice-soup",
+              "nutrition": {
+                "kcal": 150.9,
+                "protein_g": 3.8,
+                "carbs_g": 15.4,
+                "fat_g": 8.2,
+                "fiber_g": 0.8,
+                "sugar_g": 1.3,
+                "sodium_mg": 718.0,
+                "serving": "6 fl oz",
+                "sat_fat_g": 3.7,
+                "cholesterol_mg": 23.3,
+                "calcium_mg": 26.5,
+                "iron_mg": 0.5,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M39263_1_26798"
+            },
+            {
               "name": "Italian Wedding Soup",
               "station": "Salad & Soup",
               "station_type": "bar",
@@ -6989,35 +7274,6 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "287868_133409_M39264_1_20699"
-            },
-            {
-              "name": "Masala Tomato Lentil Soup",
-              "station": "Salad & Soup",
-              "station_type": "bar",
-              "dish_key": "uci:masala-tomato-lentil-soup",
-              "nutrition": {
-                "kcal": 52.1,
-                "protein_g": 3.3,
-                "carbs_g": 11.0,
-                "fat_g": 0.5,
-                "fiber_g": 3.2,
-                "sugar_g": 2.3,
-                "sodium_mg": 282.1,
-                "serving": "6 fl oz",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.1,
-                "calcium_mg": 32.3,
-                "iron_mg": 1.3,
-                "potassium_mg": null,
-                "vitamin_c_mg": 3.2,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "287868_133409_A3041_1_15250"
             }
           ]
         },
@@ -7059,59 +7315,62 @@
               "source_id": "287868_133409_L398332_1_466021"
             },
             {
-              "name": "Mole Chicken Drumstick",
+              "name": "Szechuan Beef",
               "station": "Main",
               "station_type": "main",
-              "dish_key": "uci:mole-chicken-drumstick",
+              "dish_key": "uci:szechuan-beef",
               "nutrition": {
-                "kcal": 266.2,
-                "protein_g": 24.2,
-                "carbs_g": 12.7,
-                "fat_g": 13.6,
-                "fiber_g": 1.2,
-                "sugar_g": 8.9,
-                "sodium_mg": 358.5,
-                "serving": "1 serving",
-                "sat_fat_g": 3.5,
-                "cholesterol_mg": 97.8,
-                "calcium_mg": 35.6,
-                "iron_mg": 2.1,
+                "kcal": 131.1,
+                "protein_g": 21.7,
+                "carbs_g": 2.3,
+                "fat_g": 3.2,
+                "fiber_g": 0.0,
+                "sugar_g": 1.9,
+                "sodium_mg": 165.6,
+                "serving": "2 ozw",
+                "sat_fat_g": 1.2,
+                "cholesterol_mg": 55.1,
+                "calcium_mg": 12.9,
+                "iron_mg": 1.4,
                 "potassium_mg": null,
-                "vitamin_c_mg": 7.0,
+                "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 21.1
+                "vitamin_a_iu": 2.9
               },
-              "allergens": [],
+              "allergens": [
+                "soy",
+                "wheat"
+              ],
               "diets": [],
               "tags": [
                 "high_protein",
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "287868_133409_M32336_1_1491"
+              "source_id": "287868_133409_M4215_1_12996"
             },
             {
-              "name": "Southwest Roasted Corn",
+              "name": "Steamed Broccoli Florets",
               "station": "Main",
               "station_type": "main",
-              "dish_key": "uci:southwest-roasted-corn",
+              "dish_key": "uci:steamed-broccoli-florets",
               "nutrition": {
-                "kcal": 109.1,
-                "protein_g": 3.0,
-                "carbs_g": 20.9,
-                "fat_g": 3.0,
-                "fiber_g": 2.1,
-                "sugar_g": 2.6,
-                "sodium_mg": 52.8,
+                "kcal": 18.8,
+                "protein_g": 1.5,
+                "carbs_g": 3.7,
+                "fat_g": 0.2,
+                "fiber_g": 1.4,
+                "sugar_g": 0.9,
+                "sodium_mg": 63.7,
                 "serving": "N/A cup",
-                "sat_fat_g": 0.4,
+                "sat_fat_g": 0.1,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 4.6,
-                "iron_mg": 0.5,
+                "calcium_mg": 25.8,
+                "iron_mg": 0.4,
                 "potassium_mg": null,
-                "vitamin_c_mg": 6.4,
+                "vitamin_c_mg": 48.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 9.9
+                "vitamin_a_iu": 16.7
               },
               "allergens": [],
               "diets": [],
@@ -7119,30 +7378,30 @@
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "287868_133409_M10569_1_28915"
+              "source_id": "287868_133409_M9894_1_38646"
             },
             {
-              "name": "Cilantro Lime Rice",
+              "name": "Jasmine Rice",
               "station": "Main",
               "station_type": "main",
-              "dish_key": "uci:cilantro-lime-rice",
+              "dish_key": "uci:jasmine-rice",
               "nutrition": {
-                "kcal": 124.9,
-                "protein_g": 3.0,
-                "carbs_g": 27.6,
-                "fat_g": 0.2,
-                "fiber_g": 0.8,
-                "sugar_g": 0.1,
-                "sodium_mg": 40.8,
+                "kcal": 130.8,
+                "protein_g": 2.9,
+                "carbs_g": 29.1,
+                "fat_g": 0.0,
+                "fiber_g": 0.7,
+                "sugar_g": 0.0,
+                "sodium_mg": 2.4,
                 "serving": "N/A cup",
                 "sat_fat_g": 0.0,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 24.1,
-                "iron_mg": 1.0,
+                "calcium_mg": 2.4,
+                "iron_mg": 0.0,
                 "potassium_mg": null,
-                "vitamin_c_mg": 0.8,
+                "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 0.5
+                "vitamin_a_iu": 0.0
               },
               "allergens": [],
               "diets": [],
@@ -7150,7 +7409,7 @@
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "287868_133409_M11563_1_28902"
+              "source_id": "287868_133409_M9650_1_11343"
             },
             {
               "name": "Classic Cheese Pizza",
@@ -7288,6 +7547,39 @@
               "source_id": "287868_133409_M5360_1_21293"
             },
             {
+              "name": "Grilled Black Bean Burger",
+              "station": "Grill/Deli",
+              "station_type": "bar",
+              "dish_key": "uci:grilled-black-bean-burger",
+              "nutrition": {
+                "kcal": 257.2,
+                "protein_g": 16.5,
+                "carbs_g": 46.2,
+                "fat_g": 4.3,
+                "fiber_g": 9.0,
+                "sugar_g": 5.5,
+                "sodium_mg": 1000.6,
+                "serving": "1 each",
+                "sat_fat_g": 0.6,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 104.9,
+                "iron_mg": 4.3,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "soy",
+                "wheat",
+                "sesame"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M8170_1_36590"
+            },
+            {
               "name": "Hamburger",
               "station": "Grill/Deli",
               "station_type": "bar",
@@ -7448,6 +7740,37 @@
               "source_id": "287868_133409_M21174_1_22814"
             },
             {
+              "name": "Turkey Sandwich",
+              "station": "Grill/Deli",
+              "station_type": "bar",
+              "dish_key": "uci:turkey-sandwich",
+              "nutrition": {
+                "kcal": 227.2,
+                "protein_g": 21.6,
+                "carbs_g": 30.3,
+                "fat_g": 2.5,
+                "fiber_g": 3.4,
+                "sugar_g": 4.8,
+                "sodium_mg": 960.8,
+                "serving": "1 each",
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 38.0,
+                "calcium_mg": 69.6,
+                "iron_mg": 1.7,
+                "potassium_mg": null,
+                "vitamin_c_mg": 9.1,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 76.3
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": null,
+              "source_id": "287868_133409_A15353_1_500322"
+            },
+            {
               "name": "White Bread",
               "station": "Grill/Deli",
               "station_type": "bar",
@@ -7598,6 +7921,35 @@
               "source_id": "287868_133409_M6446_1_25893"
             },
             {
+              "name": "Chicken & Wild Rice Soup",
+              "station": "Salad & Soup",
+              "station_type": "bar",
+              "dish_key": "uci:chicken-wild-rice-soup",
+              "nutrition": {
+                "kcal": 150.9,
+                "protein_g": 3.8,
+                "carbs_g": 15.4,
+                "fat_g": 8.2,
+                "fiber_g": 0.8,
+                "sugar_g": 1.3,
+                "sodium_mg": 718.0,
+                "serving": "6 fl oz",
+                "sat_fat_g": 3.7,
+                "cholesterol_mg": 23.3,
+                "calcium_mg": 26.5,
+                "iron_mg": 0.5,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M39263_1_26798"
+            },
+            {
               "name": "Italian Wedding Soup",
               "station": "Salad & Soup",
               "station_type": "bar",
@@ -7625,35 +7977,6 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "287868_133409_M39264_1_20699"
-            },
-            {
-              "name": "Masala Tomato Lentil Soup",
-              "station": "Salad & Soup",
-              "station_type": "bar",
-              "dish_key": "uci:masala-tomato-lentil-soup",
-              "nutrition": {
-                "kcal": 52.1,
-                "protein_g": 3.3,
-                "carbs_g": 11.0,
-                "fat_g": 0.5,
-                "fiber_g": 3.2,
-                "sugar_g": 2.3,
-                "sodium_mg": 282.1,
-                "serving": "6 fl oz",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.1,
-                "calcium_mg": 32.3,
-                "iron_mg": 1.3,
-                "potassium_mg": null,
-                "vitamin_c_mg": 3.2,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "287868_133409_A3041_1_15250"
             }
           ]
         },
@@ -7924,6 +8247,39 @@
               "source_id": "287868_133409_M5360_1_21293"
             },
             {
+              "name": "Grilled Black Bean Burger",
+              "station": "Grill/Deli",
+              "station_type": "bar",
+              "dish_key": "uci:grilled-black-bean-burger",
+              "nutrition": {
+                "kcal": 257.2,
+                "protein_g": 16.5,
+                "carbs_g": 46.2,
+                "fat_g": 4.3,
+                "fiber_g": 9.0,
+                "sugar_g": 5.5,
+                "sodium_mg": 1000.6,
+                "serving": "1 each",
+                "sat_fat_g": 0.6,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 104.9,
+                "iron_mg": 4.3,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "soy",
+                "wheat",
+                "sesame"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M8170_1_36590"
+            },
+            {
               "name": "Hamburger",
               "station": "Grill/Deli",
               "station_type": "bar",
@@ -8084,6 +8440,37 @@
               "source_id": "287868_133409_M21174_1_22814"
             },
             {
+              "name": "Turkey Sandwich",
+              "station": "Grill/Deli",
+              "station_type": "bar",
+              "dish_key": "uci:turkey-sandwich",
+              "nutrition": {
+                "kcal": 227.2,
+                "protein_g": 21.6,
+                "carbs_g": 30.3,
+                "fat_g": 2.5,
+                "fiber_g": 3.4,
+                "sugar_g": 4.8,
+                "sodium_mg": 960.8,
+                "serving": "1 each",
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 38.0,
+                "calcium_mg": 69.6,
+                "iron_mg": 1.7,
+                "potassium_mg": null,
+                "vitamin_c_mg": 9.1,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 76.3
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": null,
+              "source_id": "287868_133409_A15353_1_500322"
+            },
+            {
               "name": "White Bread",
               "station": "Grill/Deli",
               "station_type": "bar",
@@ -8234,6 +8621,35 @@
               "source_id": "287868_133409_M6446_1_25893"
             },
             {
+              "name": "Chicken & Wild Rice Soup",
+              "station": "Salad & Soup",
+              "station_type": "bar",
+              "dish_key": "uci:chicken-wild-rice-soup",
+              "nutrition": {
+                "kcal": 150.9,
+                "protein_g": 3.8,
+                "carbs_g": 15.4,
+                "fat_g": 8.2,
+                "fiber_g": 0.8,
+                "sugar_g": 1.3,
+                "sodium_mg": 718.0,
+                "serving": "6 fl oz",
+                "sat_fat_g": 3.7,
+                "cholesterol_mg": 23.3,
+                "calcium_mg": 26.5,
+                "iron_mg": 0.5,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M39263_1_26798"
+            },
+            {
               "name": "Italian Wedding Soup",
               "station": "Salad & Soup",
               "station_type": "bar",
@@ -8261,35 +8677,6 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "287868_133409_M39264_1_20699"
-            },
-            {
-              "name": "Masala Tomato Lentil Soup",
-              "station": "Salad & Soup",
-              "station_type": "bar",
-              "dish_key": "uci:masala-tomato-lentil-soup",
-              "nutrition": {
-                "kcal": 52.1,
-                "protein_g": 3.3,
-                "carbs_g": 11.0,
-                "fat_g": 0.5,
-                "fiber_g": 3.2,
-                "sugar_g": 2.3,
-                "sodium_mg": 282.1,
-                "serving": "6 fl oz",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.1,
-                "calcium_mg": 32.3,
-                "iron_mg": 1.3,
-                "potassium_mg": null,
-                "vitamin_c_mg": 3.2,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "287868_133409_A3041_1_15250"
             }
           ]
         }
