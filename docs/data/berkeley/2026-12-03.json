@@ -1,7 +1,7 @@
 {
   "school": "berkeley",
   "date": "2026-12-03",
-  "scraped_at": "2026-12-01T11:48:40+00:00",
+  "scraped_at": "2026-12-02T11:52:57+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -2553,40 +2553,6 @@
           "end": "15:00",
           "items": [
             {
-              "name": "Halal Thai Coconut Curry Chicken",
-              "station": "Center Plate",
-              "station_type": "main",
-              "dish_key": "berkeley:halal-thai-coconut-curry-chicken",
-              "nutrition": {
-                "kcal": 311.2,
-                "protein_g": 30.7,
-                "carbs_g": 7.0,
-                "fat_g": 17.9,
-                "fiber_g": 2.0,
-                "sugar_g": 1.8,
-                "sodium_mg": 754.9,
-                "serving": "6 oz",
-                "sat_fat_g": 6.9,
-                "cholesterol_mg": 102.1,
-                "calcium_mg": 36.7,
-                "iron_mg": 1.3,
-                "potassium_mg": 482.7,
-                "vitamin_c_mg": 7.3,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 77.2
-              },
-              "allergens": [],
-              "diets": [
-                "halal"
-              ],
-              "tags": [
-                "high_protein",
-                "lighter"
-              ],
-              "carbon_kg": 0.1,
-              "source_id": "1878"
-            },
-            {
               "name": "Jasmine Rice",
               "station": "Center Plate",
               "station_type": "main",
@@ -2619,43 +2585,6 @@
               ],
               "carbon_kg": 0.1,
               "source_id": "672"
-            },
-            {
-              "name": "Braised Coconut Tofu",
-              "station": "Center Plate",
-              "station_type": "main",
-              "dish_key": "berkeley:braised-coconut-tofu",
-              "nutrition": {
-                "kcal": 200.0,
-                "protein_g": 12.6,
-                "carbs_g": 8.3,
-                "fat_g": 13.2,
-                "fiber_g": 2.7,
-                "sugar_g": 1.1,
-                "sodium_mg": 143.9,
-                "serving": "4.07 oz",
-                "sat_fat_g": 4.8,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 180.0,
-                "iron_mg": 0.4,
-                "potassium_mg": 211.1,
-                "vitamin_c_mg": 3.1,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 18.8
-              },
-              "allergens": [
-                "soy",
-                "sesame"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.2,
-              "source_id": "1287"
             },
             {
               "name": "Stir Fried Bok Choy",
@@ -2731,6 +2660,74 @@
               ],
               "carbon_kg": 0.0,
               "source_id": "3199"
+            },
+            {
+              "name": "Thai Green Curry",
+              "station": "Center Plate",
+              "station_type": "main",
+              "dish_key": "berkeley:thai-green-curry",
+              "nutrition": {
+                "kcal": 268.4,
+                "protein_g": 15.0,
+                "carbs_g": 10.7,
+                "fat_g": 19.1,
+                "fiber_g": 3.1,
+                "sugar_g": 4.8,
+                "sodium_mg": 839.5,
+                "serving": "7 oz",
+                "sat_fat_g": 15.3,
+                "cholesterol_mg": 59.8,
+                "calcium_mg": 30.2,
+                "iron_mg": 2.0,
+                "potassium_mg": 460.8,
+                "vitamin_c_mg": 45.2,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 45.4
+              },
+              "allergens": [
+                "fish",
+                "shellfish"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": 0.5,
+              "source_id": "2200"
+            },
+            {
+              "name": "Winter Squash & Garbanzo Coconut Curry",
+              "station": "Center Plate",
+              "station_type": "main",
+              "dish_key": "berkeley:winter-squash-garbanzo-coconut-curry",
+              "nutrition": {
+                "kcal": 169.4,
+                "protein_g": 4.6,
+                "carbs_g": 19.5,
+                "fat_g": 8.7,
+                "fiber_g": 3.5,
+                "sugar_g": 2.2,
+                "sodium_mg": 254.7,
+                "serving": "7 oz",
+                "sat_fat_g": 5.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 39.1,
+                "iron_mg": 1.4,
+                "potassium_mg": 349.8,
+                "vitamin_c_mg": 7.9,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 184.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "2719"
             },
             {
               "name": "Kosher BBQ Baked Chicken",
@@ -16222,27 +16219,27 @@
               "source_id": "935"
             },
             {
-              "name": "Steamed Green Beans",
+              "name": "Roasted Asparagus",
               "station": "Pasta",
               "station_type": "main",
-              "dish_key": "berkeley:steamed-green-beans",
+              "dish_key": "berkeley:roasted-asparagus",
               "nutrition": {
-                "kcal": 32.8,
-                "protein_g": 1.1,
-                "carbs_g": 6.5,
-                "fat_g": 0.0,
-                "fiber_g": 2.2,
-                "sugar_g": 3.2,
-                "sodium_mg": 0.0,
-                "serving": "3.2 oz",
-                "sat_fat_g": 0.0,
+                "kcal": 50.8,
+                "protein_g": 1.8,
+                "carbs_g": 3.3,
+                "fat_g": 3.8,
+                "fiber_g": 1.7,
+                "sugar_g": 1.6,
+                "sodium_mg": 67.1,
+                "serving": "3.07 oz",
+                "sat_fat_g": 0.5,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 32.8,
-                "iron_mg": 0.5,
-                "potassium_mg": 98.4,
-                "vitamin_c_mg": 0.0,
+                "calcium_mg": 19.7,
+                "iron_mg": 1.8,
+                "potassium_mg": 166.5,
+                "vitamin_c_mg": 5.2,
                 "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
+                "vitamin_a_iu": 31.0
               },
               "allergens": [],
               "diets": [
@@ -16253,7 +16250,7 @@
                 "vegan"
               ],
               "carbon_kg": 0.1,
-              "source_id": "550"
+              "source_id": "540"
             },
             {
               "name": "Bread Stick Focaccia",
@@ -22250,115 +22247,6 @@
               ],
               "carbon_kg": 0.1,
               "source_id": "672"
-            },
-            {
-              "name": "Grilled Cheese Sandwich",
-              "station": "Iron &  Ember",
-              "station_type": "main",
-              "dish_key": "berkeley:grilled-cheese-sandwich",
-              "nutrition": {
-                "kcal": 413.1,
-                "protein_g": 7.2,
-                "carbs_g": 32.1,
-                "fat_g": 29.1,
-                "fiber_g": 0.9,
-                "sugar_g": 2.8,
-                "sodium_mg": 589.4,
-                "serving": "3.49 oz",
-                "sat_fat_g": 16.7,
-                "cholesterol_mg": 73.1,
-                "calcium_mg": 159.3,
-                "iron_mg": 1.8,
-                "potassium_mg": 29.9,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "milk",
-                "wheat",
-                "soy",
-                "gluten"
-              ],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": 0.5,
-              "source_id": "784"
-            },
-            {
-              "name": "Vegan Grilled \"Cheese\" Sandwich",
-              "station": "Iron &  Ember",
-              "station_type": "main",
-              "dish_key": "berkeley:vegan-grilled-cheese-sandwich",
-              "nutrition": {
-                "kcal": 562.2,
-                "protein_g": 7.9,
-                "carbs_g": 45.9,
-                "fat_g": 39.3,
-                "fiber_g": 0.9,
-                "sugar_g": 2.8,
-                "sodium_mg": 919.2,
-                "serving": "5.29 oz",
-                "sat_fat_g": 15.9,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 194.4,
-                "iron_mg": 1.7,
-                "potassium_mg": 0.0,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "wheat",
-                "soy",
-                "gluten"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": 0.2,
-              "source_id": "1049"
-            },
-            {
-              "name": "Steamed Broccoli",
-              "station": "Iron &  Ember",
-              "station_type": "main",
-              "dish_key": "berkeley:steamed-broccoli",
-              "nutrition": {
-                "kcal": 30.7,
-                "protein_g": 3.2,
-                "carbs_g": 5.5,
-                "fat_g": 0.4,
-                "fiber_g": 2.5,
-                "sugar_g": 1.6,
-                "sodium_mg": 29.4,
-                "serving": "3.84 oz",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 52.2,
-                "iron_mg": 1.0,
-                "potassium_mg": 353.8,
-                "vitamin_c_mg": 101.5,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.0,
-              "source_id": "467"
             },
             {
               "name": "Penne Pasta",

@@ -1,7 +1,7 @@
 {
   "school": "uci",
   "date": "2026-12-02",
-  "scraped_at": "2026-12-01T11:49:19+00:00",
+  "scraped_at": "2026-12-02T11:53:30+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -2203,6 +2203,37 @@
               "source_id": "1923_101628_M9781_1_39124"
             },
             {
+              "name": "Tofu Pho",
+              "station": "Noodle Bar",
+              "station_type": "main",
+              "dish_key": "uci:tofu-pho",
+              "nutrition": {
+                "kcal": 262.6,
+                "protein_g": 10.4,
+                "carbs_g": 45.5,
+                "fat_g": 4.8,
+                "fiber_g": 3.1,
+                "sugar_g": 2.4,
+                "sodium_mg": 534.9,
+                "serving": "1 serving",
+                "sat_fat_g": 0.8,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 74.5,
+                "iron_mg": 1.2,
+                "potassium_mg": null,
+                "vitamin_c_mg": 12.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 148.0
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M17310_1_1710"
+            },
+            {
               "name": "Korean BBQ Tofu",
               "station": "The Twisted Root",
               "station_type": "main",
@@ -2781,22 +2812,22 @@
               "station_type": "main",
               "dish_key": "uci:grilled-black-bean-burger",
               "nutrition": {
-                "kcal": 325.0,
-                "protein_g": 20.1,
-                "carbs_g": 56.1,
-                "fat_g": 6.2,
-                "fiber_g": 9.8,
-                "sugar_g": 7.2,
-                "sodium_mg": 716.1,
+                "kcal": 257.2,
+                "protein_g": 16.5,
+                "carbs_g": 46.2,
+                "fat_g": 4.3,
+                "fiber_g": 9.0,
+                "sugar_g": 5.5,
+                "sodium_mg": 1000.6,
                 "serving": "1 each",
-                "sat_fat_g": 1.0,
-                "cholesterol_mg": 1.2,
-                "calcium_mg": 136.1,
-                "iron_mg": 4.7,
+                "sat_fat_g": 0.6,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 104.9,
+                "iron_mg": 4.3,
                 "potassium_mg": null,
-                "vitamin_c_mg": 10.8,
+                "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 40.8
+                "vitamin_a_iu": 0.0
               },
               "allergens": [
                 "soy",
@@ -2805,7 +2836,6 @@
               ],
               "diets": [],
               "tags": [
-                "high_protein",
                 "lighter"
               ],
               "carbon_kg": null,
@@ -3067,39 +3097,6 @@
               "source_id": "1821_122168_M32944_1_26488"
             },
             {
-              "name": "Crispy Cereal Bar",
-              "station": "Honeycakes",
-              "station_type": "main",
-              "dish_key": "uci:crispy-cereal-bar",
-              "nutrition": {
-                "kcal": 163.3,
-                "protein_g": 1.4,
-                "carbs_g": 27.3,
-                "fat_g": 5.7,
-                "fiber_g": 0.0,
-                "sugar_g": 11.2,
-                "sodium_mg": 84.8,
-                "serving": "N/A cut",
-                "sat_fat_g": 2.3,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 0.5,
-                "iron_mg": 4.0,
-                "potassium_mg": null,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 75.9
-              },
-              "allergens": [
-                "soy"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M2340_1_38119"
-            },
-            {
               "name": "Craveworthy® Chocolate Chip Cookie",
               "station": "Honeycakes",
               "station_type": "main",
@@ -3204,39 +3201,6 @@
               ],
               "carbon_kg": null,
               "source_id": "1821_122168_M33187_1_16363"
-            },
-            {
-              "name": "Vegan Banana Bread- UCI",
-              "station": "Honeycakes",
-              "station_type": "main",
-              "dish_key": "uci:vegan-banana-bread-uci",
-              "nutrition": {
-                "kcal": 246.2,
-                "protein_g": 2.2,
-                "carbs_g": 38.0,
-                "fat_g": 10.2,
-                "fiber_g": 1.3,
-                "sugar_g": 20.6,
-                "sodium_mg": 129.1,
-                "serving": "1 piece",
-                "sat_fat_g": 1.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 26.8,
-                "iron_mg": 1.0,
-                "potassium_mg": null,
-                "vitamin_c_mg": 2.3,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 0.6
-              },
-              "allergens": [
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_L397264_1_466749"
             }
           ]
         },
@@ -3507,37 +3471,6 @@
               "source_id": "1821_122168_L397529_1_467499"
             },
             {
-              "name": "Kale & Pineapple Smoothie",
-              "station": "Honeycakes",
-              "station_type": "main",
-              "dish_key": "uci:kale-pineapple-smoothie",
-              "nutrition": {
-                "kcal": 123.1,
-                "protein_g": 1.6,
-                "carbs_g": 31.3,
-                "fat_g": 0.6,
-                "fiber_g": 4.6,
-                "sugar_g": 20.4,
-                "sodium_mg": 13.6,
-                "serving": "12 fl oz",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 60.5,
-                "iron_mg": 0.7,
-                "potassium_mg": null,
-                "vitamin_c_mg": 56.0,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 45.5
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M37484_1_10268"
-            },
-            {
               "name": "Croissant",
               "station": "Honeycakes",
               "station_type": "main",
@@ -3776,22 +3709,22 @@
               "station_type": "main",
               "dish_key": "uci:grilled-black-bean-burger",
               "nutrition": {
-                "kcal": 325.0,
-                "protein_g": 20.1,
-                "carbs_g": 56.1,
-                "fat_g": 6.2,
-                "fiber_g": 9.8,
-                "sugar_g": 7.2,
-                "sodium_mg": 716.1,
+                "kcal": 257.2,
+                "protein_g": 16.5,
+                "carbs_g": 46.2,
+                "fat_g": 4.3,
+                "fiber_g": 9.0,
+                "sugar_g": 5.5,
+                "sodium_mg": 1000.6,
                 "serving": "1 each",
-                "sat_fat_g": 1.0,
-                "cholesterol_mg": 1.2,
-                "calcium_mg": 136.1,
-                "iron_mg": 4.7,
+                "sat_fat_g": 0.6,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 104.9,
+                "iron_mg": 4.3,
                 "potassium_mg": null,
-                "vitamin_c_mg": 10.8,
+                "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 40.8
+                "vitamin_a_iu": 0.0
               },
               "allergens": [
                 "soy",
@@ -3800,7 +3733,6 @@
               ],
               "diets": [],
               "tags": [
-                "high_protein",
                 "lighter"
               ],
               "carbon_kg": null,
@@ -4062,39 +3994,6 @@
               "source_id": "1821_122168_M32944_1_26488"
             },
             {
-              "name": "Crispy Cereal Bar",
-              "station": "Honeycakes",
-              "station_type": "main",
-              "dish_key": "uci:crispy-cereal-bar",
-              "nutrition": {
-                "kcal": 163.3,
-                "protein_g": 1.4,
-                "carbs_g": 27.3,
-                "fat_g": 5.7,
-                "fiber_g": 0.0,
-                "sugar_g": 11.2,
-                "sodium_mg": 84.8,
-                "serving": "N/A cut",
-                "sat_fat_g": 2.3,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 0.5,
-                "iron_mg": 4.0,
-                "potassium_mg": null,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 75.9
-              },
-              "allergens": [
-                "soy"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M2340_1_38119"
-            },
-            {
               "name": "Craveworthy® Chocolate Chip Cookie",
               "station": "Honeycakes",
               "station_type": "main",
@@ -4199,39 +4098,6 @@
               ],
               "carbon_kg": null,
               "source_id": "1821_122168_M33187_1_16363"
-            },
-            {
-              "name": "Vegan Banana Bread- UCI",
-              "station": "Honeycakes",
-              "station_type": "main",
-              "dish_key": "uci:vegan-banana-bread-uci",
-              "nutrition": {
-                "kcal": 246.2,
-                "protein_g": 2.2,
-                "carbs_g": 38.0,
-                "fat_g": 10.2,
-                "fiber_g": 1.3,
-                "sugar_g": 20.6,
-                "sodium_mg": 129.1,
-                "serving": "1 piece",
-                "sat_fat_g": 1.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 26.8,
-                "iron_mg": 1.0,
-                "potassium_mg": null,
-                "vitamin_c_mg": 2.3,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 0.6
-              },
-              "allergens": [
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_L397264_1_466749"
             }
           ]
         },
@@ -4400,70 +4266,6 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "1821_122168_L398295_1_467151"
-            },
-            {
-              "name": "Butter Chicken",
-              "station": "Saute ",
-              "station_type": "main",
-              "dish_key": "uci:butter-chicken",
-              "nutrition": {
-                "kcal": 195.2,
-                "protein_g": 12.9,
-                "carbs_g": 6.3,
-                "fat_g": 13.1,
-                "fiber_g": 1.1,
-                "sugar_g": 1.0,
-                "sodium_mg": 183.2,
-                "serving": "N/A cup",
-                "sat_fat_g": 6.9,
-                "cholesterol_mg": 84.5,
-                "calcium_mg": 32.9,
-                "iron_mg": 1.3,
-                "potassium_mg": null,
-                "vitamin_c_mg": 6.2,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 74.1
-              },
-              "allergens": [
-                "milk"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M34585_1_495138"
-            },
-            {
-              "name": "Basmati Rice",
-              "station": "Saute ",
-              "station_type": "main",
-              "dish_key": "uci:basmati-rice",
-              "nutrition": {
-                "kcal": 134.4,
-                "protein_g": 3.4,
-                "carbs_g": 30.2,
-                "fat_g": 0.0,
-                "fiber_g": 0.8,
-                "sugar_g": 0.0,
-                "sodium_mg": 2.4,
-                "serving": "N/A cup",
-                "sat_fat_g": 0.0,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 4.0,
-                "iron_mg": 0.0,
-                "potassium_mg": null,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M9619_1_32609"
             },
             {
               "name": "Shawarma Beef",
@@ -4668,22 +4470,22 @@
               "station_type": "main",
               "dish_key": "uci:grilled-black-bean-burger",
               "nutrition": {
-                "kcal": 325.0,
-                "protein_g": 20.1,
-                "carbs_g": 56.1,
-                "fat_g": 6.2,
-                "fiber_g": 9.8,
-                "sugar_g": 7.2,
-                "sodium_mg": 716.1,
+                "kcal": 257.2,
+                "protein_g": 16.5,
+                "carbs_g": 46.2,
+                "fat_g": 4.3,
+                "fiber_g": 9.0,
+                "sugar_g": 5.5,
+                "sodium_mg": 1000.6,
                 "serving": "1 each",
-                "sat_fat_g": 1.0,
-                "cholesterol_mg": 1.2,
-                "calcium_mg": 136.1,
-                "iron_mg": 4.7,
+                "sat_fat_g": 0.6,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 104.9,
+                "iron_mg": 4.3,
                 "potassium_mg": null,
-                "vitamin_c_mg": 10.8,
+                "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 40.8
+                "vitamin_a_iu": 0.0
               },
               "allergens": [
                 "soy",
@@ -4692,7 +4494,6 @@
               ],
               "diets": [],
               "tags": [
-                "high_protein",
                 "lighter"
               ],
               "carbon_kg": null,
@@ -4954,39 +4755,6 @@
               "source_id": "1821_122168_M32944_1_26488"
             },
             {
-              "name": "Crispy Cereal Bar",
-              "station": "Honeycakes",
-              "station_type": "main",
-              "dish_key": "uci:crispy-cereal-bar",
-              "nutrition": {
-                "kcal": 163.3,
-                "protein_g": 1.4,
-                "carbs_g": 27.3,
-                "fat_g": 5.7,
-                "fiber_g": 0.0,
-                "sugar_g": 11.2,
-                "sodium_mg": 84.8,
-                "serving": "N/A cut",
-                "sat_fat_g": 2.3,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 0.5,
-                "iron_mg": 4.0,
-                "potassium_mg": null,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 75.9
-              },
-              "allergens": [
-                "soy"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M2340_1_38119"
-            },
-            {
               "name": "Craveworthy® Chocolate Chip Cookie",
               "station": "Honeycakes",
               "station_type": "main",
@@ -5091,39 +4859,6 @@
               ],
               "carbon_kg": null,
               "source_id": "1821_122168_M33187_1_16363"
-            },
-            {
-              "name": "Vegan Banana Bread- UCI",
-              "station": "Honeycakes",
-              "station_type": "main",
-              "dish_key": "uci:vegan-banana-bread-uci",
-              "nutrition": {
-                "kcal": 246.2,
-                "protein_g": 2.2,
-                "carbs_g": 38.0,
-                "fat_g": 10.2,
-                "fiber_g": 1.3,
-                "sugar_g": 20.6,
-                "sodium_mg": 129.1,
-                "serving": "1 piece",
-                "sat_fat_g": 1.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 26.8,
-                "iron_mg": 1.0,
-                "potassium_mg": null,
-                "vitamin_c_mg": 2.3,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 0.6
-              },
-              "allergens": [
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_L397264_1_466749"
             }
           ]
         },
@@ -5433,22 +5168,22 @@
               "station_type": "main",
               "dish_key": "uci:grilled-black-bean-burger",
               "nutrition": {
-                "kcal": 325.0,
-                "protein_g": 20.1,
-                "carbs_g": 56.1,
-                "fat_g": 6.2,
-                "fiber_g": 9.8,
-                "sugar_g": 7.2,
-                "sodium_mg": 716.1,
+                "kcal": 257.2,
+                "protein_g": 16.5,
+                "carbs_g": 46.2,
+                "fat_g": 4.3,
+                "fiber_g": 9.0,
+                "sugar_g": 5.5,
+                "sodium_mg": 1000.6,
                 "serving": "1 each",
-                "sat_fat_g": 1.0,
-                "cholesterol_mg": 1.2,
-                "calcium_mg": 136.1,
-                "iron_mg": 4.7,
+                "sat_fat_g": 0.6,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 104.9,
+                "iron_mg": 4.3,
                 "potassium_mg": null,
-                "vitamin_c_mg": 10.8,
+                "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 40.8
+                "vitamin_a_iu": 0.0
               },
               "allergens": [
                 "soy",
@@ -5457,7 +5192,6 @@
               ],
               "diets": [],
               "tags": [
-                "high_protein",
                 "lighter"
               ],
               "carbon_kg": null,
@@ -5817,39 +5551,6 @@
               "source_id": "1821_122168_M32944_1_26488"
             },
             {
-              "name": "Crispy Cereal Bar",
-              "station": "Honeycakes",
-              "station_type": "main",
-              "dish_key": "uci:crispy-cereal-bar",
-              "nutrition": {
-                "kcal": 163.3,
-                "protein_g": 1.4,
-                "carbs_g": 27.3,
-                "fat_g": 5.7,
-                "fiber_g": 0.0,
-                "sugar_g": 11.2,
-                "sodium_mg": 84.8,
-                "serving": "N/A cut",
-                "sat_fat_g": 2.3,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 0.5,
-                "iron_mg": 4.0,
-                "potassium_mg": null,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 75.9
-              },
-              "allergens": [
-                "soy"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M2340_1_38119"
-            },
-            {
               "name": "Craveworthy® Chocolate Chip Cookie",
               "station": "Honeycakes",
               "station_type": "main",
@@ -5954,39 +5655,6 @@
               ],
               "carbon_kg": null,
               "source_id": "1821_122168_M33187_1_16363"
-            },
-            {
-              "name": "Vegan Banana Bread- UCI",
-              "station": "Honeycakes",
-              "station_type": "main",
-              "dish_key": "uci:vegan-banana-bread-uci",
-              "nutrition": {
-                "kcal": 246.2,
-                "protein_g": 2.2,
-                "carbs_g": 38.0,
-                "fat_g": 10.2,
-                "fiber_g": 1.3,
-                "sugar_g": 20.6,
-                "sodium_mg": 129.1,
-                "serving": "1 piece",
-                "sat_fat_g": 1.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 26.8,
-                "iron_mg": 1.0,
-                "potassium_mg": null,
-                "vitamin_c_mg": 2.3,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 0.6
-              },
-              "allergens": [
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_L397264_1_466749"
             }
           ]
         }
@@ -6269,6 +5937,35 @@
               "source_id": "287868_133409_A16075_1_521385"
             },
             {
+              "name": "Classic Grilled Cheese",
+              "station": "Grill/Deli",
+              "station_type": "bar",
+              "dish_key": "uci:classic-grilled-cheese",
+              "nutrition": {
+                "kcal": 314.9,
+                "protein_g": 10.0,
+                "carbs_g": 27.0,
+                "fat_g": 18.7,
+                "fiber_g": 0.2,
+                "sugar_g": 3.0,
+                "sodium_mg": 475.4,
+                "serving": "1 each",
+                "sat_fat_g": 10.0,
+                "cholesterol_mg": 18.9,
+                "calcium_mg": 219.6,
+                "iron_mg": 1.4,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 223.1
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M7941_1_36678"
+            },
+            {
               "name": "Chicken Cheesesteak",
               "station": "Grill/Deli",
               "station_type": "bar",
@@ -6510,6 +6207,35 @@
               "source_id": "287868_133409_M40899_1_46924"
             },
             {
+              "name": "Chicken & Wild Rice Soup",
+              "station": "Salad & Soup",
+              "station_type": "bar",
+              "dish_key": "uci:chicken-wild-rice-soup",
+              "nutrition": {
+                "kcal": 150.9,
+                "protein_g": 3.8,
+                "carbs_g": 15.4,
+                "fat_g": 8.2,
+                "fiber_g": 0.8,
+                "sugar_g": 1.3,
+                "sodium_mg": 718.0,
+                "serving": "6 fl oz",
+                "sat_fat_g": 3.7,
+                "cholesterol_mg": 23.3,
+                "calcium_mg": 26.5,
+                "iron_mg": 0.5,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M39263_1_26798"
+            },
+            {
               "name": "Chicken Noodle Soup",
               "station": "Salad & Soup",
               "station_type": "bar",
@@ -6541,38 +6267,6 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "287868_133409_M39261_1_10819"
-            },
-            {
-              "name": "Vegetarian Minestrone Soup",
-              "station": "Salad & Soup",
-              "station_type": "bar",
-              "dish_key": "uci:vegetarian-minestrone-soup",
-              "nutrition": {
-                "kcal": 58.1,
-                "protein_g": 2.7,
-                "carbs_g": 12.3,
-                "fat_g": 0.6,
-                "fiber_g": 2.3,
-                "sugar_g": 3.4,
-                "sodium_mg": 642.5,
-                "serving": "6 fl oz",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 46.9,
-                "iron_mg": 1.3,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "egg",
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "287868_133409_M39266_1_25245"
             },
             {
               "name": "Craveworthy® Chocolate Chip Cookie",
@@ -6609,22 +6303,22 @@
               "source_id": "287868_133409_M33063_1_31218"
             },
             {
-              "name": "Craveworthy®Sugar Cookie",
+              "name": "Craveworthy® Snickerdoodle Cookie",
               "station": "Desserts",
               "station_type": "dessert",
-              "dish_key": "uci:craveworthy-sugar-cookie",
+              "dish_key": "uci:craveworthy-snickerdoodle-cookie",
               "nutrition": {
-                "kcal": 231.8,
+                "kcal": 240.3,
                 "protein_g": 1.8,
-                "carbs_g": 33.1,
+                "carbs_g": 35.3,
                 "fat_g": 10.2,
-                "fiber_g": 0.3,
-                "sugar_g": 17.4,
+                "fiber_g": 0.4,
+                "sugar_g": 19.4,
                 "sodium_mg": 250.2,
-                "serving": "1 cookie",
+                "serving": "1 each",
                 "sat_fat_g": 6.5,
                 "cholesterol_mg": 39.4,
-                "calcium_mg": 8.4,
+                "calcium_mg": 10.2,
                 "iron_mg": 1.5,
                 "potassium_mg": null,
                 "vitamin_c_mg": 0.0,
@@ -6639,7 +6333,7 @@
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "287868_133409_M33187_1_16363"
+              "source_id": "287868_133409_M33189_1_38142"
             },
             {
               "name": "Baked Cheese Ravioli",
@@ -6947,6 +6641,35 @@
               "source_id": "287868_133409_A16075_1_521385"
             },
             {
+              "name": "Classic Grilled Cheese",
+              "station": "Grill/Deli",
+              "station_type": "bar",
+              "dish_key": "uci:classic-grilled-cheese",
+              "nutrition": {
+                "kcal": 314.9,
+                "protein_g": 10.0,
+                "carbs_g": 27.0,
+                "fat_g": 18.7,
+                "fiber_g": 0.2,
+                "sugar_g": 3.0,
+                "sodium_mg": 475.4,
+                "serving": "1 each",
+                "sat_fat_g": 10.0,
+                "cholesterol_mg": 18.9,
+                "calcium_mg": 219.6,
+                "iron_mg": 1.4,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 223.1
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M7941_1_36678"
+            },
+            {
               "name": "Chicken Cheesesteak",
               "station": "Grill/Deli",
               "station_type": "bar",
@@ -7188,6 +6911,35 @@
               "source_id": "287868_133409_M40899_1_46924"
             },
             {
+              "name": "Chicken & Wild Rice Soup",
+              "station": "Salad & Soup",
+              "station_type": "bar",
+              "dish_key": "uci:chicken-wild-rice-soup",
+              "nutrition": {
+                "kcal": 150.9,
+                "protein_g": 3.8,
+                "carbs_g": 15.4,
+                "fat_g": 8.2,
+                "fiber_g": 0.8,
+                "sugar_g": 1.3,
+                "sodium_mg": 718.0,
+                "serving": "6 fl oz",
+                "sat_fat_g": 3.7,
+                "cholesterol_mg": 23.3,
+                "calcium_mg": 26.5,
+                "iron_mg": 0.5,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M39263_1_26798"
+            },
+            {
               "name": "Chicken Noodle Soup",
               "station": "Salad & Soup",
               "station_type": "bar",
@@ -7219,38 +6971,6 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "287868_133409_M39261_1_10819"
-            },
-            {
-              "name": "Vegetarian Minestrone Soup",
-              "station": "Salad & Soup",
-              "station_type": "bar",
-              "dish_key": "uci:vegetarian-minestrone-soup",
-              "nutrition": {
-                "kcal": 58.1,
-                "protein_g": 2.7,
-                "carbs_g": 12.3,
-                "fat_g": 0.6,
-                "fiber_g": 2.3,
-                "sugar_g": 3.4,
-                "sodium_mg": 642.5,
-                "serving": "6 fl oz",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 46.9,
-                "iron_mg": 1.3,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "egg",
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "287868_133409_M39266_1_25245"
             },
             {
               "name": "Craveworthy® Chocolate Chip Cookie",
@@ -7287,22 +7007,22 @@
               "source_id": "287868_133409_M33063_1_31218"
             },
             {
-              "name": "Craveworthy®Sugar Cookie",
+              "name": "Craveworthy® Snickerdoodle Cookie",
               "station": "Desserts",
               "station_type": "dessert",
-              "dish_key": "uci:craveworthy-sugar-cookie",
+              "dish_key": "uci:craveworthy-snickerdoodle-cookie",
               "nutrition": {
-                "kcal": 231.8,
+                "kcal": 240.3,
                 "protein_g": 1.8,
-                "carbs_g": 33.1,
+                "carbs_g": 35.3,
                 "fat_g": 10.2,
-                "fiber_g": 0.3,
-                "sugar_g": 17.4,
+                "fiber_g": 0.4,
+                "sugar_g": 19.4,
                 "sodium_mg": 250.2,
-                "serving": "1 cookie",
+                "serving": "1 each",
                 "sat_fat_g": 6.5,
                 "cholesterol_mg": 39.4,
-                "calcium_mg": 8.4,
+                "calcium_mg": 10.2,
                 "iron_mg": 1.5,
                 "potassium_mg": null,
                 "vitamin_c_mg": 0.0,
@@ -7317,7 +7037,7 @@
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "287868_133409_M33187_1_16363"
+              "source_id": "287868_133409_M33189_1_38142"
             },
             {
               "name": "Baked Cheese Ravioli",
@@ -7359,35 +7079,33 @@
           "end": "14:30",
           "items": [
             {
-              "name": "Carolina Pulled Pork",
+              "name": "Beef Goulash",
               "station": "Main",
               "station_type": "main",
-              "dish_key": "uci:carolina-pulled-pork",
+              "dish_key": "uci:beef-goulash",
               "nutrition": {
-                "kcal": 184.6,
-                "protein_g": 15.9,
-                "carbs_g": 3.1,
-                "fat_g": 11.2,
-                "fiber_g": 0.1,
-                "sugar_g": 2.7,
-                "sodium_mg": 252.5,
-                "serving": "N/A cup",
-                "sat_fat_g": 4.0,
-                "cholesterol_mg": 56.2,
-                "calcium_mg": 17.0,
-                "iron_mg": 1.1,
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "4 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
                 "potassium_mg": null,
-                "vitamin_c_mg": 1.1,
+                "vitamin_c_mg": null,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 5.3
+                "vitamin_a_iu": null
               },
               "allergens": [],
               "diets": [],
-              "tags": [
-                "lighter"
-              ],
+              "tags": [],
               "carbon_kg": null,
-              "source_id": "287868_133409_M33459_1_17815"
+              "source_id": "287868_133409_M34583_1_30345"
             },
             {
               "name": "Steamed Green Peas",
@@ -7421,27 +7139,27 @@
               "source_id": "287868_133409_M10181_1_28762"
             },
             {
-              "name": "Mac & Cheese",
+              "name": "Roasted Garlic Potatoes",
               "station": "Main",
               "station_type": "main",
-              "dish_key": "uci:mac-cheese",
+              "dish_key": "uci:roasted-garlic-potatoes",
               "nutrition": {
-                "kcal": 212.0,
-                "protein_g": 9.0,
-                "carbs_g": 23.8,
-                "fat_g": 9.4,
-                "fiber_g": 1.6,
-                "sugar_g": 3.4,
-                "sodium_mg": 272.1,
+                "kcal": 84.3,
+                "protein_g": 2.0,
+                "carbs_g": 16.7,
+                "fat_g": 1.3,
+                "fiber_g": 1.8,
+                "sugar_g": 1.3,
+                "sodium_mg": 87.5,
                 "serving": "N/A cup",
-                "sat_fat_g": 5.8,
-                "cholesterol_mg": 24.4,
-                "calcium_mg": 187.6,
-                "iron_mg": 0.9,
+                "sat_fat_g": 0.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 12.3,
+                "iron_mg": 0.8,
                 "potassium_mg": null,
-                "vitamin_c_mg": 0.0,
+                "vitamin_c_mg": 9.1,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 90.9
+                "vitamin_a_iu": 0.0
               },
               "allergens": [],
               "diets": [],
@@ -7449,7 +7167,7 @@
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "287868_133409_M32820_1_15998"
+              "source_id": "287868_133409_M9876_1_29904"
             },
             {
               "name": "Classic Cheese Pizza",
@@ -7718,6 +7436,35 @@
               "source_id": "287868_133409_A16075_1_521385"
             },
             {
+              "name": "Classic Grilled Cheese",
+              "station": "Grill/Deli",
+              "station_type": "bar",
+              "dish_key": "uci:classic-grilled-cheese",
+              "nutrition": {
+                "kcal": 314.9,
+                "protein_g": 10.0,
+                "carbs_g": 27.0,
+                "fat_g": 18.7,
+                "fiber_g": 0.2,
+                "sugar_g": 3.0,
+                "sodium_mg": 475.4,
+                "serving": "1 each",
+                "sat_fat_g": 10.0,
+                "cholesterol_mg": 18.9,
+                "calcium_mg": 219.6,
+                "iron_mg": 1.4,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 223.1
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M7941_1_36678"
+            },
+            {
               "name": "Chicken Cheesesteak",
               "station": "Grill/Deli",
               "station_type": "bar",
@@ -7959,6 +7706,35 @@
               "source_id": "287868_133409_M40899_1_46924"
             },
             {
+              "name": "Chicken & Wild Rice Soup",
+              "station": "Salad & Soup",
+              "station_type": "bar",
+              "dish_key": "uci:chicken-wild-rice-soup",
+              "nutrition": {
+                "kcal": 150.9,
+                "protein_g": 3.8,
+                "carbs_g": 15.4,
+                "fat_g": 8.2,
+                "fiber_g": 0.8,
+                "sugar_g": 1.3,
+                "sodium_mg": 718.0,
+                "serving": "6 fl oz",
+                "sat_fat_g": 3.7,
+                "cholesterol_mg": 23.3,
+                "calcium_mg": 26.5,
+                "iron_mg": 0.5,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M39263_1_26798"
+            },
+            {
               "name": "Chicken Noodle Soup",
               "station": "Salad & Soup",
               "station_type": "bar",
@@ -7990,38 +7766,6 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "287868_133409_M39261_1_10819"
-            },
-            {
-              "name": "Vegetarian Minestrone Soup",
-              "station": "Salad & Soup",
-              "station_type": "bar",
-              "dish_key": "uci:vegetarian-minestrone-soup",
-              "nutrition": {
-                "kcal": 58.1,
-                "protein_g": 2.7,
-                "carbs_g": 12.3,
-                "fat_g": 0.6,
-                "fiber_g": 2.3,
-                "sugar_g": 3.4,
-                "sodium_mg": 642.5,
-                "serving": "6 fl oz",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 46.9,
-                "iron_mg": 1.3,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "egg",
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "287868_133409_M39266_1_25245"
             },
             {
               "name": "Craveworthy® Chocolate Chip Cookie",
@@ -8058,22 +7802,22 @@
               "source_id": "287868_133409_M33063_1_31218"
             },
             {
-              "name": "Craveworthy®Sugar Cookie",
+              "name": "Craveworthy® Snickerdoodle Cookie",
               "station": "Desserts",
               "station_type": "dessert",
-              "dish_key": "uci:craveworthy-sugar-cookie",
+              "dish_key": "uci:craveworthy-snickerdoodle-cookie",
               "nutrition": {
-                "kcal": 231.8,
+                "kcal": 240.3,
                 "protein_g": 1.8,
-                "carbs_g": 33.1,
+                "carbs_g": 35.3,
                 "fat_g": 10.2,
-                "fiber_g": 0.3,
-                "sugar_g": 17.4,
+                "fiber_g": 0.4,
+                "sugar_g": 19.4,
                 "sodium_mg": 250.2,
-                "serving": "1 cookie",
+                "serving": "1 each",
                 "sat_fat_g": 6.5,
                 "cholesterol_mg": 39.4,
-                "calcium_mg": 8.4,
+                "calcium_mg": 10.2,
                 "iron_mg": 1.5,
                 "potassium_mg": null,
                 "vitamin_c_mg": 0.0,
@@ -8088,7 +7832,7 @@
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "287868_133409_M33187_1_16363"
+              "source_id": "287868_133409_M33189_1_38142"
             },
             {
               "name": "Baked Cheese Ravioli",
@@ -8489,6 +8233,35 @@
               "source_id": "287868_133409_A16075_1_521385"
             },
             {
+              "name": "Classic Grilled Cheese",
+              "station": "Grill/Deli",
+              "station_type": "bar",
+              "dish_key": "uci:classic-grilled-cheese",
+              "nutrition": {
+                "kcal": 314.9,
+                "protein_g": 10.0,
+                "carbs_g": 27.0,
+                "fat_g": 18.7,
+                "fiber_g": 0.2,
+                "sugar_g": 3.0,
+                "sodium_mg": 475.4,
+                "serving": "1 each",
+                "sat_fat_g": 10.0,
+                "cholesterol_mg": 18.9,
+                "calcium_mg": 219.6,
+                "iron_mg": 1.4,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 223.1
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M7941_1_36678"
+            },
+            {
               "name": "Chicken Cheesesteak",
               "station": "Grill/Deli",
               "station_type": "bar",
@@ -8730,6 +8503,35 @@
               "source_id": "287868_133409_M40899_1_46924"
             },
             {
+              "name": "Chicken & Wild Rice Soup",
+              "station": "Salad & Soup",
+              "station_type": "bar",
+              "dish_key": "uci:chicken-wild-rice-soup",
+              "nutrition": {
+                "kcal": 150.9,
+                "protein_g": 3.8,
+                "carbs_g": 15.4,
+                "fat_g": 8.2,
+                "fiber_g": 0.8,
+                "sugar_g": 1.3,
+                "sodium_mg": 718.0,
+                "serving": "6 fl oz",
+                "sat_fat_g": 3.7,
+                "cholesterol_mg": 23.3,
+                "calcium_mg": 26.5,
+                "iron_mg": 0.5,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M39263_1_26798"
+            },
+            {
               "name": "Chicken Noodle Soup",
               "station": "Salad & Soup",
               "station_type": "bar",
@@ -8761,38 +8563,6 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "287868_133409_M39261_1_10819"
-            },
-            {
-              "name": "Vegetarian Minestrone Soup",
-              "station": "Salad & Soup",
-              "station_type": "bar",
-              "dish_key": "uci:vegetarian-minestrone-soup",
-              "nutrition": {
-                "kcal": 58.1,
-                "protein_g": 2.7,
-                "carbs_g": 12.3,
-                "fat_g": 0.6,
-                "fiber_g": 2.3,
-                "sugar_g": 3.4,
-                "sodium_mg": 642.5,
-                "serving": "6 fl oz",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 46.9,
-                "iron_mg": 1.3,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "egg",
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "287868_133409_M39266_1_25245"
             },
             {
               "name": "Craveworthy® Chocolate Chip Cookie",
@@ -8829,22 +8599,22 @@
               "source_id": "287868_133409_M33063_1_31218"
             },
             {
-              "name": "Craveworthy®Sugar Cookie",
+              "name": "Craveworthy® Snickerdoodle Cookie",
               "station": "Desserts",
               "station_type": "dessert",
-              "dish_key": "uci:craveworthy-sugar-cookie",
+              "dish_key": "uci:craveworthy-snickerdoodle-cookie",
               "nutrition": {
-                "kcal": 231.8,
+                "kcal": 240.3,
                 "protein_g": 1.8,
-                "carbs_g": 33.1,
+                "carbs_g": 35.3,
                 "fat_g": 10.2,
-                "fiber_g": 0.3,
-                "sugar_g": 17.4,
+                "fiber_g": 0.4,
+                "sugar_g": 19.4,
                 "sodium_mg": 250.2,
-                "serving": "1 cookie",
+                "serving": "1 each",
                 "sat_fat_g": 6.5,
                 "cholesterol_mg": 39.4,
-                "calcium_mg": 8.4,
+                "calcium_mg": 10.2,
                 "iron_mg": 1.5,
                 "potassium_mg": null,
                 "vitamin_c_mg": 0.0,
@@ -8859,7 +8629,7 @@
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "287868_133409_M33187_1_16363"
+              "source_id": "287868_133409_M33189_1_38142"
             },
             {
               "name": "Baked Cheese Ravioli",
