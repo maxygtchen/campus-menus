@@ -1,7 +1,7 @@
 {
   "school": "ucd",
   "date": "2026-12-02",
-  "scraped_at": "2026-12-02T11:53:23+00:00",
+  "scraped_at": "2026-12-02T18:14:53+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -87,19 +87,19 @@
               "source_id": ""
             },
             {
-              "name": "Pork Breakfast Sausage Links",
+              "name": "Bacon",
               "station": "Red Zone",
               "station_type": "main",
-              "dish_key": "ucd:pork-breakfast-sausage-links",
+              "dish_key": "ucd:bacon",
               "nutrition": {
-                "kcal": 388.8,
-                "protein_g": 9.7,
-                "carbs_g": 1.6,
-                "fat_g": 37.3,
+                "kcal": 283.9,
+                "protein_g": 24.3,
+                "carbs_g": null,
+                "fat_g": 20.3,
                 "fiber_g": null,
-                "sugar_g": 1.6,
+                "sugar_g": null,
                 "sodium_mg": null,
-                "serving": "3.2 oz",
+                "serving": "2 oz",
                 "sat_fat_g": null,
                 "cholesterol_mg": null,
                 "calcium_mg": null,
@@ -112,6 +112,7 @@
               "allergens": [],
               "diets": [],
               "tags": [
+                "high_protein",
                 "lighter"
               ],
               "carbon_kg": null,
@@ -1500,46 +1501,6 @@
               "source_id": ""
             },
             {
-              "name": "Lemon Linguine Pasta Salad",
-              "station": "Green Zone",
-              "station_type": "main",
-              "dish_key": "ucd:lemon-linguine-pasta-salad",
-              "nutrition": {
-                "kcal": 100.0,
-                "protein_g": 3.6,
-                "carbs_g": 12.9,
-                "fat_g": 4.3,
-                "fiber_g": null,
-                "sugar_g": 1.4,
-                "sodium_mg": null,
-                "serving": "100 g",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "soy",
-                "wheat",
-                "gluten"
-              ],
-              "diets": [
-                "vegetarian",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
               "name": "Mexican Chicken Tortilla Soup",
               "station": "Green Zone",
               "station_type": "main",
@@ -1571,15 +1532,15 @@
               "source_id": ""
             },
             {
-              "name": "Green Chili Pozole Soup",
+              "name": "Masala Cauliflower Soup",
               "station": "Green Zone",
               "station_type": "main",
-              "dish_key": "ucd:green-chili-pozole-soup",
+              "dish_key": "ucd:masala-cauliflower-soup",
               "nutrition": {
-                "kcal": 44.0,
+                "kcal": 66.0,
                 "protein_g": 1.3,
-                "carbs_g": 7.0,
-                "fat_g": 1.5,
+                "carbs_g": 9.7,
+                "fat_g": 2.6,
                 "fiber_g": null,
                 "sugar_g": 1.8,
                 "sodium_mg": null,
@@ -2780,17 +2741,17 @@
           "end": "10:00",
           "items": [
             {
-              "name": "Build Your Own Omelette",
+              "name": "Build Your Own Omelette || Fried Eggs to Order",
               "station": "Yellow Zone",
               "station_type": "main",
-              "dish_key": "ucd:build-your-own-omelette",
+              "dish_key": "ucd:build-your-own-omelette-fried-eggs-to-order",
               "nutrition": {
-                "kcal": 97.7,
-                "protein_g": 6.6,
-                "carbs_g": 5.4,
-                "fat_g": 5.9,
+                "kcal": 68.0,
+                "protein_g": 4.7,
+                "carbs_g": 5.5,
+                "fat_g": 3.5,
                 "fiber_g": null,
-                "sugar_g": 2.8,
+                "sugar_g": 2.9,
                 "sodium_mg": null,
                 "serving": "100 g",
                 "sat_fat_g": null,
@@ -2929,10 +2890,10 @@
               "source_id": ""
             },
             {
-              "name": "Scrambled Tofu",
+              "name": "Scrambled Tofu || Just Egg (Plant-Based)",
               "station": "Yellow Zone",
               "station_type": "main",
-              "dish_key": "ucd:scrambled-tofu",
+              "dish_key": "ucd:scrambled-tofu-just-egg-plant-based",
               "nutrition": {
                 "kcal": 130.8,
                 "protein_g": 12.9,
@@ -3890,82 +3851,6 @@
               "source_id": ""
             },
             {
-              "name": "Hawaiian Pizza",
-              "station": "Yellow Zone",
-              "station_type": "main",
-              "dish_key": "ucd:hawaiian-pizza",
-              "nutrition": {
-                "kcal": 106.3,
-                "protein_g": 5.8,
-                "carbs_g": 12.6,
-                "fat_g": 3.6,
-                "fiber_g": null,
-                "sugar_g": 1.3,
-                "sodium_mg": null,
-                "serving": "2.23 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "soy",
-                "wheat",
-                "gluten"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Cheese and Tomato Pizza",
-              "station": "Yellow Zone",
-              "station_type": "main",
-              "dish_key": "ucd:cheese-and-tomato-pizza",
-              "nutrition": {
-                "kcal": 313.9,
-                "protein_g": 6.3,
-                "carbs_g": 13.3,
-                "fat_g": 27.2,
-                "fiber_g": null,
-                "sugar_g": 1.3,
-                "sodium_mg": null,
-                "serving": "3.48 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "soy",
-                "wheat",
-                "gluten"
-              ],
-              "diets": [
-                "vegetarian",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
               "name": "Build Your Own Nachos!",
               "station": "Blue Zone",
               "station_type": "main",
@@ -4183,81 +4068,6 @@
               "tags": [
                 "lighter",
                 "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Smoked Cheddar & Bacon Potato Salad",
-              "station": "Green Zone",
-              "station_type": "main",
-              "dish_key": "ucd:smoked-cheddar-bacon-potato-salad",
-              "nutrition": {
-                "kcal": 207.0,
-                "protein_g": null,
-                "carbs_g": 12.9,
-                "fat_g": 15.7,
-                "fiber_g": null,
-                "sugar_g": 1.4,
-                "sodium_mg": null,
-                "serving": "100 g",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "egg",
-                "soy"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Lemon Linguine Pasta Salad",
-              "station": "Green Zone",
-              "station_type": "main",
-              "dish_key": "ucd:lemon-linguine-pasta-salad",
-              "nutrition": {
-                "kcal": 100.0,
-                "protein_g": 3.6,
-                "carbs_g": 12.9,
-                "fat_g": 4.3,
-                "fiber_g": null,
-                "sugar_g": 1.4,
-                "sodium_mg": null,
-                "serving": "100 g",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "soy",
-                "wheat",
-                "gluten"
-              ],
-              "diets": [
-                "vegetarian",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
               ],
               "carbon_kg": null,
               "source_id": ""
@@ -5629,43 +5439,6 @@
               "source_id": ""
             },
             {
-              "name": "Scrambled Egg",
-              "station": "Yellow Zone",
-              "station_type": "main",
-              "dish_key": "ucd:scrambled-egg",
-              "nutrition": {
-                "kcal": 138.8,
-                "protein_g": 10.9,
-                "carbs_g": 1.8,
-                "fat_g": 9.5,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "3.05 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "egg"
-              ],
-              "diets": [
-                "vegetarian",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
               "name": "Bacon",
               "station": "Yellow Zone",
               "station_type": "main",
@@ -5735,10 +5508,10 @@
               "source_id": ""
             },
             {
-              "name": "Build Your Own Omelette",
+              "name": "Assorted Wednesday Scrambles!",
               "station": "Yellow Zone",
               "station_type": "main",
-              "dish_key": "ucd:build-your-own-omelette",
+              "dish_key": "ucd:assorted-wednesday-scrambles",
               "nutrition": {
                 "kcal": 97.7,
                 "protein_g": 6.6,
@@ -5765,80 +5538,6 @@
               "diets": [],
               "tags": [
                 "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Fried Eggs to Order",
-              "station": "Yellow Zone",
-              "station_type": "main",
-              "dish_key": "ucd:fried-eggs-to-order",
-              "nutrition": {
-                "kcal": 196.0,
-                "protein_g": 7.1,
-                "carbs_g": 0.4,
-                "fat_g": 18.8,
-                "fiber_g": null,
-                "sugar_g": 0.2,
-                "sodium_mg": null,
-                "serving": "2.47 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "egg"
-              ],
-              "diets": [
-                "vegetarian",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Scrambled Egg Whites",
-              "station": "Yellow Zone",
-              "station_type": "main",
-              "dish_key": "ucd:scrambled-egg-whites",
-              "nutrition": {
-                "kcal": 121.3,
-                "protein_g": 12.3,
-                "carbs_g": null,
-                "fat_g": 7.0,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "4.25 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "egg"
-              ],
-              "diets": [
-                "vegetarian",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
               ],
               "carbon_kg": null,
               "source_id": ""
