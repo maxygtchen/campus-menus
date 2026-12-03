@@ -1,7 +1,7 @@
 {
   "school": "ucsb",
   "date": "2026-12-03",
-  "scraped_at": "2026-12-03T16:00:26+00:00",
+  "scraped_at": "2026-12-03T22:10:38+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -729,6 +729,39 @@
               "source_id": ""
             },
             {
+              "name": "Carrot & Raisin Salad",
+              "station": "Salads",
+              "station_type": "bar",
+              "dish_key": "ucsb:carrot-raisin-salad",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
               "name": "Jicama Pico De Gallo",
               "station": "Salads",
               "station_type": "bar",
@@ -952,6 +985,39 @@
               "station": "Grill (Cafe)",
               "station_type": "main",
               "dish_key": "ucsb:grilled-cheese-on-sourdough",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Grilled Cheese on White",
+              "station": "Grill (Cafe)",
+              "station_type": "main",
+              "dish_key": "ucsb:grilled-cheese-on-white",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1207,6 +1273,39 @@
               ],
               "tags": [
                 "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Cinnamon Roll",
+              "station": "Bakery",
+              "station_type": "dessert",
+              "dish_key": "ucsb:cinnamon-roll",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
               ],
               "carbon_kg": null,
               "source_id": ""
@@ -6843,10 +6942,10 @@
               "source_id": ""
             },
             {
-              "name": "Miso Broth Soup with Spinach",
+              "name": "Caldo de Marisco",
               "station": "Greens & Grains",
               "station_type": "main",
-              "dish_key": "ucsb:miso-broth-soup-with-spinach",
+              "dish_key": "ucsb:caldo-de-marisco",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -6866,12 +6965,8 @@
                 "vitamin_a_iu": null
               },
               "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
+              "diets": [],
+              "tags": [],
               "carbon_kg": null,
               "source_id": ""
             },
@@ -8193,10 +8288,10 @@
               "source_id": ""
             },
             {
-              "name": "Pecan & Squash & Sprout Stuffin(v",
+              "name": "Pecan & Squash Stuffing",
               "station": "Chef's Choice",
               "station_type": "main",
-              "dish_key": "ucsb:pecan-squash-sprout-stuffin-v",
+              "dish_key": "ucsb:pecan-squash-stuffing",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -8216,8 +8311,12 @@
                 "vitamin_a_iu": null
               },
               "allergens": [],
-              "diets": [],
-              "tags": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
               "carbon_kg": null,
               "source_id": ""
             },
