@@ -1,7 +1,7 @@
 {
   "school": "uci",
   "date": "2026-12-04",
-  "scraped_at": "2026-12-04T11:33:11+00:00",
+  "scraped_at": "2026-12-04T21:32:26+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -380,60 +380,27 @@
               "source_id": "1923_101628_M34864_1_2837"
             },
             {
-              "name": "Broccoli Cheddar Soup",
+              "name": "Cheddar Cauliflower Soup",
               "station": "Soups",
               "station_type": "side",
-              "dish_key": "uci:broccoli-cheddar-soup",
+              "dish_key": "uci:cheddar-cauliflower-soup",
               "nutrition": {
-                "kcal": 183.1,
-                "protein_g": 7.5,
-                "carbs_g": 11.7,
+                "kcal": 183.6,
+                "protein_g": 7.3,
+                "carbs_g": 12.0,
                 "fat_g": 12.2,
-                "fiber_g": 1.4,
-                "sugar_g": 3.8,
-                "sodium_mg": 335.6,
+                "fiber_g": 1.1,
+                "sugar_g": 4.1,
+                "sodium_mg": 315.9,
                 "serving": "6 fl oz",
                 "sat_fat_g": 6.0,
                 "cholesterol_mg": 17.8,
-                "calcium_mg": 205.4,
-                "iron_mg": 0.7,
-                "potassium_mg": null,
-                "vitamin_c_mg": 18.7,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 152.7
-              },
-              "allergens": [
-                "milk",
-                "soy",
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "1923_101628_M34422_1_35949"
-            },
-            {
-              "name": "Roasted Corn Chowder",
-              "station": "Soups",
-              "station_type": "side",
-              "dish_key": "uci:roasted-corn-chowder",
-              "nutrition": {
-                "kcal": 153.4,
-                "protein_g": 3.1,
-                "carbs_g": 19.4,
-                "fat_g": 7.8,
-                "fiber_g": 1.5,
-                "sugar_g": 3.0,
-                "sodium_mg": 318.9,
-                "serving": "6 fl oz",
-                "sat_fat_g": 2.9,
-                "cholesterol_mg": 2.1,
-                "calcium_mg": 35.0,
+                "calcium_mg": 195.2,
                 "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 8.6,
+                "vitamin_c_mg": 17.7,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 92.4
+                "vitamin_a_iu": 136.1
               },
               "allergens": [
                 "milk",
@@ -443,7 +410,40 @@
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1923_101628_M34474_1_14390"
+              "source_id": "1923_101628_M34427_1_22516"
+            },
+            {
+              "name": "Chicken & Roasted Corn Chowder",
+              "station": "Soups",
+              "station_type": "side",
+              "dish_key": "uci:chicken-roasted-corn-chowder",
+              "nutrition": {
+                "kcal": 200.2,
+                "protein_g": 9.0,
+                "carbs_g": 20.8,
+                "fat_g": 9.3,
+                "fiber_g": 1.4,
+                "sugar_g": 4.8,
+                "sodium_mg": 331.0,
+                "serving": "6 fl oz",
+                "sat_fat_g": 3.9,
+                "cholesterol_mg": 385.9,
+                "calcium_mg": 77.2,
+                "iron_mg": 0.7,
+                "potassium_mg": null,
+                "vitamin_c_mg": 6.6,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 88.3
+              },
+              "allergens": [
+                "milk",
+                "soy",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M34479_1_31711"
             }
           ]
         },
@@ -549,6 +549,73 @@
               "source_id": "1923_101628_M9734_1_38425"
             },
             {
+              "name": "Turmeric Tofu Scramble",
+              "station": "The Twisted Root",
+              "station_type": "main",
+              "dish_key": "uci:turmeric-tofu-scramble",
+              "nutrition": {
+                "kcal": 213.9,
+                "protein_g": 21.7,
+                "carbs_g": 4.3,
+                "fat_g": 12.2,
+                "fiber_g": 3.3,
+                "sugar_g": 0.7,
+                "sodium_mg": 155.0,
+                "serving": "N/A cup",
+                "sat_fat_g": 2.7,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 117.2,
+                "iron_mg": 3.0,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "soy"
+              ],
+              "diets": [],
+              "tags": [
+                "high_protein",
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M34970_1_48101"
+            },
+            {
+              "name": "Vegan Banana Bread- UCI",
+              "station": "The Twisted Root",
+              "station_type": "main",
+              "dish_key": "uci:vegan-banana-bread-uci",
+              "nutrition": {
+                "kcal": 123.1,
+                "protein_g": 1.1,
+                "carbs_g": 19.0,
+                "fat_g": 5.1,
+                "fiber_g": 0.6,
+                "sugar_g": 10.3,
+                "sodium_mg": 64.6,
+                "serving": "N/A piece",
+                "sat_fat_g": 0.6,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 13.4,
+                "iron_mg": 0.5,
+                "potassium_mg": null,
+                "vitamin_c_mg": 1.2,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 0.3
+              },
+              "allergens": [
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1923_101628_L397264_1_486218"
+            },
+            {
               "name": "Cinnamon-Sugar Donut",
               "station": "Bakery",
               "station_type": "dessert",
@@ -581,6 +648,35 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "1923_101628_M599_1_7382"
+            },
+            {
+              "name": "Danish Pastry",
+              "station": "Bakery",
+              "station_type": "dessert",
+              "dish_key": "uci:danish-pastry",
+              "nutrition": {
+                "kcal": 122.8,
+                "protein_g": 1.7,
+                "carbs_g": 17.2,
+                "fat_g": 6.0,
+                "fiber_g": 0.3,
+                "sugar_g": 6.6,
+                "sodium_mg": 144.4,
+                "serving": "1 each",
+                "sat_fat_g": 3.0,
+                "cholesterol_mg": 3.7,
+                "calcium_mg": 11.3,
+                "iron_mg": 0.7,
+                "potassium_mg": null,
+                "vitamin_c_mg": 5.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 20.5
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M20278_1_13971"
             },
             {
               "name": "Assorted Muffin UCI",
@@ -1084,60 +1180,27 @@
               "source_id": "1923_101628_M34864_1_2837"
             },
             {
-              "name": "Broccoli Cheddar Soup",
+              "name": "Cheddar Cauliflower Soup",
               "station": "Soups",
               "station_type": "side",
-              "dish_key": "uci:broccoli-cheddar-soup",
+              "dish_key": "uci:cheddar-cauliflower-soup",
               "nutrition": {
-                "kcal": 183.1,
-                "protein_g": 7.5,
-                "carbs_g": 11.7,
+                "kcal": 183.6,
+                "protein_g": 7.3,
+                "carbs_g": 12.0,
                 "fat_g": 12.2,
-                "fiber_g": 1.4,
-                "sugar_g": 3.8,
-                "sodium_mg": 335.6,
+                "fiber_g": 1.1,
+                "sugar_g": 4.1,
+                "sodium_mg": 315.9,
                 "serving": "6 fl oz",
                 "sat_fat_g": 6.0,
                 "cholesterol_mg": 17.8,
-                "calcium_mg": 205.4,
-                "iron_mg": 0.7,
-                "potassium_mg": null,
-                "vitamin_c_mg": 18.7,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 152.7
-              },
-              "allergens": [
-                "milk",
-                "soy",
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "1923_101628_M34422_1_35949"
-            },
-            {
-              "name": "Roasted Corn Chowder",
-              "station": "Soups",
-              "station_type": "side",
-              "dish_key": "uci:roasted-corn-chowder",
-              "nutrition": {
-                "kcal": 153.4,
-                "protein_g": 3.1,
-                "carbs_g": 19.4,
-                "fat_g": 7.8,
-                "fiber_g": 1.5,
-                "sugar_g": 3.0,
-                "sodium_mg": 318.9,
-                "serving": "6 fl oz",
-                "sat_fat_g": 2.9,
-                "cholesterol_mg": 2.1,
-                "calcium_mg": 35.0,
+                "calcium_mg": 195.2,
                 "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 8.6,
+                "vitamin_c_mg": 17.7,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 92.4
+                "vitamin_a_iu": 136.1
               },
               "allergens": [
                 "milk",
@@ -1147,7 +1210,40 @@
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1923_101628_M34474_1_14390"
+              "source_id": "1923_101628_M34427_1_22516"
+            },
+            {
+              "name": "Chicken & Roasted Corn Chowder",
+              "station": "Soups",
+              "station_type": "side",
+              "dish_key": "uci:chicken-roasted-corn-chowder",
+              "nutrition": {
+                "kcal": 200.2,
+                "protein_g": 9.0,
+                "carbs_g": 20.8,
+                "fat_g": 9.3,
+                "fiber_g": 1.4,
+                "sugar_g": 4.8,
+                "sodium_mg": 331.0,
+                "serving": "6 fl oz",
+                "sat_fat_g": 3.9,
+                "cholesterol_mg": 385.9,
+                "calcium_mg": 77.2,
+                "iron_mg": 0.7,
+                "potassium_mg": null,
+                "vitamin_c_mg": 6.6,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 88.3
+              },
+              "allergens": [
+                "milk",
+                "soy",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M34479_1_31711"
             }
           ]
         },
@@ -1359,37 +1455,6 @@
               "source_id": "1923_101628_L248459_1_482650"
             },
             {
-              "name": "Szechuan Shrimp",
-              "station": "Home",
-              "station_type": "main",
-              "dish_key": "uci:szechuan-shrimp",
-              "nutrition": {
-                "kcal": 72.4,
-                "protein_g": 6.1,
-                "carbs_g": 8.5,
-                "fat_g": 2.0,
-                "fiber_g": 1.2,
-                "sugar_g": 5.1,
-                "sodium_mg": 884.9,
-                "serving": "N/A cup",
-                "sat_fat_g": 0.2,
-                "cholesterol_mg": 35.8,
-                "calcium_mg": 30.8,
-                "iron_mg": 1.1,
-                "potassium_mg": null,
-                "vitamin_c_mg": 23.0,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 61.8
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1923_101628_M16593_1_17133"
-            },
-            {
               "name": "Marinated Green Beans",
               "station": "Home",
               "station_type": "main",
@@ -1557,35 +1622,38 @@
               "source_id": "1923_101628_M40418_1_30821"
             },
             {
-              "name": "Southwest Black Bean & Rice Burrito",
-              "station": "The Twisted Root",
-              "station_type": "main",
-              "dish_key": "uci:southwest-black-bean-rice-burrito",
+              "name": "Tuna Melt",
+              "station": "Deli",
+              "station_type": "bar",
+              "dish_key": "uci:tuna-melt",
               "nutrition": {
-                "kcal": 470.3,
-                "protein_g": 13.6,
-                "carbs_g": 76.6,
-                "fat_g": 13.8,
-                "fiber_g": 6.3,
-                "sugar_g": 4.7,
-                "sodium_mg": 859.0,
-                "serving": "1 each",
-                "sat_fat_g": 4.6,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 162.4,
-                "iron_mg": 4.5,
+                "kcal": 215.9,
+                "protein_g": 11.3,
+                "carbs_g": 12.1,
+                "fat_g": 13.1,
+                "fiber_g": 0.6,
+                "sugar_g": 1.0,
+                "sodium_mg": 322.3,
+                "serving": "N/A each",
+                "sat_fat_g": 4.2,
+                "cholesterol_mg": 28.3,
+                "calcium_mg": 140.6,
+                "iron_mg": 0.8,
                 "potassium_mg": null,
-                "vitamin_c_mg": 18.1,
+                "vitamin_c_mg": 0.3,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 29.4
+                "vitamin_a_iu": 43.7
               },
               "allergens": [
+                "milk",
+                "egg",
+                "fish",
                 "wheat"
               ],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1923_101628_M33538_1_46913"
+              "source_id": "1923_101628_M7975_1_392263"
             },
             {
               "name": "Roasted Cauliflower",
@@ -1683,60 +1751,27 @@
               "source_id": "1923_101628_M34864_1_2837"
             },
             {
-              "name": "Broccoli Cheddar Soup",
+              "name": "Cheddar Cauliflower Soup",
               "station": "Soups",
               "station_type": "side",
-              "dish_key": "uci:broccoli-cheddar-soup",
+              "dish_key": "uci:cheddar-cauliflower-soup",
               "nutrition": {
-                "kcal": 183.1,
-                "protein_g": 7.5,
-                "carbs_g": 11.7,
+                "kcal": 183.6,
+                "protein_g": 7.3,
+                "carbs_g": 12.0,
                 "fat_g": 12.2,
-                "fiber_g": 1.4,
-                "sugar_g": 3.8,
-                "sodium_mg": 335.6,
+                "fiber_g": 1.1,
+                "sugar_g": 4.1,
+                "sodium_mg": 315.9,
                 "serving": "6 fl oz",
                 "sat_fat_g": 6.0,
                 "cholesterol_mg": 17.8,
-                "calcium_mg": 205.4,
-                "iron_mg": 0.7,
-                "potassium_mg": null,
-                "vitamin_c_mg": 18.7,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 152.7
-              },
-              "allergens": [
-                "milk",
-                "soy",
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "1923_101628_M34422_1_35949"
-            },
-            {
-              "name": "Roasted Corn Chowder",
-              "station": "Soups",
-              "station_type": "side",
-              "dish_key": "uci:roasted-corn-chowder",
-              "nutrition": {
-                "kcal": 153.4,
-                "protein_g": 3.1,
-                "carbs_g": 19.4,
-                "fat_g": 7.8,
-                "fiber_g": 1.5,
-                "sugar_g": 3.0,
-                "sodium_mg": 318.9,
-                "serving": "6 fl oz",
-                "sat_fat_g": 2.9,
-                "cholesterol_mg": 2.1,
-                "calcium_mg": 35.0,
+                "calcium_mg": 195.2,
                 "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 8.6,
+                "vitamin_c_mg": 17.7,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 92.4
+                "vitamin_a_iu": 136.1
               },
               "allergens": [
                 "milk",
@@ -1746,7 +1781,40 @@
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1923_101628_M34474_1_14390"
+              "source_id": "1923_101628_M34427_1_22516"
+            },
+            {
+              "name": "Chicken & Roasted Corn Chowder",
+              "station": "Soups",
+              "station_type": "side",
+              "dish_key": "uci:chicken-roasted-corn-chowder",
+              "nutrition": {
+                "kcal": 200.2,
+                "protein_g": 9.0,
+                "carbs_g": 20.8,
+                "fat_g": 9.3,
+                "fiber_g": 1.4,
+                "sugar_g": 4.8,
+                "sodium_mg": 331.0,
+                "serving": "6 fl oz",
+                "sat_fat_g": 3.9,
+                "cholesterol_mg": 385.9,
+                "calcium_mg": 77.2,
+                "iron_mg": 0.7,
+                "potassium_mg": null,
+                "vitamin_c_mg": 6.6,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 88.3
+              },
+              "allergens": [
+                "milk",
+                "soy",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M34479_1_31711"
             },
             {
               "name": "Frosted Yellow Cupcake- UCI",
@@ -1881,6 +1949,40 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "1923_101628_M33187_1_16363"
+            },
+            {
+              "name": "Cookie & Brownie Pudding Parfait",
+              "station": "Bakery",
+              "station_type": "dessert",
+              "dish_key": "uci:cookie-brownie-pudding-parfait",
+              "nutrition": {
+                "kcal": 175.7,
+                "protein_g": 1.5,
+                "carbs_g": 30.4,
+                "fat_g": 5.5,
+                "fiber_g": 0.8,
+                "sugar_g": 21.6,
+                "sodium_mg": 173.2,
+                "serving": "1 each",
+                "sat_fat_g": 3.4,
+                "cholesterol_mg": 0.1,
+                "calcium_mg": 10.0,
+                "iron_mg": 6.7,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk",
+                "egg",
+                "soy",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M17169_1_35497"
             }
           ]
         },
@@ -2320,60 +2422,27 @@
               "source_id": "1923_101628_M34864_1_2837"
             },
             {
-              "name": "Broccoli Cheddar Soup",
+              "name": "Cheddar Cauliflower Soup",
               "station": "Soups",
               "station_type": "side",
-              "dish_key": "uci:broccoli-cheddar-soup",
+              "dish_key": "uci:cheddar-cauliflower-soup",
               "nutrition": {
-                "kcal": 183.1,
-                "protein_g": 7.5,
-                "carbs_g": 11.7,
+                "kcal": 183.6,
+                "protein_g": 7.3,
+                "carbs_g": 12.0,
                 "fat_g": 12.2,
-                "fiber_g": 1.4,
-                "sugar_g": 3.8,
-                "sodium_mg": 335.6,
+                "fiber_g": 1.1,
+                "sugar_g": 4.1,
+                "sodium_mg": 315.9,
                 "serving": "6 fl oz",
                 "sat_fat_g": 6.0,
                 "cholesterol_mg": 17.8,
-                "calcium_mg": 205.4,
-                "iron_mg": 0.7,
-                "potassium_mg": null,
-                "vitamin_c_mg": 18.7,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 152.7
-              },
-              "allergens": [
-                "milk",
-                "soy",
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "1923_101628_M34422_1_35949"
-            },
-            {
-              "name": "Roasted Corn Chowder",
-              "station": "Soups",
-              "station_type": "side",
-              "dish_key": "uci:roasted-corn-chowder",
-              "nutrition": {
-                "kcal": 153.4,
-                "protein_g": 3.1,
-                "carbs_g": 19.4,
-                "fat_g": 7.8,
-                "fiber_g": 1.5,
-                "sugar_g": 3.0,
-                "sodium_mg": 318.9,
-                "serving": "6 fl oz",
-                "sat_fat_g": 2.9,
-                "cholesterol_mg": 2.1,
-                "calcium_mg": 35.0,
+                "calcium_mg": 195.2,
                 "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 8.6,
+                "vitamin_c_mg": 17.7,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 92.4
+                "vitamin_a_iu": 136.1
               },
               "allergens": [
                 "milk",
@@ -2383,7 +2452,40 @@
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1923_101628_M34474_1_14390"
+              "source_id": "1923_101628_M34427_1_22516"
+            },
+            {
+              "name": "Chicken & Roasted Corn Chowder",
+              "station": "Soups",
+              "station_type": "side",
+              "dish_key": "uci:chicken-roasted-corn-chowder",
+              "nutrition": {
+                "kcal": 200.2,
+                "protein_g": 9.0,
+                "carbs_g": 20.8,
+                "fat_g": 9.3,
+                "fiber_g": 1.4,
+                "sugar_g": 4.8,
+                "sodium_mg": 331.0,
+                "serving": "6 fl oz",
+                "sat_fat_g": 3.9,
+                "cholesterol_mg": 385.9,
+                "calcium_mg": 77.2,
+                "iron_mg": 0.7,
+                "potassium_mg": null,
+                "vitamin_c_mg": 6.6,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 88.3
+              },
+              "allergens": [
+                "milk",
+                "soy",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M34479_1_31711"
             },
             {
               "name": "Frosted Yellow Cupcake- UCI",
@@ -2568,6 +2670,40 @@
               "source_id": "1821_122168_M40391_1_28974"
             },
             {
+              "name": "Margherita Pizza",
+              "station": "Hearth",
+              "station_type": "main",
+              "dish_key": "uci:margherita-pizza",
+              "nutrition": {
+                "kcal": 340.6,
+                "protein_g": 14.5,
+                "carbs_g": 45.3,
+                "fat_g": 11.5,
+                "fiber_g": 2.0,
+                "sugar_g": 3.2,
+                "sodium_mg": 746.7,
+                "serving": "N/A cut",
+                "sat_fat_g": 6.7,
+                "cholesterol_mg": 25.5,
+                "calcium_mg": 186.0,
+                "iron_mg": 2.9,
+                "potassium_mg": null,
+                "vitamin_c_mg": 9.6,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 64.9
+              },
+              "allergens": [
+                "milk",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M40410_1_41179"
+            },
+            {
               "name": "Pepperoni Pizza",
               "station": "Hearth",
               "station_type": "main",
@@ -2837,64 +2973,62 @@
               "source_id": "1821_122168_M9879_1_19500"
             },
             {
-              "name": "Pasta Fagioli",
+              "name": "Chunky Potato Chowder",
               "station": "Soups ",
               "station_type": "side",
-              "dish_key": "uci:pasta-fagioli",
+              "dish_key": "uci:chunky-potato-chowder",
               "nutrition": {
-                "kcal": 99.7,
-                "protein_g": 3.7,
-                "carbs_g": 17.0,
-                "fat_g": 2.4,
-                "fiber_g": 2.8,
-                "sugar_g": 3.5,
-                "sodium_mg": 301.0,
+                "kcal": 172.7,
+                "protein_g": 6.2,
+                "carbs_g": 22.9,
+                "fat_g": 6.5,
+                "fiber_g": 1.4,
+                "sugar_g": 5.0,
+                "sodium_mg": 285.1,
                 "serving": "6 fl oz",
-                "sat_fat_g": 0.3,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 34.6,
-                "iron_mg": 1.2,
+                "sat_fat_g": 2.3,
+                "cholesterol_mg": 13.6,
+                "calcium_mg": 85.8,
+                "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 5.4,
+                "vitamin_c_mg": 12.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 70.1
-              },
-              "allergens": [
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M34459_1_40316"
-            },
-            {
-              "name": "New England Clam Chowder",
-              "station": "Soups ",
-              "station_type": "side",
-              "dish_key": "uci:new-england-clam-chowder",
-              "nutrition": {
-                "kcal": 174.3,
-                "protein_g": 7.1,
-                "carbs_g": 16.3,
-                "fat_g": 9.0,
-                "fiber_g": 0.9,
-                "sugar_g": 3.9,
-                "sodium_mg": 857.7,
-                "serving": "6 fl oz",
-                "sat_fat_g": 3.7,
-                "cholesterol_mg": 17.4,
-                "calcium_mg": 80.8,
-                "iron_mg": 1.1,
-                "potassium_mg": null,
-                "vitamin_c_mg": 4.9,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 86.3
+                "vitamin_a_iu": 31.0
               },
               "allergens": [],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1821_122168_M34477_1_31468"
+              "source_id": "1821_122168_M34478_1_23516"
+            },
+            {
+              "name": "Moroccan Chickpea Soup",
+              "station": "Soups ",
+              "station_type": "side",
+              "dish_key": "uci:moroccan-chickpea-soup",
+              "nutrition": {
+                "kcal": 72.4,
+                "protein_g": 2.2,
+                "carbs_g": 11.1,
+                "fat_g": 2.5,
+                "fiber_g": 2.2,
+                "sugar_g": 3.1,
+                "sodium_mg": 303.5,
+                "serving": "6 fl oz",
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 26.8,
+                "iron_mg": 1.1,
+                "potassium_mg": null,
+                "vitamin_c_mg": 6.7,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 91.5
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M34442_1_40422"
             },
             {
               "name": "Dinner Roll",
@@ -3071,38 +3205,37 @@
               "source_id": "1821_122168_M35609_1_26587"
             },
             {
-              "name": "Turmeric Tofu Scramble",
+              "name": "Tofu-Potato Hash",
               "station": "The Twisted Root",
               "station_type": "main",
-              "dish_key": "uci:turmeric-tofu-scramble",
+              "dish_key": "uci:tofu-potato-hash",
               "nutrition": {
-                "kcal": 213.9,
-                "protein_g": 21.7,
-                "carbs_g": 4.3,
-                "fat_g": 12.2,
-                "fiber_g": 3.3,
-                "sugar_g": 0.7,
-                "sodium_mg": 155.0,
-                "serving": "N/A cup",
-                "sat_fat_g": 2.7,
+                "kcal": 135.4,
+                "protein_g": 8.5,
+                "carbs_g": 11.8,
+                "fat_g": 6.2,
+                "fiber_g": 2.7,
+                "sugar_g": 2.7,
+                "sodium_mg": 289.0,
+                "serving": "1 serving",
+                "sat_fat_g": 1.2,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 117.2,
-                "iron_mg": 3.0,
+                "calcium_mg": 64.5,
+                "iron_mg": 1.1,
                 "potassium_mg": null,
-                "vitamin_c_mg": 0.0,
+                "vitamin_c_mg": 17.1,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 0.0
+                "vitamin_a_iu": 5.2
               },
               "allergens": [
                 "soy"
               ],
               "diets": [],
               "tags": [
-                "high_protein",
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1821_122168_M34970_1_48101"
+              "source_id": "1821_122168_M21908_1_16066"
             },
             {
               "name": "Pork Sausage Patty",
@@ -3265,31 +3398,31 @@
               "source_id": "1821_122168_M20278_1_13971"
             },
             {
-              "name": "Assorted Muffin UCI",
+              "name": "Iced Cinnamon Roll",
               "station": "Honeycakes",
               "station_type": "main",
-              "dish_key": "uci:assorted-muffin-uci",
+              "dish_key": "uci:iced-cinnamon-roll",
               "nutrition": {
-                "kcal": 211.4,
-                "protein_g": 2.7,
-                "carbs_g": 31.6,
-                "fat_g": 8.1,
-                "fiber_g": 0.5,
-                "sugar_g": 12.8,
-                "sodium_mg": 113.5,
-                "serving": "1 muffin",
-                "sat_fat_g": 2.0,
-                "cholesterol_mg": 19.4,
-                "calcium_mg": 18.1,
-                "iron_mg": 1.0,
+                "kcal": 202.1,
+                "protein_g": 3.0,
+                "carbs_g": 30.8,
+                "fat_g": 7.7,
+                "fiber_g": 0.8,
+                "sugar_g": 16.1,
+                "sodium_mg": 245.3,
+                "serving": "1 roll",
+                "sat_fat_g": 4.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 1.3,
                 "potassium_mg": null,
-                "vitamin_c_mg": null,
+                "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": null
+                "vitamin_a_iu": 0.0
               },
               "allergens": [
                 "milk",
-                "egg",
+                "soy",
                 "wheat"
               ],
               "diets": [],
@@ -3297,38 +3430,7 @@
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1821_122168_L397529_1_467499"
-            },
-            {
-              "name": "Croissant",
-              "station": "Honeycakes",
-              "station_type": "main",
-              "dish_key": "uci:croissant",
-              "nutrition": {
-                "kcal": 370.8,
-                "protein_g": 8.5,
-                "carbs_g": 47.6,
-                "fat_g": 17.0,
-                "fiber_g": 1.2,
-                "sugar_g": 7.1,
-                "sodium_mg": 425.2,
-                "serving": "1 each",
-                "sat_fat_g": 9.4,
-                "cholesterol_mg": 41.7,
-                "calcium_mg": 23.8,
-                "iron_mg": 3.0,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M35964_1_7802"
+              "source_id": "1821_122168_M16738_1_37395"
             },
             {
               "name": "Cream of Wheat",
@@ -3463,6 +3565,40 @@
               ],
               "carbon_kg": null,
               "source_id": "1821_122168_M40391_1_28974"
+            },
+            {
+              "name": "Margherita Pizza",
+              "station": "Hearth",
+              "station_type": "main",
+              "dish_key": "uci:margherita-pizza",
+              "nutrition": {
+                "kcal": 340.6,
+                "protein_g": 14.5,
+                "carbs_g": 45.3,
+                "fat_g": 11.5,
+                "fiber_g": 2.0,
+                "sugar_g": 3.2,
+                "sodium_mg": 746.7,
+                "serving": "N/A cut",
+                "sat_fat_g": 6.7,
+                "cholesterol_mg": 25.5,
+                "calcium_mg": 186.0,
+                "iron_mg": 2.9,
+                "potassium_mg": null,
+                "vitamin_c_mg": 9.6,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 64.9
+              },
+              "allergens": [
+                "milk",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M40410_1_41179"
             },
             {
               "name": "Pepperoni Pizza",
@@ -3734,64 +3870,62 @@
               "source_id": "1821_122168_M9879_1_19500"
             },
             {
-              "name": "Pasta Fagioli",
+              "name": "Chunky Potato Chowder",
               "station": "Soups ",
               "station_type": "side",
-              "dish_key": "uci:pasta-fagioli",
+              "dish_key": "uci:chunky-potato-chowder",
               "nutrition": {
-                "kcal": 99.7,
-                "protein_g": 3.7,
-                "carbs_g": 17.0,
-                "fat_g": 2.4,
-                "fiber_g": 2.8,
-                "sugar_g": 3.5,
-                "sodium_mg": 301.0,
+                "kcal": 172.7,
+                "protein_g": 6.2,
+                "carbs_g": 22.9,
+                "fat_g": 6.5,
+                "fiber_g": 1.4,
+                "sugar_g": 5.0,
+                "sodium_mg": 285.1,
                 "serving": "6 fl oz",
-                "sat_fat_g": 0.3,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 34.6,
-                "iron_mg": 1.2,
+                "sat_fat_g": 2.3,
+                "cholesterol_mg": 13.6,
+                "calcium_mg": 85.8,
+                "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 5.4,
+                "vitamin_c_mg": 12.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 70.1
-              },
-              "allergens": [
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M34459_1_40316"
-            },
-            {
-              "name": "New England Clam Chowder",
-              "station": "Soups ",
-              "station_type": "side",
-              "dish_key": "uci:new-england-clam-chowder",
-              "nutrition": {
-                "kcal": 174.3,
-                "protein_g": 7.1,
-                "carbs_g": 16.3,
-                "fat_g": 9.0,
-                "fiber_g": 0.9,
-                "sugar_g": 3.9,
-                "sodium_mg": 857.7,
-                "serving": "6 fl oz",
-                "sat_fat_g": 3.7,
-                "cholesterol_mg": 17.4,
-                "calcium_mg": 80.8,
-                "iron_mg": 1.1,
-                "potassium_mg": null,
-                "vitamin_c_mg": 4.9,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 86.3
+                "vitamin_a_iu": 31.0
               },
               "allergens": [],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1821_122168_M34477_1_31468"
+              "source_id": "1821_122168_M34478_1_23516"
+            },
+            {
+              "name": "Moroccan Chickpea Soup",
+              "station": "Soups ",
+              "station_type": "side",
+              "dish_key": "uci:moroccan-chickpea-soup",
+              "nutrition": {
+                "kcal": 72.4,
+                "protein_g": 2.2,
+                "carbs_g": 11.1,
+                "fat_g": 2.5,
+                "fiber_g": 2.2,
+                "sugar_g": 3.1,
+                "sodium_mg": 303.5,
+                "serving": "6 fl oz",
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 26.8,
+                "iron_mg": 1.1,
+                "potassium_mg": null,
+                "vitamin_c_mg": 6.7,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 91.5
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M34442_1_40422"
             },
             {
               "name": "Dinner Roll",
@@ -4034,6 +4168,40 @@
               ],
               "carbon_kg": null,
               "source_id": "1821_122168_M40391_1_28974"
+            },
+            {
+              "name": "Margherita Pizza",
+              "station": "Hearth",
+              "station_type": "main",
+              "dish_key": "uci:margherita-pizza",
+              "nutrition": {
+                "kcal": 340.6,
+                "protein_g": 14.5,
+                "carbs_g": 45.3,
+                "fat_g": 11.5,
+                "fiber_g": 2.0,
+                "sugar_g": 3.2,
+                "sodium_mg": 746.7,
+                "serving": "N/A cut",
+                "sat_fat_g": 6.7,
+                "cholesterol_mg": 25.5,
+                "calcium_mg": 186.0,
+                "iron_mg": 2.9,
+                "potassium_mg": null,
+                "vitamin_c_mg": 9.6,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 64.9
+              },
+              "allergens": [
+                "milk",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M40410_1_41179"
             },
             {
               "name": "Pepperoni Pizza",
@@ -4336,95 +4504,62 @@
               "source_id": "1821_122168_M10569_1_28915"
             },
             {
-              "name": "Turkey Picadillo",
-              "station": "Compass",
-              "station_type": "main",
-              "dish_key": "uci:turkey-picadillo",
+              "name": "Chunky Potato Chowder",
+              "station": "Soups ",
+              "station_type": "side",
+              "dish_key": "uci:chunky-potato-chowder",
               "nutrition": {
-                "kcal": 726.0,
-                "protein_g": 63.9,
-                "carbs_g": 64.2,
-                "fat_g": 29.0,
-                "fiber_g": 9.4,
-                "sugar_g": 26.1,
-                "sodium_mg": 1192.8,
-                "serving": "1 pound",
-                "sat_fat_g": 6.7,
-                "cholesterol_mg": 325.5,
-                "calcium_mg": 192.4,
-                "iron_mg": 10.4,
+                "kcal": 172.7,
+                "protein_g": 6.2,
+                "carbs_g": 22.9,
+                "fat_g": 6.5,
+                "fiber_g": 1.4,
+                "sugar_g": 5.0,
+                "sodium_mg": 285.1,
+                "serving": "6 fl oz",
+                "sat_fat_g": 2.3,
+                "cholesterol_mg": 13.6,
+                "calcium_mg": 85.8,
+                "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 55.0,
+                "vitamin_c_mg": 12.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 46.1
+                "vitamin_a_iu": 31.0
               },
               "allergens": [],
               "diets": [],
-              "tags": [
-                "high_protein"
-              ],
+              "tags": [],
               "carbon_kg": null,
-              "source_id": "1821_122168_A8833_1_194318"
+              "source_id": "1821_122168_M34478_1_23516"
             },
             {
-              "name": "Pasta Fagioli",
+              "name": "Moroccan Chickpea Soup",
               "station": "Soups ",
               "station_type": "side",
-              "dish_key": "uci:pasta-fagioli",
+              "dish_key": "uci:moroccan-chickpea-soup",
               "nutrition": {
-                "kcal": 99.7,
-                "protein_g": 3.7,
-                "carbs_g": 17.0,
-                "fat_g": 2.4,
-                "fiber_g": 2.8,
-                "sugar_g": 3.5,
-                "sodium_mg": 301.0,
+                "kcal": 72.4,
+                "protein_g": 2.2,
+                "carbs_g": 11.1,
+                "fat_g": 2.5,
+                "fiber_g": 2.2,
+                "sugar_g": 3.1,
+                "sodium_mg": 303.5,
                 "serving": "6 fl oz",
                 "sat_fat_g": 0.3,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 34.6,
-                "iron_mg": 1.2,
-                "potassium_mg": null,
-                "vitamin_c_mg": 5.4,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 70.1
-              },
-              "allergens": [
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M34459_1_40316"
-            },
-            {
-              "name": "New England Clam Chowder",
-              "station": "Soups ",
-              "station_type": "side",
-              "dish_key": "uci:new-england-clam-chowder",
-              "nutrition": {
-                "kcal": 174.3,
-                "protein_g": 7.1,
-                "carbs_g": 16.3,
-                "fat_g": 9.0,
-                "fiber_g": 0.9,
-                "sugar_g": 3.9,
-                "sodium_mg": 857.7,
-                "serving": "6 fl oz",
-                "sat_fat_g": 3.7,
-                "cholesterol_mg": 17.4,
-                "calcium_mg": 80.8,
+                "calcium_mg": 26.8,
                 "iron_mg": 1.1,
                 "potassium_mg": null,
-                "vitamin_c_mg": 4.9,
+                "vitamin_c_mg": 6.7,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 86.3
+                "vitamin_a_iu": 91.5
               },
               "allergens": [],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1821_122168_M34477_1_31468"
+              "source_id": "1821_122168_M34442_1_40422"
             },
             {
               "name": "Dinner Roll",
@@ -4764,6 +4899,40 @@
               "source_id": "1821_122168_M40391_1_28974"
             },
             {
+              "name": "Margherita Pizza",
+              "station": "Hearth",
+              "station_type": "main",
+              "dish_key": "uci:margherita-pizza",
+              "nutrition": {
+                "kcal": 340.6,
+                "protein_g": 14.5,
+                "carbs_g": 45.3,
+                "fat_g": 11.5,
+                "fiber_g": 2.0,
+                "sugar_g": 3.2,
+                "sodium_mg": 746.7,
+                "serving": "N/A cut",
+                "sat_fat_g": 6.7,
+                "cholesterol_mg": 25.5,
+                "calcium_mg": 186.0,
+                "iron_mg": 2.9,
+                "potassium_mg": null,
+                "vitamin_c_mg": 9.6,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 64.9
+              },
+              "allergens": [
+                "milk",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M40410_1_41179"
+            },
+            {
               "name": "Pepperoni Pizza",
               "station": "Hearth",
               "station_type": "main",
@@ -5033,64 +5202,62 @@
               "source_id": "1821_122168_M9879_1_19500"
             },
             {
-              "name": "Pasta Fagioli",
+              "name": "Chunky Potato Chowder",
               "station": "Soups ",
               "station_type": "side",
-              "dish_key": "uci:pasta-fagioli",
+              "dish_key": "uci:chunky-potato-chowder",
               "nutrition": {
-                "kcal": 99.7,
-                "protein_g": 3.7,
-                "carbs_g": 17.0,
-                "fat_g": 2.4,
-                "fiber_g": 2.8,
-                "sugar_g": 3.5,
-                "sodium_mg": 301.0,
+                "kcal": 172.7,
+                "protein_g": 6.2,
+                "carbs_g": 22.9,
+                "fat_g": 6.5,
+                "fiber_g": 1.4,
+                "sugar_g": 5.0,
+                "sodium_mg": 285.1,
                 "serving": "6 fl oz",
-                "sat_fat_g": 0.3,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 34.6,
-                "iron_mg": 1.2,
+                "sat_fat_g": 2.3,
+                "cholesterol_mg": 13.6,
+                "calcium_mg": 85.8,
+                "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 5.4,
+                "vitamin_c_mg": 12.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 70.1
-              },
-              "allergens": [
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M34459_1_40316"
-            },
-            {
-              "name": "New England Clam Chowder",
-              "station": "Soups ",
-              "station_type": "side",
-              "dish_key": "uci:new-england-clam-chowder",
-              "nutrition": {
-                "kcal": 174.3,
-                "protein_g": 7.1,
-                "carbs_g": 16.3,
-                "fat_g": 9.0,
-                "fiber_g": 0.9,
-                "sugar_g": 3.9,
-                "sodium_mg": 857.7,
-                "serving": "6 fl oz",
-                "sat_fat_g": 3.7,
-                "cholesterol_mg": 17.4,
-                "calcium_mg": 80.8,
-                "iron_mg": 1.1,
-                "potassium_mg": null,
-                "vitamin_c_mg": 4.9,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 86.3
+                "vitamin_a_iu": 31.0
               },
               "allergens": [],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1821_122168_M34477_1_31468"
+              "source_id": "1821_122168_M34478_1_23516"
+            },
+            {
+              "name": "Moroccan Chickpea Soup",
+              "station": "Soups ",
+              "station_type": "side",
+              "dish_key": "uci:moroccan-chickpea-soup",
+              "nutrition": {
+                "kcal": 72.4,
+                "protein_g": 2.2,
+                "carbs_g": 11.1,
+                "fat_g": 2.5,
+                "fiber_g": 2.2,
+                "sugar_g": 3.1,
+                "sodium_mg": 303.5,
+                "serving": "6 fl oz",
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 26.8,
+                "iron_mg": 1.1,
+                "potassium_mg": null,
+                "vitamin_c_mg": 6.7,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 91.5
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M34442_1_40422"
             },
             {
               "name": "Dinner Roll",
@@ -5691,6 +5858,70 @@
               "source_id": "287868_133409_M14856_1_1139"
             },
             {
+              "name": "Caesar Salad",
+              "station": "Salad & Soup",
+              "station_type": "bar",
+              "dish_key": "uci:caesar-salad",
+              "nutrition": {
+                "kcal": 87.8,
+                "protein_g": 2.3,
+                "carbs_g": 4.3,
+                "fat_g": 7.0,
+                "fiber_g": 0.6,
+                "sugar_g": 0.7,
+                "sodium_mg": 203.1,
+                "serving": "1 serving",
+                "sat_fat_g": 1.5,
+                "cholesterol_mg": 3.7,
+                "calcium_mg": 45.7,
+                "iron_mg": 0.4,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.9,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 108.8
+              },
+              "allergens": [
+                "milk",
+                "fish",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M20949_1_48598"
+            },
+            {
+              "name": "Chipotle Macaroni Salad",
+              "station": "Salad & Soup",
+              "station_type": "bar",
+              "dish_key": "uci:chipotle-macaroni-salad",
+              "nutrition": {
+                "kcal": 369.9,
+                "protein_g": 13.7,
+                "carbs_g": 77.9,
+                "fat_g": 1.8,
+                "fiber_g": 6.5,
+                "sugar_g": 3.6,
+                "sodium_mg": 64.5,
+                "serving": "N/A cup",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 28.6,
+                "iron_mg": 3.5,
+                "potassium_mg": null,
+                "vitamin_c_mg": 12.2,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 15.7
+              },
+              "allergens": [
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M6475_1_41907"
+            },
+            {
               "name": "Mexican Black Bean Salad",
               "station": "Salad & Soup",
               "station_type": "bar",
@@ -5720,62 +5951,33 @@
               "source_id": "287868_133409_M40861_1_28488"
             },
             {
-              "name": "Tomato Chickpea Salad",
+              "name": "Southwest Quinoa & Corn Salad",
               "station": "Salad & Soup",
               "station_type": "bar",
-              "dish_key": "uci:tomato-chickpea-salad",
+              "dish_key": "uci:southwest-quinoa-corn-salad",
               "nutrition": {
-                "kcal": 94.0,
-                "protein_g": 2.3,
-                "carbs_g": 7.5,
-                "fat_g": 6.4,
-                "fiber_g": 2.2,
-                "sugar_g": 2.0,
-                "sodium_mg": 81.3,
+                "kcal": 122.4,
+                "protein_g": 5.1,
+                "carbs_g": 22.8,
+                "fat_g": 2.0,
+                "fiber_g": 3.7,
+                "sugar_g": 2.3,
+                "sodium_mg": 62.5,
                 "serving": "N/A cup",
-                "sat_fat_g": 0.5,
+                "sat_fat_g": 0.2,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 20.6,
-                "iron_mg": 1.0,
+                "calcium_mg": 27.6,
+                "iron_mg": 1.4,
                 "potassium_mg": null,
-                "vitamin_c_mg": 8.1,
+                "vitamin_c_mg": 26.8,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 28.6
+                "vitamin_a_iu": 29.2
               },
               "allergens": [],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "287868_133409_M40939_1_21197"
-            },
-            {
-              "name": "Homestyle Macaroni Salad",
-              "station": "Salad & Soup",
-              "station_type": "bar",
-              "dish_key": "uci:homestyle-macaroni-salad",
-              "nutrition": {
-                "kcal": 291.4,
-                "protein_g": 4.0,
-                "carbs_g": 15.8,
-                "fat_g": 24.1,
-                "fiber_g": 1.4,
-                "sugar_g": 1.5,
-                "sodium_mg": 273.6,
-                "serving": "N/A cup",
-                "sat_fat_g": 3.8,
-                "cholesterol_mg": 44.3,
-                "calcium_mg": 19.0,
-                "iron_mg": 0.8,
-                "potassium_mg": null,
-                "vitamin_c_mg": 4.9,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 24.8
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "287868_133409_M10266_1_41398"
+              "source_id": "287868_133409_M6677_1_38852"
             },
             {
               "name": "Boston Clam Chowder",
@@ -5807,37 +6009,36 @@
               "source_id": "287868_133409_M39255_1_8864"
             },
             {
-              "name": "Chicken Noodle Soup",
+              "name": "Tomato Basil Soup",
               "station": "Salad & Soup",
               "station_type": "bar",
-              "dish_key": "uci:chicken-noodle-soup",
+              "dish_key": "uci:tomato-basil-soup",
               "nutrition": {
-                "kcal": 68.8,
-                "protein_g": 4.4,
-                "carbs_g": 8.8,
-                "fat_g": 1.7,
-                "fiber_g": 0.7,
-                "sugar_g": 0.6,
-                "sodium_mg": 707.6,
+                "kcal": 230.0,
+                "protein_g": 5.7,
+                "carbs_g": 27.7,
+                "fat_g": 12.2,
+                "fiber_g": 4.9,
+                "sugar_g": 13.9,
+                "sodium_mg": 388.7,
                 "serving": "6 fl oz",
-                "sat_fat_g": 0.5,
-                "cholesterol_mg": 16.1,
-                "calcium_mg": 13.7,
-                "iron_mg": 0.5,
+                "sat_fat_g": 7.8,
+                "cholesterol_mg": 42.1,
+                "calcium_mg": 135.6,
+                "iron_mg": 3.9,
                 "potassium_mg": null,
-                "vitamin_c_mg": 1.0,
+                "vitamin_c_mg": null,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 2.0
+                "vitamin_a_iu": null
               },
               "allergens": [
-                "egg",
-                "soy",
+                "milk",
                 "wheat"
               ],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "287868_133409_M39261_1_10819"
+              "source_id": "287868_133409_M39271_1_27811"
             },
             {
               "name": "Chai Cookie",
@@ -6397,6 +6598,70 @@
               "source_id": "287868_133409_M14856_1_1139"
             },
             {
+              "name": "Caesar Salad",
+              "station": "Salad & Soup",
+              "station_type": "bar",
+              "dish_key": "uci:caesar-salad",
+              "nutrition": {
+                "kcal": 87.8,
+                "protein_g": 2.3,
+                "carbs_g": 4.3,
+                "fat_g": 7.0,
+                "fiber_g": 0.6,
+                "sugar_g": 0.7,
+                "sodium_mg": 203.1,
+                "serving": "1 serving",
+                "sat_fat_g": 1.5,
+                "cholesterol_mg": 3.7,
+                "calcium_mg": 45.7,
+                "iron_mg": 0.4,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.9,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 108.8
+              },
+              "allergens": [
+                "milk",
+                "fish",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M20949_1_48598"
+            },
+            {
+              "name": "Chipotle Macaroni Salad",
+              "station": "Salad & Soup",
+              "station_type": "bar",
+              "dish_key": "uci:chipotle-macaroni-salad",
+              "nutrition": {
+                "kcal": 369.9,
+                "protein_g": 13.7,
+                "carbs_g": 77.9,
+                "fat_g": 1.8,
+                "fiber_g": 6.5,
+                "sugar_g": 3.6,
+                "sodium_mg": 64.5,
+                "serving": "N/A cup",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 28.6,
+                "iron_mg": 3.5,
+                "potassium_mg": null,
+                "vitamin_c_mg": 12.2,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 15.7
+              },
+              "allergens": [
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M6475_1_41907"
+            },
+            {
               "name": "Mexican Black Bean Salad",
               "station": "Salad & Soup",
               "station_type": "bar",
@@ -6426,62 +6691,33 @@
               "source_id": "287868_133409_M40861_1_28488"
             },
             {
-              "name": "Tomato Chickpea Salad",
+              "name": "Southwest Quinoa & Corn Salad",
               "station": "Salad & Soup",
               "station_type": "bar",
-              "dish_key": "uci:tomato-chickpea-salad",
+              "dish_key": "uci:southwest-quinoa-corn-salad",
               "nutrition": {
-                "kcal": 94.0,
-                "protein_g": 2.3,
-                "carbs_g": 7.5,
-                "fat_g": 6.4,
-                "fiber_g": 2.2,
-                "sugar_g": 2.0,
-                "sodium_mg": 81.3,
+                "kcal": 122.4,
+                "protein_g": 5.1,
+                "carbs_g": 22.8,
+                "fat_g": 2.0,
+                "fiber_g": 3.7,
+                "sugar_g": 2.3,
+                "sodium_mg": 62.5,
                 "serving": "N/A cup",
-                "sat_fat_g": 0.5,
+                "sat_fat_g": 0.2,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 20.6,
-                "iron_mg": 1.0,
+                "calcium_mg": 27.6,
+                "iron_mg": 1.4,
                 "potassium_mg": null,
-                "vitamin_c_mg": 8.1,
+                "vitamin_c_mg": 26.8,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 28.6
+                "vitamin_a_iu": 29.2
               },
               "allergens": [],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "287868_133409_M40939_1_21197"
-            },
-            {
-              "name": "Homestyle Macaroni Salad",
-              "station": "Salad & Soup",
-              "station_type": "bar",
-              "dish_key": "uci:homestyle-macaroni-salad",
-              "nutrition": {
-                "kcal": 291.4,
-                "protein_g": 4.0,
-                "carbs_g": 15.8,
-                "fat_g": 24.1,
-                "fiber_g": 1.4,
-                "sugar_g": 1.5,
-                "sodium_mg": 273.6,
-                "serving": "N/A cup",
-                "sat_fat_g": 3.8,
-                "cholesterol_mg": 44.3,
-                "calcium_mg": 19.0,
-                "iron_mg": 0.8,
-                "potassium_mg": null,
-                "vitamin_c_mg": 4.9,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 24.8
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "287868_133409_M10266_1_41398"
+              "source_id": "287868_133409_M6677_1_38852"
             },
             {
               "name": "Boston Clam Chowder",
@@ -6513,37 +6749,36 @@
               "source_id": "287868_133409_M39255_1_8864"
             },
             {
-              "name": "Chicken Noodle Soup",
+              "name": "Tomato Basil Soup",
               "station": "Salad & Soup",
               "station_type": "bar",
-              "dish_key": "uci:chicken-noodle-soup",
+              "dish_key": "uci:tomato-basil-soup",
               "nutrition": {
-                "kcal": 68.8,
-                "protein_g": 4.4,
-                "carbs_g": 8.8,
-                "fat_g": 1.7,
-                "fiber_g": 0.7,
-                "sugar_g": 0.6,
-                "sodium_mg": 707.6,
+                "kcal": 230.0,
+                "protein_g": 5.7,
+                "carbs_g": 27.7,
+                "fat_g": 12.2,
+                "fiber_g": 4.9,
+                "sugar_g": 13.9,
+                "sodium_mg": 388.7,
                 "serving": "6 fl oz",
-                "sat_fat_g": 0.5,
-                "cholesterol_mg": 16.1,
-                "calcium_mg": 13.7,
-                "iron_mg": 0.5,
+                "sat_fat_g": 7.8,
+                "cholesterol_mg": 42.1,
+                "calcium_mg": 135.6,
+                "iron_mg": 3.9,
                 "potassium_mg": null,
-                "vitamin_c_mg": 1.0,
+                "vitamin_c_mg": null,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 2.0
+                "vitamin_a_iu": null
               },
               "allergens": [
-                "egg",
-                "soy",
+                "milk",
                 "wheat"
               ],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "287868_133409_M39261_1_10819"
+              "source_id": "287868_133409_M39271_1_27811"
             },
             {
               "name": "Chai Cookie",
@@ -6686,27 +6921,27 @@
               "source_id": "287868_133409_M4846_1_15409"
             },
             {
-              "name": "Italian Roasted Vegetables",
+              "name": "Lemon Sesame Green Beans",
               "station": "Main",
               "station_type": "main",
-              "dish_key": "uci:italian-roasted-vegetables",
+              "dish_key": "uci:lemon-sesame-green-beans",
               "nutrition": {
-                "kcal": 100.8,
-                "protein_g": 1.9,
-                "carbs_g": 11.1,
-                "fat_g": 6.0,
-                "fiber_g": 2.5,
-                "sugar_g": 5.1,
-                "sodium_mg": 119.8,
-                "serving": "N/A cup",
-                "sat_fat_g": 0.7,
+                "kcal": 52.4,
+                "protein_g": 1.8,
+                "carbs_g": 6.7,
+                "fat_g": 2.7,
+                "fiber_g": 2.6,
+                "sugar_g": 3.0,
+                "sodium_mg": 28.7,
+                "serving": "3 ozw",
+                "sat_fat_g": 0.4,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 43.2,
-                "iron_mg": 0.6,
+                "calcium_mg": 39.5,
+                "iron_mg": 1.0,
                 "potassium_mg": null,
-                "vitamin_c_mg": 17.7,
+                "vitamin_c_mg": 11.7,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 253.6
+                "vitamin_a_iu": 32.7
               },
               "allergens": [],
               "diets": [],
@@ -6714,7 +6949,7 @@
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "287868_133409_M10090_1_2680"
+              "source_id": "287868_133409_M9986_1_22904"
             },
             {
               "name": "Lo Mein Noodles",
@@ -7199,6 +7434,70 @@
               "source_id": "287868_133409_M14856_1_1139"
             },
             {
+              "name": "Caesar Salad",
+              "station": "Salad & Soup",
+              "station_type": "bar",
+              "dish_key": "uci:caesar-salad",
+              "nutrition": {
+                "kcal": 87.8,
+                "protein_g": 2.3,
+                "carbs_g": 4.3,
+                "fat_g": 7.0,
+                "fiber_g": 0.6,
+                "sugar_g": 0.7,
+                "sodium_mg": 203.1,
+                "serving": "1 serving",
+                "sat_fat_g": 1.5,
+                "cholesterol_mg": 3.7,
+                "calcium_mg": 45.7,
+                "iron_mg": 0.4,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.9,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 108.8
+              },
+              "allergens": [
+                "milk",
+                "fish",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M20949_1_48598"
+            },
+            {
+              "name": "Chipotle Macaroni Salad",
+              "station": "Salad & Soup",
+              "station_type": "bar",
+              "dish_key": "uci:chipotle-macaroni-salad",
+              "nutrition": {
+                "kcal": 369.9,
+                "protein_g": 13.7,
+                "carbs_g": 77.9,
+                "fat_g": 1.8,
+                "fiber_g": 6.5,
+                "sugar_g": 3.6,
+                "sodium_mg": 64.5,
+                "serving": "N/A cup",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 28.6,
+                "iron_mg": 3.5,
+                "potassium_mg": null,
+                "vitamin_c_mg": 12.2,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 15.7
+              },
+              "allergens": [
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M6475_1_41907"
+            },
+            {
               "name": "Mexican Black Bean Salad",
               "station": "Salad & Soup",
               "station_type": "bar",
@@ -7228,62 +7527,33 @@
               "source_id": "287868_133409_M40861_1_28488"
             },
             {
-              "name": "Tomato Chickpea Salad",
+              "name": "Southwest Quinoa & Corn Salad",
               "station": "Salad & Soup",
               "station_type": "bar",
-              "dish_key": "uci:tomato-chickpea-salad",
+              "dish_key": "uci:southwest-quinoa-corn-salad",
               "nutrition": {
-                "kcal": 94.0,
-                "protein_g": 2.3,
-                "carbs_g": 7.5,
-                "fat_g": 6.4,
-                "fiber_g": 2.2,
-                "sugar_g": 2.0,
-                "sodium_mg": 81.3,
+                "kcal": 122.4,
+                "protein_g": 5.1,
+                "carbs_g": 22.8,
+                "fat_g": 2.0,
+                "fiber_g": 3.7,
+                "sugar_g": 2.3,
+                "sodium_mg": 62.5,
                 "serving": "N/A cup",
-                "sat_fat_g": 0.5,
+                "sat_fat_g": 0.2,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 20.6,
-                "iron_mg": 1.0,
+                "calcium_mg": 27.6,
+                "iron_mg": 1.4,
                 "potassium_mg": null,
-                "vitamin_c_mg": 8.1,
+                "vitamin_c_mg": 26.8,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 28.6
+                "vitamin_a_iu": 29.2
               },
               "allergens": [],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "287868_133409_M40939_1_21197"
-            },
-            {
-              "name": "Homestyle Macaroni Salad",
-              "station": "Salad & Soup",
-              "station_type": "bar",
-              "dish_key": "uci:homestyle-macaroni-salad",
-              "nutrition": {
-                "kcal": 291.4,
-                "protein_g": 4.0,
-                "carbs_g": 15.8,
-                "fat_g": 24.1,
-                "fiber_g": 1.4,
-                "sugar_g": 1.5,
-                "sodium_mg": 273.6,
-                "serving": "N/A cup",
-                "sat_fat_g": 3.8,
-                "cholesterol_mg": 44.3,
-                "calcium_mg": 19.0,
-                "iron_mg": 0.8,
-                "potassium_mg": null,
-                "vitamin_c_mg": 4.9,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 24.8
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "287868_133409_M10266_1_41398"
+              "source_id": "287868_133409_M6677_1_38852"
             },
             {
               "name": "Boston Clam Chowder",
@@ -7315,37 +7585,36 @@
               "source_id": "287868_133409_M39255_1_8864"
             },
             {
-              "name": "Chicken Noodle Soup",
+              "name": "Tomato Basil Soup",
               "station": "Salad & Soup",
               "station_type": "bar",
-              "dish_key": "uci:chicken-noodle-soup",
+              "dish_key": "uci:tomato-basil-soup",
               "nutrition": {
-                "kcal": 68.8,
-                "protein_g": 4.4,
-                "carbs_g": 8.8,
-                "fat_g": 1.7,
-                "fiber_g": 0.7,
-                "sugar_g": 0.6,
-                "sodium_mg": 707.6,
+                "kcal": 230.0,
+                "protein_g": 5.7,
+                "carbs_g": 27.7,
+                "fat_g": 12.2,
+                "fiber_g": 4.9,
+                "sugar_g": 13.9,
+                "sodium_mg": 388.7,
                 "serving": "6 fl oz",
-                "sat_fat_g": 0.5,
-                "cholesterol_mg": 16.1,
-                "calcium_mg": 13.7,
-                "iron_mg": 0.5,
+                "sat_fat_g": 7.8,
+                "cholesterol_mg": 42.1,
+                "calcium_mg": 135.6,
+                "iron_mg": 3.9,
                 "potassium_mg": null,
-                "vitamin_c_mg": 1.0,
+                "vitamin_c_mg": null,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 2.0
+                "vitamin_a_iu": null
               },
               "allergens": [
-                "egg",
-                "soy",
+                "milk",
                 "wheat"
               ],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "287868_133409_M39261_1_10819"
+              "source_id": "287868_133409_M39271_1_27811"
             },
             {
               "name": "Chai Cookie",
@@ -7905,6 +8174,70 @@
               "source_id": "287868_133409_M14856_1_1139"
             },
             {
+              "name": "Caesar Salad",
+              "station": "Salad & Soup",
+              "station_type": "bar",
+              "dish_key": "uci:caesar-salad",
+              "nutrition": {
+                "kcal": 87.8,
+                "protein_g": 2.3,
+                "carbs_g": 4.3,
+                "fat_g": 7.0,
+                "fiber_g": 0.6,
+                "sugar_g": 0.7,
+                "sodium_mg": 203.1,
+                "serving": "1 serving",
+                "sat_fat_g": 1.5,
+                "cholesterol_mg": 3.7,
+                "calcium_mg": 45.7,
+                "iron_mg": 0.4,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.9,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 108.8
+              },
+              "allergens": [
+                "milk",
+                "fish",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M20949_1_48598"
+            },
+            {
+              "name": "Chipotle Macaroni Salad",
+              "station": "Salad & Soup",
+              "station_type": "bar",
+              "dish_key": "uci:chipotle-macaroni-salad",
+              "nutrition": {
+                "kcal": 369.9,
+                "protein_g": 13.7,
+                "carbs_g": 77.9,
+                "fat_g": 1.8,
+                "fiber_g": 6.5,
+                "sugar_g": 3.6,
+                "sodium_mg": 64.5,
+                "serving": "N/A cup",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 28.6,
+                "iron_mg": 3.5,
+                "potassium_mg": null,
+                "vitamin_c_mg": 12.2,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 15.7
+              },
+              "allergens": [
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "287868_133409_M6475_1_41907"
+            },
+            {
               "name": "Mexican Black Bean Salad",
               "station": "Salad & Soup",
               "station_type": "bar",
@@ -7934,62 +8267,33 @@
               "source_id": "287868_133409_M40861_1_28488"
             },
             {
-              "name": "Tomato Chickpea Salad",
+              "name": "Southwest Quinoa & Corn Salad",
               "station": "Salad & Soup",
               "station_type": "bar",
-              "dish_key": "uci:tomato-chickpea-salad",
+              "dish_key": "uci:southwest-quinoa-corn-salad",
               "nutrition": {
-                "kcal": 94.0,
-                "protein_g": 2.3,
-                "carbs_g": 7.5,
-                "fat_g": 6.4,
-                "fiber_g": 2.2,
-                "sugar_g": 2.0,
-                "sodium_mg": 81.3,
+                "kcal": 122.4,
+                "protein_g": 5.1,
+                "carbs_g": 22.8,
+                "fat_g": 2.0,
+                "fiber_g": 3.7,
+                "sugar_g": 2.3,
+                "sodium_mg": 62.5,
                 "serving": "N/A cup",
-                "sat_fat_g": 0.5,
+                "sat_fat_g": 0.2,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 20.6,
-                "iron_mg": 1.0,
+                "calcium_mg": 27.6,
+                "iron_mg": 1.4,
                 "potassium_mg": null,
-                "vitamin_c_mg": 8.1,
+                "vitamin_c_mg": 26.8,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 28.6
+                "vitamin_a_iu": 29.2
               },
               "allergens": [],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "287868_133409_M40939_1_21197"
-            },
-            {
-              "name": "Homestyle Macaroni Salad",
-              "station": "Salad & Soup",
-              "station_type": "bar",
-              "dish_key": "uci:homestyle-macaroni-salad",
-              "nutrition": {
-                "kcal": 291.4,
-                "protein_g": 4.0,
-                "carbs_g": 15.8,
-                "fat_g": 24.1,
-                "fiber_g": 1.4,
-                "sugar_g": 1.5,
-                "sodium_mg": 273.6,
-                "serving": "N/A cup",
-                "sat_fat_g": 3.8,
-                "cholesterol_mg": 44.3,
-                "calcium_mg": 19.0,
-                "iron_mg": 0.8,
-                "potassium_mg": null,
-                "vitamin_c_mg": 4.9,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 24.8
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "287868_133409_M10266_1_41398"
+              "source_id": "287868_133409_M6677_1_38852"
             },
             {
               "name": "Boston Clam Chowder",
@@ -8021,37 +8325,36 @@
               "source_id": "287868_133409_M39255_1_8864"
             },
             {
-              "name": "Chicken Noodle Soup",
+              "name": "Tomato Basil Soup",
               "station": "Salad & Soup",
               "station_type": "bar",
-              "dish_key": "uci:chicken-noodle-soup",
+              "dish_key": "uci:tomato-basil-soup",
               "nutrition": {
-                "kcal": 68.8,
-                "protein_g": 4.4,
-                "carbs_g": 8.8,
-                "fat_g": 1.7,
-                "fiber_g": 0.7,
-                "sugar_g": 0.6,
-                "sodium_mg": 707.6,
+                "kcal": 230.0,
+                "protein_g": 5.7,
+                "carbs_g": 27.7,
+                "fat_g": 12.2,
+                "fiber_g": 4.9,
+                "sugar_g": 13.9,
+                "sodium_mg": 388.7,
                 "serving": "6 fl oz",
-                "sat_fat_g": 0.5,
-                "cholesterol_mg": 16.1,
-                "calcium_mg": 13.7,
-                "iron_mg": 0.5,
+                "sat_fat_g": 7.8,
+                "cholesterol_mg": 42.1,
+                "calcium_mg": 135.6,
+                "iron_mg": 3.9,
                 "potassium_mg": null,
-                "vitamin_c_mg": 1.0,
+                "vitamin_c_mg": null,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 2.0
+                "vitamin_a_iu": null
               },
               "allergens": [
-                "egg",
-                "soy",
+                "milk",
                 "wheat"
               ],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "287868_133409_M39261_1_10819"
+              "source_id": "287868_133409_M39271_1_27811"
             },
             {
               "name": "Chai Cookie",
