@@ -1,7 +1,7 @@
 {
   "school": "berkeley",
   "date": "2026-12-04",
-  "scraped_at": "2026-12-03T22:07:15+00:00",
+  "scraped_at": "2026-12-04T11:32:21+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -83,7 +83,7 @@
                 "lighter",
                 "vegetarian"
               ],
-              "carbon_kg": 0.0,
+              "carbon_kg": 0.3,
               "source_id": "986"
             },
             {
@@ -5332,7 +5332,7 @@
                 "high_protein",
                 "lighter"
               ],
-              "carbon_kg": 0.5,
+              "carbon_kg": 0.6,
               "source_id": "1967"
             },
             {
@@ -5369,7 +5369,7 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.2,
               "source_id": "378"
             },
             {
@@ -8156,7 +8156,7 @@
                 "lighter",
                 "vegetarian"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.4,
               "source_id": "981"
             },
             {
@@ -8226,40 +8226,6 @@
               ],
               "carbon_kg": 0.1,
               "source_id": "1277"
-            },
-            {
-              "name": "Vegan Italian \"Sausage\" with Peppers and Onions",
-              "station": "Breakfast",
-              "station_type": "main",
-              "dish_key": "berkeley:vegan-italian-sausage-with-peppers-and-onions",
-              "nutrition": {
-                "kcal": 292.7,
-                "protein_g": 17.9,
-                "carbs_g": 11.9,
-                "fat_g": 18.7,
-                "fiber_g": 3.8,
-                "sugar_g": 11.9,
-                "sodium_mg": 604.7,
-                "serving": "5.56 oz",
-                "sat_fat_g": 7.3,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 87.8,
-                "iron_mg": 4.3,
-                "potassium_mg": 425.1,
-                "vitamin_c_mg": 23.2,
-                "vitamin_d_iu": 8.7,
-                "vitamin_a_iu": 28.5
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.1,
-              "source_id": "509"
             },
             {
               "name": "Roasted Red Pepper and Carrots",
@@ -8357,8 +8323,45 @@
               "tags": [
                 "lighter"
               ],
-              "carbon_kg": 0.0,
+              "carbon_kg": 0.1,
               "source_id": "1175"
+            },
+            {
+              "name": "Vegan Apple Maple Sausage",
+              "station": "Breakfast",
+              "station_type": "main",
+              "dish_key": "berkeley:vegan-apple-maple-sausage",
+              "nutrition": {
+                "kcal": 111.7,
+                "protein_g": 10.0,
+                "carbs_g": 320.9,
+                "fat_g": 1.2,
+                "fiber_g": 2.0,
+                "sugar_g": 3.0,
+                "sodium_mg": 3.0,
+                "serving": "1.6 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 6.0,
+                "potassium_mg": 0.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "wheat",
+                "gluten"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "501"
             },
             {
               "name": "Lemon Poppyseed Pancakes",
@@ -10064,7 +10067,7 @@
               "tags": [
                 "high_protein"
               ],
-              "carbon_kg": 0.6,
+              "carbon_kg": 0.8,
               "source_id": "354"
             },
             {
@@ -10735,7 +10738,7 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.2,
               "source_id": "521"
             },
             {
@@ -13110,7 +13113,7 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.2,
               "source_id": "521"
             },
             {
@@ -16997,7 +17000,7 @@
               "tags": [
                 "lighter"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.9,
               "source_id": "950"
             },
             {
@@ -17068,7 +17071,7 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.0,
+              "carbon_kg": 0.1,
               "source_id": "533"
             },
             {
@@ -17497,7 +17500,7 @@
               ],
               "diets": [],
               "tags": [],
-              "carbon_kg": 0.5,
+              "carbon_kg": 0.6,
               "source_id": "1047"
             },
             {
@@ -17816,7 +17819,7 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.0,
+              "carbon_kg": 0.1,
               "source_id": "1255"
             },
             {
@@ -19934,7 +19937,7 @@
               "tags": [
                 "vegan"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.2,
               "source_id": "2477"
             },
             {
@@ -19970,7 +19973,7 @@
                 "lighter",
                 "vegetarian"
               ],
-              "carbon_kg": 0.0,
+              "carbon_kg": 0.4,
               "source_id": "2729"
             },
             {
@@ -20371,7 +20374,7 @@
               ],
               "diets": [],
               "tags": [],
-              "carbon_kg": 0.5,
+              "carbon_kg": 0.6,
               "source_id": "1047"
             },
             {
@@ -20690,7 +20693,7 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.0,
+              "carbon_kg": 0.1,
               "source_id": "1255"
             },
             {
@@ -23193,7 +23196,7 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.2,
               "source_id": "378"
             },
             {
@@ -26977,7 +26980,7 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.0,
+              "carbon_kg": 0.1,
               "source_id": "995"
             },
             {
@@ -27739,7 +27742,7 @@
               "tags": [
                 "vegan"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.2,
               "source_id": "2623"
             },
             {
@@ -27813,7 +27816,7 @@
               "tags": [
                 "vegetarian"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.6,
               "source_id": "2962"
             },
             {
@@ -28227,7 +28230,7 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.2,
               "source_id": "2529"
             },
             {
@@ -28261,7 +28264,7 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.0,
+              "carbon_kg": 0.1,
               "source_id": "2633"
             },
             {
@@ -28363,7 +28366,7 @@
               "tags": [
                 "high_protein"
               ],
-              "carbon_kg": 0.0,
+              "carbon_kg": 0.1,
               "source_id": "2975"
             },
             {
@@ -28779,7 +28782,7 @@
               "tags": [
                 "high_protein"
               ],
-              "carbon_kg": 0.2,
+              "carbon_kg": 0.7,
               "source_id": "2968"
             },
             {
@@ -28818,7 +28821,7 @@
                 "high_protein",
                 "vegan"
               ],
-              "carbon_kg": 0.2,
+              "carbon_kg": 0.4,
               "source_id": "2642"
             },
             {
@@ -28968,7 +28971,7 @@
                 "lighter",
                 "vegetarian"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.4,
               "source_id": "2630"
             },
             {
@@ -29680,7 +29683,7 @@
               "tags": [
                 "high_protein"
               ],
-              "carbon_kg": 0.5,
+              "carbon_kg": 1.9,
               "source_id": "1743"
             },
             {
@@ -29753,7 +29756,7 @@
               "tags": [
                 "vegetarian"
               ],
-              "carbon_kg": 0.3,
+              "carbon_kg": 0.7,
               "source_id": "3085"
             },
             {
@@ -33417,7 +33420,7 @@
               "tags": [
                 "vegan"
               ],
-              "carbon_kg": 0.0,
+              "carbon_kg": 0.1,
               "source_id": "3118"
             },
             {
@@ -34114,7 +34117,7 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.0,
+              "carbon_kg": 0.1,
               "source_id": "3215"
             },
             {
@@ -34186,7 +34189,7 @@
               "tags": [
                 "lighter"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.3,
               "source_id": "1737"
             },
             {
@@ -34222,7 +34225,7 @@
               "tags": [
                 "high_protein"
               ],
-              "carbon_kg": 0.2,
+              "carbon_kg": 0.3,
               "source_id": "1359"
             },
             {
@@ -34363,7 +34366,7 @@
               "tags": [
                 "high_protein"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.2,
               "source_id": "1363"
             },
             {
@@ -34429,7 +34432,7 @@
               "tags": [
                 "vegetarian"
               ],
-              "carbon_kg": 0.3,
+              "carbon_kg": 0.4,
               "source_id": "1358"
             },
             {
@@ -34501,7 +34504,7 @@
               "tags": [
                 "high_protein"
               ],
-              "carbon_kg": 0.3,
+              "carbon_kg": 0.4,
               "source_id": "1357"
             },
             {
@@ -34570,7 +34573,7 @@
               "tags": [
                 "high_protein"
               ],
-              "carbon_kg": 0.4,
+              "carbon_kg": 0.5,
               "source_id": "1362"
             },
             {
@@ -34633,7 +34636,7 @@
               "tags": [
                 "high_protein"
               ],
-              "carbon_kg": 0.2,
+              "carbon_kg": 0.3,
               "source_id": "1364"
             },
             {
@@ -34669,7 +34672,7 @@
                 "high_protein",
                 "vegan"
               ],
-              "carbon_kg": 0.3,
+              "carbon_kg": 0.4,
               "source_id": "1365"
             },
             {
@@ -34843,7 +34846,7 @@
                 "high_protein",
                 "lighter"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.5,
               "source_id": "1116"
             },
             {
@@ -35220,7 +35223,7 @@
               "tags": [
                 "vegan"
               ],
-              "carbon_kg": 0.0,
+              "carbon_kg": 0.3,
               "source_id": "912"
             },
             {
@@ -35663,7 +35666,7 @@
               "tags": [
                 "high_protein"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 1.2,
               "source_id": "487"
             },
             {
@@ -35700,7 +35703,7 @@
               "tags": [
                 "lighter"
               ],
-              "carbon_kg": 0.2,
+              "carbon_kg": 0.3,
               "source_id": "1092"
             },
             {
@@ -35739,7 +35742,7 @@
                 "lighter",
                 "vegetarian"
               ],
-              "carbon_kg": 0.3,
+              "carbon_kg": 0.4,
               "source_id": "1096"
             },
             {
@@ -35815,7 +35818,7 @@
                 "high_protein",
                 "vegan"
               ],
-              "carbon_kg": 0.3,
+              "carbon_kg": 0.6,
               "source_id": "488"
             },
             {
@@ -35926,7 +35929,7 @@
               "tags": [
                 "high_protein"
               ],
-              "carbon_kg": 4.9,
+              "carbon_kg": 5.0,
               "source_id": "874"
             },
             {
@@ -35962,7 +35965,7 @@
               "tags": [
                 "high_protein"
               ],
-              "carbon_kg": 0.2,
+              "carbon_kg": 0.3,
               "source_id": "1054"
             },
             {
@@ -36074,7 +36077,7 @@
                 "high_protein",
                 "vegan"
               ],
-              "carbon_kg": 0.4,
+              "carbon_kg": 0.5,
               "source_id": "1019"
             },
             {
@@ -36150,7 +36153,7 @@
               "tags": [
                 "high_protein"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.5,
               "source_id": "691"
             },
             {
@@ -36185,7 +36188,7 @@
               "tags": [
                 "high_protein"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.9,
               "source_id": "639"
             },
             {
@@ -36298,7 +36301,7 @@
                 "high_protein",
                 "vegan"
               ],
-              "carbon_kg": 0.1,
+              "carbon_kg": 0.4,
               "source_id": "496"
             },
             {
@@ -36440,7 +36443,7 @@
               "tags": [
                 "high_protein"
               ],
-              "carbon_kg": 0.7,
+              "carbon_kg": 0.8,
               "source_id": "646"
             },
             {
