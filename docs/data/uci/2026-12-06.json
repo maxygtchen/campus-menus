@@ -1,7 +1,7 @@
 {
   "school": "uci",
   "date": "2026-12-06",
-  "scraped_at": "2026-12-05T04:22:32+00:00",
+  "scraped_at": "2026-12-05T21:21:34+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -70,11 +70,7 @@
                 "vitamin_d_iu": null,
                 "vitamin_a_iu": 39.6
               },
-              "allergens": [
-                "milk",
-                "wheat",
-                "sesame"
-              ],
+              "allergens": [],
               "diets": [],
               "tags": [
                 "high_protein"
@@ -105,11 +101,7 @@
                 "vitamin_d_iu": null,
                 "vitamin_a_iu": 0.0
               },
-              "allergens": [
-                "soy",
-                "wheat",
-                "sesame"
-              ],
+              "allergens": [],
               "diets": [],
               "tags": [
                 "lighter"
@@ -933,11 +925,7 @@
                 "vitamin_d_iu": null,
                 "vitamin_a_iu": 39.6
               },
-              "allergens": [
-                "milk",
-                "wheat",
-                "sesame"
-              ],
+              "allergens": [],
               "diets": [],
               "tags": [
                 "high_protein"
@@ -968,11 +956,7 @@
                 "vitamin_d_iu": null,
                 "vitamin_a_iu": 0.0
               },
-              "allergens": [
-                "soy",
-                "wheat",
-                "sesame"
-              ],
+              "allergens": [],
               "diets": [],
               "tags": [
                 "lighter"
@@ -1406,11 +1390,7 @@
                 "vitamin_d_iu": null,
                 "vitamin_a_iu": 39.6
               },
-              "allergens": [
-                "milk",
-                "wheat",
-                "sesame"
-              ],
+              "allergens": [],
               "diets": [],
               "tags": [
                 "high_protein"
@@ -1441,11 +1421,7 @@
                 "vitamin_d_iu": null,
                 "vitamin_a_iu": 0.0
               },
-              "allergens": [
-                "soy",
-                "wheat",
-                "sesame"
-              ],
+              "allergens": [],
               "diets": [],
               "tags": [
                 "lighter"
@@ -1681,11 +1657,7 @@
                 "vitamin_d_iu": null,
                 "vitamin_a_iu": 39.6
               },
-              "allergens": [
-                "milk",
-                "wheat",
-                "sesame"
-              ],
+              "allergens": [],
               "diets": [],
               "tags": [
                 "high_protein"
@@ -1716,11 +1688,7 @@
                 "vitamin_d_iu": null,
                 "vitamin_a_iu": 0.0
               },
-              "allergens": [
-                "soy",
-                "wheat",
-                "sesame"
-              ],
+              "allergens": [],
               "diets": [],
               "tags": [
                 "lighter"
@@ -4517,37 +4485,6 @@
               "source_id": "1821_122168_M40762_1_30291"
             },
             {
-              "name": "Roasted Veggies",
-              "station": "The Twisted Root",
-              "station_type": "main",
-              "dish_key": "uci:roasted-veggies",
-              "nutrition": {
-                "kcal": 34.1,
-                "protein_g": 1.6,
-                "carbs_g": 4.8,
-                "fat_g": 1.5,
-                "fiber_g": 1.8,
-                "sugar_g": 2.8,
-                "sodium_mg": 155.1,
-                "serving": "N/A cup",
-                "sat_fat_g": 0.2,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 18.1,
-                "iron_mg": 0.4,
-                "potassium_mg": null,
-                "vitamin_c_mg": 55.8,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 37.1
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M40953_1_22400"
-            },
-            {
               "name": "Classic Cheese Pizza",
               "station": "Hearth",
               "station_type": "main",
@@ -4849,6 +4786,37 @@
               ],
               "carbon_kg": null,
               "source_id": "1821_122168_M9879_1_19500"
+            },
+            {
+              "name": "Roasted Veggies",
+              "station": "The Twisted Root",
+              "station_type": "main",
+              "dish_key": "uci:roasted-veggies",
+              "nutrition": {
+                "kcal": 34.1,
+                "protein_g": 1.6,
+                "carbs_g": 4.8,
+                "fat_g": 1.5,
+                "fiber_g": 1.8,
+                "sugar_g": 2.8,
+                "sodium_mg": 155.1,
+                "serving": "N/A cup",
+                "sat_fat_g": 0.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 18.1,
+                "iron_mg": 0.4,
+                "potassium_mg": null,
+                "vitamin_c_mg": 55.8,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 37.1
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M40953_1_22400"
             },
             {
               "name": "Chicken & Rice Soup Florentine",

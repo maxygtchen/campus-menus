@@ -1,7 +1,7 @@
 {
   "school": "ucsb",
   "date": "2026-12-05",
-  "scraped_at": "2026-12-05T04:24:45+00:00",
+  "scraped_at": "2026-12-05T21:23:15+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -242,43 +242,10 @@
               "source_id": ""
             },
             {
-              "name": "Danish Pastry",
+              "name": "Banana Choc Chip Muffin",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:danish-pastry",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Brunch Coffee Cake",
-              "station": "Bakery",
-              "station_type": "dessert",
-              "dish_key": "ucsb:brunch-coffee-cake",
+              "dish_key": "ucsb:banana-choc-chip-muffin",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -316,10 +283,10 @@
           "end": "14:00",
           "items": [
             {
-              "name": "Sliced Pastrami",
+              "name": "Sliced Ham",
               "station": "Deli",
               "station_type": "bar",
-              "dish_key": "ucsb:sliced-pastrami",
+              "dish_key": "ucsb:sliced-ham",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -440,35 +407,6 @@
               "source_id": ""
             },
             {
-              "name": "Caesar Salad",
-              "station": "Salads",
-              "station_type": "bar",
-              "dish_key": "ucsb:caesar-salad",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
               "name": "Cream of Broccoli Soup",
               "station": "Euro",
               "station_type": "main",
@@ -531,6 +469,35 @@
               "tags": [
                 "vegan"
               ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Tonkatsu",
+              "station": "Euro",
+              "station_type": "main",
+              "dish_key": "ucsb:tonkatsu",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
               "carbon_kg": null,
               "source_id": ""
             },
@@ -692,6 +659,68 @@
               "source_id": ""
             },
             {
+              "name": "Caesar Salad",
+              "station": "Salads",
+              "station_type": "bar",
+              "dish_key": "ucsb:caesar-salad",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Jicama Pico De Gallo",
+              "station": "Salads",
+              "station_type": "bar",
+              "dish_key": "ucsb:jicama-pico-de-gallo",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
               "name": "Oatmeal",
               "station": "Grill (Cafe)",
               "station_type": "main",
@@ -762,6 +791,35 @@
               "station": "Grill (Cafe)",
               "station_type": "main",
               "dish_key": "ucsb:chicken-sausage-link",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Sausage Links",
+              "station": "Grill (Cafe)",
+              "station_type": "main",
+              "dish_key": "ucsb:sausage-links",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -985,6 +1043,39 @@
               "source_id": ""
             },
             {
+              "name": "Caramel Apple Scones",
+              "station": "Bakery",
+              "station_type": "dessert",
+              "dish_key": "ucsb:caramel-apple-scones",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
               "name": "Banana Choc Chip Muffin",
               "station": "Bakery",
               "station_type": "dessert",
@@ -1154,35 +1245,6 @@
               "source_id": ""
             },
             {
-              "name": "Caesar Salad",
-              "station": "Salads",
-              "station_type": "bar",
-              "dish_key": "ucsb:caesar-salad",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
               "name": "Roast Beef",
               "station": "Euro",
               "station_type": "main",
@@ -1340,10 +1402,10 @@
               "source_id": ""
             },
             {
-              "name": "Oven Browned Potatoes",
+              "name": "Mashed Potatoes",
               "station": "Euro",
               "station_type": "main",
-              "dish_key": "ucsb:oven-browned-potatoes",
+              "dish_key": "ucsb:mashed-potatoes",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1364,11 +1426,40 @@
               },
               "allergens": [],
               "diets": [
-                "vegan"
+                "vegetarian"
               ],
               "tags": [
-                "vegan"
+                "vegetarian"
               ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Caesar Salad",
+              "station": "Salads",
+              "station_type": "bar",
+              "dish_key": "ucsb:caesar-salad",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
               "carbon_kg": null,
               "source_id": ""
             },
@@ -5655,10 +5746,10 @@
               "source_id": ""
             },
             {
-              "name": "Beef Stir Fry with Vegetables",
+              "name": "Chicken Stir Fry with Veggies",
               "station": "International",
               "station_type": "main",
-              "dish_key": "ucsb:beef-stir-fry-with-vegetables",
+              "dish_key": "ucsb:chicken-stir-fry-with-veggies",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,

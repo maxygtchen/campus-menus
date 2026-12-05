@@ -1,7 +1,7 @@
 {
   "school": "ucsc",
   "date": "2026-12-06",
-  "scraped_at": "2026-12-05T04:26:35+00:00",
+  "scraped_at": "2026-12-05T21:24:53+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -15,10 +15,10 @@
           "end": "11:00",
           "items": [
             {
-              "name": "Biscuit and Gravy",
+              "name": "Buttermilk Pancakes",
               "station": "Breakfast",
               "station_type": "main",
-              "dish_key": "ucsc:biscuit-and-gravy",
+              "dish_key": "ucsc:buttermilk-pancakes",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -313,6 +313,35 @@
           "end": "14:00",
           "items": [
             {
+              "name": "Buttermilk Pancakes",
+              "station": "Brunch",
+              "station_type": "main",
+              "dish_key": "ucsc:buttermilk-pancakes",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
               "name": "Potato Leek Soup",
               "station": "Soups",
               "station_type": "side",
@@ -346,35 +375,6 @@
               "station": "Soups",
               "station_type": "side",
               "dish_key": "ucsc:vegan-tortilla-soup",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Biscuit and Gravy",
-              "station": "Entrees",
-              "station_type": "main",
-              "dish_key": "ucsc:biscuit-and-gravy",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -893,6 +893,35 @@
               "source_id": ""
             },
             {
+              "name": "Italian Roasted Chicken",
+              "station": "Hot Bars",
+              "station_type": "main",
+              "dish_key": "ucsc:italian-roasted-chicken",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
               "name": "Italian Roasted Squash and Carrots",
               "station": "Hot Bars",
               "station_type": "main",
@@ -984,35 +1013,6 @@
               "station": "Hot Bars",
               "station_type": "main",
               "dish_key": "ucsc:penne",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Porcini Crusted Roasted Chicken",
-              "station": "Hot Bars",
-              "station_type": "main",
-              "dish_key": "ucsc:porcini-crusted-roasted-chicken",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1249,10 +1249,10 @@
               "source_id": ""
             },
             {
-              "name": "Cumin Roasted Carrot",
+              "name": "Red Parslied Potatoes and Olive Oil",
               "station": "Entrees",
               "station_type": "main",
-              "dish_key": "ucsc:cumin-roasted-carrot",
+              "dish_key": "ucsc:red-parslied-potatoes-and-olive-oil",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1278,10 +1278,10 @@
               "source_id": ""
             },
             {
-              "name": "Red Parslied Potatoes and Olive Oil",
+              "name": "Roasted Green Beans in Garlic Oil",
               "station": "Entrees",
               "station_type": "main",
-              "dish_key": "ucsc:red-parslied-potatoes-and-olive-oil",
+              "dish_key": "ucsc:roasted-green-beans-in-garlic-oil",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -4238,68 +4238,10 @@
           "end": "14:00",
           "items": [
             {
-              "name": "Beef Frank",
-              "station": "Grill",
+              "name": "Chicken Corn Dogs",
+              "station": "Entrees",
               "station_type": "main",
-              "dish_key": "ucsc:beef-frank",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Hot Dog Bun",
-              "station": "Grill",
-              "station_type": "main",
-              "dish_key": "ucsc:hot-dog-bun",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Vegan Hot Dog",
-              "station": "Grill",
-              "station_type": "main",
-              "dish_key": "ucsc:vegan-hot-dog",
+              "dish_key": "ucsc:chicken-corn-dogs",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,

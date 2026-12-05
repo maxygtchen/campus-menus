@@ -1,7 +1,7 @@
 {
   "school": "berkeley",
   "date": "2026-12-05",
-  "scraped_at": "2026-12-05T04:21:26+00:00",
+  "scraped_at": "2026-12-05T21:20:47+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -86,25 +86,25 @@
               "source_id": "1118"
             },
             {
-              "name": "Mexican Rice",
+              "name": "Medium Grain Rice",
               "station": "Center Plate",
               "station_type": "main",
-              "dish_key": "berkeley:mexican-rice",
+              "dish_key": "berkeley:medium-grain-rice",
               "nutrition": {
-                "kcal": 120.3,
-                "protein_g": 2.1,
-                "carbs_g": 24.5,
-                "fat_g": 1.2,
-                "fiber_g": 0.9,
-                "sugar_g": 1.0,
-                "sodium_mg": 227.2,
-                "serving": "3.17 oz",
-                "sat_fat_g": 0.1,
+                "kcal": 133.9,
+                "protein_g": 2.5,
+                "carbs_g": 29.3,
+                "fat_g": 0.0,
+                "fiber_g": 0.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 0.0,
+                "serving": "4.5 oz",
+                "sat_fat_g": 0.0,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 10.7,
+                "calcium_mg": 0.0,
                 "iron_mg": 1.2,
-                "potassium_mg": 101.2,
-                "vitamin_c_mg": 0.2,
+                "potassium_mg": 33.5,
+                "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
               },
@@ -117,7 +117,7 @@
                 "vegan"
               ],
               "carbon_kg": 0.1,
-              "source_id": "1041"
+              "source_id": "331"
             },
             {
               "name": "Roasted Mexican Vegetable Blend",
@@ -471,25 +471,25 @@
               "source_id": "2000"
             },
             {
-              "name": "Sauteed Green Beans",
+              "name": "Steamed Broccoli and Cauliflower",
               "station": "Pasta",
               "station_type": "main",
-              "dish_key": "berkeley:sauteed-green-beans",
+              "dish_key": "berkeley:steamed-broccoli-and-cauliflower",
               "nutrition": {
-                "kcal": 55.6,
-                "protein_g": 1.1,
-                "carbs_g": 6.6,
-                "fat_g": 2.5,
-                "fiber_g": 2.2,
-                "sugar_g": 3.2,
-                "sodium_mg": 122.8,
-                "serving": "3.33 oz",
-                "sat_fat_g": 0.3,
+                "kcal": 30.1,
+                "protein_g": 2.8,
+                "carbs_g": 5.7,
+                "fat_g": 0.3,
+                "fiber_g": 2.4,
+                "sugar_g": 1.9,
+                "sodium_mg": 73.2,
+                "serving": "4 oz",
+                "sat_fat_g": 0.1,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 32.8,
-                "iron_mg": 0.6,
-                "potassium_mg": 99.3,
-                "vitamin_c_mg": 0.4,
+                "calcium_mg": 39.7,
+                "iron_mg": 0.7,
+                "potassium_mg": 353.6,
+                "vitamin_c_mg": 80.1,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
               },
@@ -501,45 +501,49 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.1,
-              "source_id": "546"
+              "carbon_kg": 0.0,
+              "source_id": "420"
             },
             {
-              "name": "Assorted Dinner Rolls",
+              "name": "Hawaiian Dinner Roll",
               "station": "Pasta",
               "station_type": "main",
-              "dish_key": "berkeley:assorted-dinner-rolls",
+              "dish_key": "berkeley:hawaiian-dinner-roll",
               "nutrition": {
-                "kcal": 107.8,
-                "protein_g": 3.4,
-                "carbs_g": 20.4,
-                "fat_g": 1.1,
-                "fiber_g": 1.1,
-                "sugar_g": 0.0,
-                "sodium_mg": 249.5,
-                "serving": "1.2 oz",
-                "sat_fat_g": 0.0,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 11.3,
-                "iron_mg": 1.4,
-                "potassium_mg": 39.7,
+                "kcal": 91.2,
+                "protein_g": 3.0,
+                "carbs_g": 15.2,
+                "fat_g": 2.0,
+                "fiber_g": 0.5,
+                "sugar_g": 5.1,
+                "sodium_mg": 75.9,
+                "serving": "1 oz",
+                "sat_fat_g": 1.0,
+                "cholesterol_mg": 15.2,
+                "calcium_mg": 15.2,
+                "iron_mg": 1.0,
+                "potassium_mg": 45.6,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
               },
               "allergens": [
+                "milk",
+                "egg",
                 "wheat",
+                "soy",
                 "gluten"
               ],
               "diets": [
-                "vegan"
+                "vegetarian",
+                "halal"
               ],
               "tags": [
                 "lighter",
-                "vegan"
+                "vegetarian"
               ],
               "carbon_kg": 0.0,
-              "source_id": "1861"
+              "source_id": "1554"
             },
             {
               "name": "Kidney Beans",
@@ -5136,74 +5140,6 @@
               "source_id": "799"
             },
             {
-              "name": "Black Beans",
-              "station": "Allergen Friendly",
-              "station_type": "main",
-              "dish_key": "berkeley:black-beans",
-              "nutrition": {
-                "kcal": 125.8,
-                "protein_g": 8.4,
-                "carbs_g": 23.0,
-                "fat_g": 0.0,
-                "fiber_g": 9.4,
-                "sugar_g": 1.0,
-                "sodium_mg": 901.8,
-                "serving": "4.85 oz",
-                "sat_fat_g": 0.0,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 52.4,
-                "iron_mg": 11.4,
-                "potassium_mg": 544.6,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.2,
-              "source_id": "375"
-            },
-            {
-              "name": "Honey Glazed Carrots",
-              "station": "Allergen Friendly",
-              "station_type": "main",
-              "dish_key": "berkeley:honey-glazed-carrots",
-              "nutrition": {
-                "kcal": 57.5,
-                "protein_g": 0.6,
-                "carbs_g": 10.2,
-                "fat_g": 2.0,
-                "fiber_g": 2.8,
-                "sugar_g": 6.8,
-                "sodium_mg": 156.3,
-                "serving": "3.41 oz",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 32.3,
-                "iron_mg": 0.9,
-                "potassium_mg": 221.5,
-                "vitamin_c_mg": 2.4,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 640.4
-              },
-              "allergens": [],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": 0.0,
-              "source_id": "572"
-            },
-            {
               "name": "Saffron Basmati Rice",
               "station": "Allergen Friendly",
               "station_type": "main",
@@ -5235,6 +5171,74 @@
               ],
               "carbon_kg": 0.0,
               "source_id": "1032"
+            },
+            {
+              "name": "Kidney Beans",
+              "station": "Allergen Friendly",
+              "station_type": "main",
+              "dish_key": "berkeley:kidney-beans",
+              "nutrition": {
+                "kcal": 108.8,
+                "protein_g": 6.7,
+                "carbs_g": 20.1,
+                "fat_g": 0.0,
+                "fiber_g": 5.0,
+                "sugar_g": 2.7,
+                "sodium_mg": 166.2,
+                "serving": "3.84 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 66.9,
+                "iron_mg": 2.0,
+                "potassium_mg": 418.4,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "403"
+            },
+            {
+              "name": "Lemon Roasted Broccolini",
+              "station": "Allergen Friendly",
+              "station_type": "main",
+              "dish_key": "berkeley:lemon-roasted-broccolini",
+              "nutrition": {
+                "kcal": 77.8,
+                "protein_g": 3.3,
+                "carbs_g": 6.1,
+                "fat_g": 5.3,
+                "fiber_g": 2.6,
+                "sugar_g": 1.7,
+                "sodium_mg": 45.9,
+                "serving": "4 oz",
+                "sat_fat_g": 0.6,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 54.1,
+                "iron_mg": 1.0,
+                "potassium_mg": 355.2,
+                "vitamin_c_mg": 101.6,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "476"
             },
             {
               "name": "Oatmeal",
@@ -7533,35 +7537,37 @@
               "source_id": "1468"
             },
             {
-              "name": "Chicken Green Chile Chowder",
+              "name": "Grandma Mary's Chicken Soup",
               "station": "Soup",
               "station_type": "side",
-              "dish_key": "berkeley:chicken-green-chile-chowder",
+              "dish_key": "berkeley:grandma-mary-s-chicken-soup",
               "nutrition": {
-                "kcal": 203.8,
-                "protein_g": 10.2,
-                "carbs_g": 17.6,
-                "fat_g": 10.2,
-                "fiber_g": 0.9,
-                "sugar_g": 1.9,
-                "sodium_mg": 675.8,
+                "kcal": 120.4,
+                "protein_g": 12.0,
+                "carbs_g": 15.7,
+                "fat_g": 1.4,
+                "fiber_g": 1.9,
+                "sugar_g": 2.8,
+                "sodium_mg": 786.9,
                 "serving": "8 oz",
-                "sat_fat_g": 0.0,
+                "sat_fat_g": 0.9,
                 "cholesterol_mg": 32.4,
-                "calcium_mg": 18.5,
-                "iron_mg": 0.8,
-                "potassium_mg": 435.1,
+                "calcium_mg": 37.0,
+                "iron_mg": 0.5,
+                "potassium_mg": 536.9,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
               },
               "allergens": [
-                "milk"
+                "egg",
+                "wheat",
+                "gluten"
               ],
               "diets": [],
               "tags": [],
-              "carbon_kg": 1.0,
-              "source_id": "512"
+              "carbon_kg": 0.5,
+              "source_id": "511"
             },
             {
               "name": "Romaine Lettuce",
@@ -9092,42 +9098,6 @@
               "source_id": "2234"
             },
             {
-              "name": "Vegan Hollandaise Sauce",
-              "station": "Center Plate",
-              "station_type": "main",
-              "dish_key": "berkeley:vegan-hollandaise-sauce",
-              "nutrition": {
-                "kcal": 117.8,
-                "protein_g": 1.9,
-                "carbs_g": 1.7,
-                "fat_g": 11.4,
-                "fiber_g": 0.2,
-                "sugar_g": 0.8,
-                "sodium_mg": 146.7,
-                "serving": "1.84 oz",
-                "sat_fat_g": 3.5,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 57.0,
-                "iron_mg": 0.3,
-                "potassium_mg": 60.9,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.4,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "soy"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.1,
-              "source_id": "267"
-            },
-            {
               "name": "Mung Bean Patty",
               "station": "Center Plate",
               "station_type": "main",
@@ -10029,42 +9999,40 @@
               "source_id": "520"
             },
             {
-              "name": "Lobster Bisque",
+              "name": "Tomato Bisque Soup",
               "station": "Soup",
               "station_type": "side",
-              "dish_key": "berkeley:lobster-bisque",
+              "dish_key": "berkeley:tomato-bisque-soup",
               "nutrition": {
-                "kcal": 338.5,
-                "protein_g": 10.5,
-                "carbs_g": 15.0,
-                "fat_g": 25.9,
-                "fiber_g": 0.0,
-                "sugar_g": 1.1,
-                "sodium_mg": 1110.3,
+                "kcal": 176.0,
+                "protein_g": 2.8,
+                "carbs_g": 18.5,
+                "fat_g": 10.2,
+                "fiber_g": 2.8,
+                "sugar_g": 9.2,
+                "sodium_mg": 453.6,
                 "serving": "8 oz",
-                "sat_fat_g": 8.1,
-                "cholesterol_mg": 24.0,
-                "calcium_mg": 119.1,
-                "iron_mg": 0.4,
-                "potassium_mg": 198.5,
+                "sat_fat_g": 6.5,
+                "cholesterol_mg": 41.7,
+                "calcium_mg": 68.5,
+                "iron_mg": 1.0,
+                "potassium_mg": 249.9,
                 "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.3,
+                "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
               },
               "allergens": [
-                "milk",
-                "egg",
-                "fish",
-                "shellfish",
-                "wheat",
-                "soy",
-                "gluten",
-                "alcohol"
+                "milk"
               ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": 1.2,
-              "source_id": "1892"
+              "diets": [
+                "vegetarian",
+                "halal"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "522"
             },
             {
               "name": "Base - Mixed Greens",
