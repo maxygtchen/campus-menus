@@ -1,7 +1,7 @@
 {
   "school": "ucd",
   "date": "2026-12-05",
-  "scraped_at": "2026-12-05T21:21:12+00:00",
+  "scraped_at": "2026-12-06T03:56:48+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -1383,19 +1383,19 @@
               "source_id": ""
             },
             {
-              "name": "Roasted Broccoli",
+              "name": "Assorted Vegetables",
               "station": "Purple Zone",
               "station_type": "main",
-              "dish_key": "ucd:roasted-broccoli",
+              "dish_key": "ucd:assorted-vegetables",
               "nutrition": {
-                "kcal": 66.6,
-                "protein_g": 2.6,
-                "carbs_g": 6.0,
-                "fat_g": 4.5,
+                "kcal": 291.7,
+                "protein_g": 16.0,
+                "carbs_g": 54.5,
+                "fat_g": 1.7,
                 "fiber_g": null,
-                "sugar_g": 1.5,
+                "sugar_g": null,
                 "sodium_mg": null,
-                "serving": "3.2 oz",
+                "serving": "3 oz",
                 "sat_fat_g": null,
                 "cholesterol_mg": null,
                 "calcium_mg": null,
@@ -1470,12 +1470,12 @@
               "station_type": "main",
               "dish_key": "ucd:mushroom-street-taco",
               "nutrition": {
-                "kcal": 104.4,
-                "protein_g": 3.8,
-                "carbs_g": 17.1,
-                "fat_g": 3.5,
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
                 "fiber_g": null,
-                "sugar_g": 2.5,
+                "sugar_g": null,
                 "sodium_mg": null,
                 "serving": "5.25 oz",
                 "sat_fat_g": null,
@@ -1488,7 +1488,6 @@
                 "vitamin_a_iu": null
               },
               "allergens": [
-                "tree_nuts",
                 "soy"
               ],
               "diets": [
@@ -1496,7 +1495,6 @@
                 "halal"
               ],
               "tags": [
-                "lighter",
                 "vegan"
               ],
               "carbon_kg": null,
@@ -1516,85 +1514,6 @@
                 "sugar_g": null,
                 "sodium_mg": null,
                 "serving": "4.4 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "wheat",
-                "gluten"
-              ],
-              "diets": [
-                "vegan",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Tortellini with Creamy Marinara",
-              "station": "Yellow Zone",
-              "station_type": "main",
-              "dish_key": "ucd:tortellini-with-creamy-marinara",
-              "nutrition": {
-                "kcal": 507.6,
-                "protein_g": 15.9,
-                "carbs_g": 51.6,
-                "fat_g": 24.7,
-                "fiber_g": null,
-                "sugar_g": 6.9,
-                "sodium_mg": null,
-                "serving": "10.81 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "egg",
-                "soy",
-                "wheat",
-                "gluten"
-              ],
-              "diets": [
-                "vegetarian",
-                "halal"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Garlic Breadsticks",
-              "station": "Yellow Zone",
-              "station_type": "main",
-              "dish_key": "ucd:garlic-breadsticks",
-              "nutrition": {
-                "kcal": 110.6,
-                "protein_g": 3.7,
-                "carbs_g": 23.0,
-                "fat_g": 0.9,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "1.56 oz",
                 "sat_fat_g": null,
                 "cholesterol_mg": null,
                 "calcium_mg": null,
@@ -1693,6 +1612,46 @@
               ],
               "tags": [
                 "lighter",
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Spaghetti with Creamy Marinara",
+              "station": "Yellow Zone",
+              "station_type": "main",
+              "dish_key": "ucd:spaghetti-with-creamy-marinara",
+              "nutrition": {
+                "kcal": 507.6,
+                "protein_g": 15.9,
+                "carbs_g": 51.6,
+                "fat_g": 24.7,
+                "fiber_g": null,
+                "sugar_g": 6.9,
+                "sodium_mg": null,
+                "serving": "10.81 oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk",
+                "egg",
+                "soy",
+                "wheat",
+                "gluten"
+              ],
+              "diets": [
+                "vegetarian",
+                "halal"
+              ],
+              "tags": [
                 "vegetarian"
               ],
               "carbon_kg": null,
@@ -1910,37 +1869,6 @@
               "source_id": ""
             },
             {
-              "name": "Braised Collard Greens with Bacon",
-              "station": "Purple Zone",
-              "station_type": "main",
-              "dish_key": "ucd:braised-collard-greens-with-bacon",
-              "nutrition": {
-                "kcal": 104.5,
-                "protein_g": 7.8,
-                "carbs_g": 4.0,
-                "fat_g": 6.5,
-                "fiber_g": null,
-                "sugar_g": 0.9,
-                "sodium_mg": null,
-                "serving": "3.08 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
               "name": "Herb Roasted Red Potatoes",
               "station": "Purple Zone",
               "station_type": "main",
@@ -1954,6 +1882,41 @@
                 "sugar_g": 1.2,
                 "sodium_mg": null,
                 "serving": "3.32 oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan",
+                "halal"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Assorted Vegetables",
+              "station": "Purple Zone",
+              "station_type": "main",
+              "dish_key": "ucd:assorted-vegetables",
+              "nutrition": {
+                "kcal": 291.7,
+                "protein_g": 16.0,
+                "carbs_g": 54.5,
+                "fat_g": 1.7,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "3 oz",
                 "sat_fat_g": null,
                 "cholesterol_mg": null,
                 "calcium_mg": null,
