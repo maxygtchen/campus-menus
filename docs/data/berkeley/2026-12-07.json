@@ -1,7 +1,7 @@
 {
   "school": "berkeley",
   "date": "2026-12-07",
-  "scraped_at": "2026-12-06T03:56:41+00:00",
+  "scraped_at": "2026-12-06T21:21:55+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -8647,41 +8647,6 @@
               "source_id": "920"
             },
             {
-              "name": "Gluten Free Vegan Egg and Cheese Sandwich",
-              "station": "Breakfast",
-              "station_type": "main",
-              "dish_key": "berkeley:gluten-free-vegan-egg-and-cheese-sandwich",
-              "nutrition": {
-                "kcal": 467.2,
-                "protein_g": 15.8,
-                "carbs_g": 47.7,
-                "fat_g": 22.2,
-                "fiber_g": 4.0,
-                "sugar_g": 4.7,
-                "sodium_mg": 1001.0,
-                "serving": "6.93 oz",
-                "sat_fat_g": 5.6,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 149.8,
-                "iron_mg": 1.0,
-                "potassium_mg": 105.0,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "soy"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": 0.4,
-              "source_id": "1086"
-            },
-            {
               "name": "Roasted Zucchini Mushroom",
               "station": "Breakfast",
               "station_type": "main",
@@ -8748,6 +8713,42 @@
               ],
               "carbon_kg": 0.0,
               "source_id": "1034"
+            },
+            {
+              "name": "Seared Tofu Soyrizo",
+              "station": "Breakfast",
+              "station_type": "main",
+              "dish_key": "berkeley:seared-tofu-soyrizo",
+              "nutrition": {
+                "kcal": 198.0,
+                "protein_g": 11.4,
+                "carbs_g": 14.4,
+                "fat_g": 10.4,
+                "fiber_g": 3.9,
+                "sugar_g": 1.1,
+                "sodium_mg": 370.7,
+                "serving": "3.03 oz",
+                "sat_fat_g": 1.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 111.4,
+                "iron_mg": 1.4,
+                "potassium_mg": 161.2,
+                "vitamin_c_mg": 7.9,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 7.3
+              },
+              "allergens": [
+                "soy"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1221"
             },
             {
               "name": "French Toast",

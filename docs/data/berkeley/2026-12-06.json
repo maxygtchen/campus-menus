@@ -1,7 +1,7 @@
 {
   "school": "berkeley",
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T03:56:32+00:00",
+  "scraped_at": "2026-12-06T21:21:46+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -5532,40 +5532,6 @@
               "source_id": "1034"
             },
             {
-              "name": "Vegan Italian \"Sausage\" with Peppers and Onions",
-              "station": "Breakfast Entree",
-              "station_type": "main",
-              "dish_key": "berkeley:vegan-italian-sausage-with-peppers-and-onions",
-              "nutrition": {
-                "kcal": 292.7,
-                "protein_g": 17.9,
-                "carbs_g": 11.9,
-                "fat_g": 18.7,
-                "fiber_g": 3.8,
-                "sugar_g": 11.9,
-                "sodium_mg": 604.7,
-                "serving": "5.56 oz",
-                "sat_fat_g": 7.3,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 87.8,
-                "iron_mg": 4.3,
-                "potassium_mg": 425.1,
-                "vitamin_c_mg": 23.2,
-                "vitamin_d_iu": 8.7,
-                "vitamin_a_iu": 28.5
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.1,
-              "source_id": "509"
-            },
-            {
               "name": "Italian Vegetable Blend",
               "station": "Breakfast Entree",
               "station_type": "main",
@@ -5598,6 +5564,43 @@
               ],
               "carbon_kg": 0.1,
               "source_id": "1017"
+            },
+            {
+              "name": "Vegan Apple Maple Sausage",
+              "station": "Breakfast Entree",
+              "station_type": "main",
+              "dish_key": "berkeley:vegan-apple-maple-sausage",
+              "nutrition": {
+                "kcal": 111.7,
+                "protein_g": 10.0,
+                "carbs_g": 320.9,
+                "fat_g": 1.2,
+                "fiber_g": 2.0,
+                "sugar_g": 3.0,
+                "sodium_mg": 3.0,
+                "serving": "1.6 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 6.0,
+                "potassium_mg": 0.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "wheat",
+                "gluten"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "501"
             },
             {
               "name": "Halal N. African-style Roasted Chicken",
@@ -9453,43 +9456,6 @@
               "source_id": "556"
             },
             {
-              "name": "Red Pepper and Basil Frittata",
-              "station": "Center Plate",
-              "station_type": "main",
-              "dish_key": "berkeley:red-pepper-and-basil-frittata",
-              "nutrition": {
-                "kcal": 175.4,
-                "protein_g": 9.4,
-                "carbs_g": 5.3,
-                "fat_g": 12.8,
-                "fiber_g": 0.8,
-                "sugar_g": 1.9,
-                "sodium_mg": 486.1,
-                "serving": "4 oz",
-                "sat_fat_g": 6.0,
-                "cholesterol_mg": 245.6,
-                "calcium_mg": 86.4,
-                "iron_mg": 1.2,
-                "potassium_mg": 158.4,
-                "vitamin_c_mg": 0.4,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 6.0
-              },
-              "allergens": [
-                "milk",
-                "egg"
-              ],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": 0.3,
-              "source_id": "2061"
-            },
-            {
               "name": "Seared Tofu Soyrizo",
               "station": "Center Plate",
               "station_type": "main",
@@ -9663,43 +9629,6 @@
               "source_id": "2988"
             },
             {
-              "name": "Ham and Artichoke Pizza",
-              "station": "Pizza",
-              "station_type": "main",
-              "dish_key": "berkeley:ham-and-artichoke-pizza",
-              "nutrition": {
-                "kcal": 329.5,
-                "protein_g": 14.4,
-                "carbs_g": 34.7,
-                "fat_g": 14.9,
-                "fiber_g": 2.3,
-                "sugar_g": 0.9,
-                "sodium_mg": 767.1,
-                "serving": "5.6 oz",
-                "sat_fat_g": 6.7,
-                "cholesterol_mg": 36.0,
-                "calcium_mg": 211.7,
-                "iron_mg": 2.0,
-                "potassium_mg": 360.0,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "milk",
-                "wheat",
-                "soy",
-                "gluten",
-                "pork"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": 0.7,
-              "source_id": "806"
-            },
-            {
               "name": "Cheese Pizza",
               "station": "Pizza",
               "station_type": "main",
@@ -9737,6 +9666,43 @@
               ],
               "carbon_kg": 0.5,
               "source_id": "813"
+            },
+            {
+              "name": "Pepperoni Pizza",
+              "station": "Pizza",
+              "station_type": "main",
+              "dish_key": "berkeley:pepperoni-pizza",
+              "nutrition": {
+                "kcal": 303.5,
+                "protein_g": 12.3,
+                "carbs_g": 29.9,
+                "fat_g": 14.9,
+                "fiber_g": 1.1,
+                "sugar_g": 0.6,
+                "sodium_mg": 629.9,
+                "serving": "3.78 oz",
+                "sat_fat_g": 6.8,
+                "cholesterol_mg": 33.5,
+                "calcium_mg": 166.1,
+                "iron_mg": 2.0,
+                "potassium_mg": 265.7,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk",
+                "wheat",
+                "soy",
+                "gluten",
+                "pork"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": 0.6,
+              "source_id": "853"
             },
             {
               "name": "Baked Rockfish with Piccata Sauce",
