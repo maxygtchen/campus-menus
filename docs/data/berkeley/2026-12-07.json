@@ -1,7 +1,7 @@
 {
   "school": "berkeley",
   "date": "2026-12-07",
-  "scraped_at": "2026-12-06T21:21:55+00:00",
+  "scraped_at": "2026-12-07T04:16:24+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -2703,6 +2703,45 @@
               "source_id": "571"
             },
             {
+              "name": "Vegan \"Beef\" Strip Stew",
+              "station": "Center Plate",
+              "station_type": "main",
+              "dish_key": "berkeley:vegan-beef-strip-stew",
+              "nutrition": {
+                "kcal": 232.8,
+                "protein_g": 20.0,
+                "carbs_g": 17.0,
+                "fat_g": 11.8,
+                "fiber_g": 2.6,
+                "sugar_g": 1.8,
+                "sodium_mg": 236.2,
+                "serving": "5.09 oz",
+                "sat_fat_g": 1.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 58.5,
+                "iron_mg": 2.8,
+                "potassium_mg": 163.5,
+                "vitamin_c_mg": 1.2,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 33.1
+              },
+              "allergens": [
+                "wheat",
+                "soy",
+                "gluten"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "high_protein",
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "1290"
+            },
+            {
               "name": "BBQ Braised Beef Brisket",
               "station": "Kosher Station",
               "station_type": "main",
@@ -3056,40 +3095,6 @@
               "source_id": "3016"
             },
             {
-              "name": "Halal Roasted Tri Tip",
-              "station": "Allergen Friendly",
-              "station_type": "main",
-              "dish_key": "berkeley:halal-roasted-tri-tip",
-              "nutrition": {
-                "kcal": 268.9,
-                "protein_g": 28.0,
-                "carbs_g": 0.0,
-                "fat_g": 17.4,
-                "fiber_g": 0.0,
-                "sugar_g": 0.0,
-                "sodium_mg": 631.3,
-                "serving": "4 oz",
-                "sat_fat_g": 6.5,
-                "cholesterol_mg": 95.6,
-                "calcium_mg": 8.4,
-                "iron_mg": 3.4,
-                "potassium_mg": 458.4,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.1,
-                "vitamin_a_iu": 5.6
-              },
-              "allergens": [],
-              "diets": [
-                "halal"
-              ],
-              "tags": [
-                "high_protein",
-                "lighter"
-              ],
-              "carbon_kg": 0.0,
-              "source_id": "440"
-            },
-            {
               "name": "Pinto Beans",
               "station": "Allergen Friendly",
               "station_type": "main",
@@ -3258,6 +3263,39 @@
               ],
               "carbon_kg": 0.0,
               "source_id": "1182"
+            },
+            {
+              "name": "Halal Ground Beef",
+              "station": "Allergen Friendly",
+              "station_type": "main",
+              "dish_key": "berkeley:halal-ground-beef",
+              "nutrition": {
+                "kcal": 311.9,
+                "protein_g": 19.6,
+                "carbs_g": 0.3,
+                "fat_g": 25.2,
+                "fiber_g": 0.1,
+                "sugar_g": 0.0,
+                "sodium_mg": 273.6,
+                "serving": "4 oz",
+                "sat_fat_g": 8.9,
+                "cholesterol_mg": 80.5,
+                "calcium_mg": 26.0,
+                "iron_mg": 2.5,
+                "potassium_mg": 328.6,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.1,
+                "vitamin_a_iu": 4.5
+              },
+              "allergens": [],
+              "diets": [
+                "halal"
+              ],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": 0.5,
+              "source_id": "799"
             },
             {
               "name": "Tuscan Mushroom Bean Soup",
@@ -15276,43 +15314,79 @@
               "source_id": "672"
             },
             {
-              "name": "Baked Blueberry French Toast Casserole",
+              "name": "Syrup",
               "station": "Griddle/Grill",
               "station_type": "main",
-              "dish_key": "berkeley:baked-blueberry-french-toast-casserole",
+              "dish_key": "berkeley:syrup",
               "nutrition": {
-                "kcal": 423.2,
-                "protein_g": 16.1,
-                "carbs_g": 47.8,
-                "fat_g": 18.8,
-                "fiber_g": 2.6,
-                "sugar_g": 16.4,
-                "sodium_mg": 652.0,
-                "serving": "8 oz",
-                "sat_fat_g": 8.1,
-                "cholesterol_mg": 283.0,
-                "calcium_mg": 232.1,
-                "iron_mg": 2.9,
-                "potassium_mg": 246.5,
+                "kcal": 7.1,
+                "protein_g": 0.0,
+                "carbs_g": 4.2,
+                "fat_g": 0.0,
+                "fiber_g": 0.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 78.0,
+                "serving": "1.5 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 0.0,
+                "potassium_mg": 0.0,
                 "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 2.0,
-                "vitamin_a_iu": 109.5
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan",
+                "halal"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "3177"
+            },
+            {
+              "name": "Belgian Waffle",
+              "station": "Griddle/Grill",
+              "station_type": "main",
+              "dish_key": "berkeley:belgian-waffle",
+              "nutrition": {
+                "kcal": 300.4,
+                "protein_g": 5.0,
+                "carbs_g": 45.0,
+                "fat_g": 10.0,
+                "fiber_g": 1.7,
+                "sugar_g": 8.3,
+                "sodium_mg": 617.0,
+                "serving": "4 oz",
+                "sat_fat_g": 1.7,
+                "cholesterol_mg": 50.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 0.7,
+                "potassium_mg": 0.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
               },
               "allergens": [
                 "milk",
                 "egg",
                 "wheat",
-                "gluten",
-                "alcohol"
+                "soy",
+                "gluten"
               ],
               "diets": [
                 "vegetarian"
               ],
               "tags": [
+                "lighter",
                 "vegetarian"
               ],
-              "carbon_kg": 0.5,
-              "source_id": "2396"
+              "carbon_kg": 0.2,
+              "source_id": "2032"
             },
             {
               "name": "Oatmeal",
@@ -17688,24 +17762,24 @@
               "source_id": "672"
             },
             {
-              "name": "Edamame Potsticker",
+              "name": "Chicken Potsticker",
               "station": "Lemongrass",
               "station_type": "main",
-              "dish_key": "berkeley:edamame-potsticker",
+              "dish_key": "berkeley:chicken-potsticker",
               "nutrition": {
-                "kcal": 95.7,
-                "protein_g": 3.0,
-                "carbs_g": 12.1,
-                "fat_g": 3.5,
-                "fiber_g": 0.5,
+                "kcal": 88.9,
+                "protein_g": 4.4,
+                "carbs_g": 13.6,
+                "fat_g": 1.5,
+                "fiber_g": 0.8,
                 "sugar_g": 0.0,
-                "sodium_mg": 131.0,
-                "serving": "1.6 oz",
+                "sodium_mg": 287.8,
+                "serving": "2 oz",
                 "sat_fat_g": 0.0,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 18.1,
-                "iron_mg": 0.5,
-                "potassium_mg": 35.3,
+                "cholesterol_mg": 10.0,
+                "calcium_mg": 12.0,
+                "iron_mg": 0.6,
+                "potassium_mg": 84.0,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
@@ -17716,15 +17790,12 @@
                 "gluten",
                 "sesame"
               ],
-              "diets": [
-                "vegan"
-              ],
+              "diets": [],
               "tags": [
-                "lighter",
-                "vegan"
+                "lighter"
               ],
               "carbon_kg": 0.0,
-              "source_id": "2397"
+              "source_id": "2401"
             },
             {
               "name": "Penne Pasta",
@@ -17973,6 +18044,40 @@
               "source_id": "1348"
             },
             {
+              "name": "Chickpea Noodle Soup",
+              "station": "Allergen Friendly",
+              "station_type": "main",
+              "dish_key": "berkeley:chickpea-noodle-soup",
+              "nutrition": {
+                "kcal": 178.2,
+                "protein_g": 6.0,
+                "carbs_g": 31.0,
+                "fat_g": 3.6,
+                "fiber_g": 4.8,
+                "sugar_g": 6.9,
+                "sodium_mg": 479.6,
+                "serving": "14.86 oz",
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 52.6,
+                "iron_mg": 1.4,
+                "potassium_mg": 409.4,
+                "vitamin_c_mg": 3.7,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 203.4
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1733"
+            },
+            {
               "name": "Quinoa",
               "station": "Allergen Friendly",
               "station_type": "main",
@@ -18005,41 +18110,6 @@
               ],
               "carbon_kg": 0.1,
               "source_id": "1025"
-            },
-            {
-              "name": "Navy Beans",
-              "station": "Allergen Friendly",
-              "station_type": "main",
-              "dish_key": "berkeley:navy-beans",
-              "nutrition": {
-                "kcal": 362.1,
-                "protein_g": 25.4,
-                "carbs_g": 65.5,
-                "fat_g": 0.9,
-                "fiber_g": 16.5,
-                "sugar_g": 2.3,
-                "sodium_mg": 410.1,
-                "serving": "3.86 oz",
-                "sat_fat_g": 0.2,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 261.0,
-                "iron_mg": 11.4,
-                "potassium_mg": 1952.3,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "high_protein",
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.0,
-              "source_id": "407"
             },
             {
               "name": "Roasted Peppers",
@@ -20767,27 +20837,27 @@
               "source_id": "1348"
             },
             {
-              "name": "Quinoa",
+              "name": "Chickpea Noodle Soup",
               "station": "Allergen Friendly",
               "station_type": "main",
-              "dish_key": "berkeley:quinoa",
+              "dish_key": "berkeley:chickpea-noodle-soup",
               "nutrition": {
-                "kcal": 200.7,
-                "protein_g": 6.1,
-                "carbs_g": 29.3,
-                "fat_g": 5.7,
-                "fiber_g": 3.0,
-                "sugar_g": 0.4,
-                "sodium_mg": 98.6,
-                "serving": "5.58 oz",
-                "sat_fat_g": 0.5,
+                "kcal": 178.2,
+                "protein_g": 6.0,
+                "carbs_g": 31.0,
+                "fat_g": 3.6,
+                "fiber_g": 4.8,
+                "sugar_g": 6.9,
+                "sodium_mg": 479.6,
+                "serving": "14.86 oz",
+                "sat_fat_g": 0.3,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 20.9,
-                "iron_mg": 2.1,
-                "potassium_mg": 255.1,
-                "vitamin_c_mg": 0.0,
+                "calcium_mg": 52.6,
+                "iron_mg": 1.4,
+                "potassium_mg": 409.4,
+                "vitamin_c_mg": 3.7,
                 "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
+                "vitamin_a_iu": 203.4
               },
               "allergens": [],
               "diets": [
@@ -20798,7 +20868,7 @@
                 "vegan"
               ],
               "carbon_kg": 0.1,
-              "source_id": "1025"
+              "source_id": "1733"
             },
             {
               "name": "Roasted Peppers",
@@ -20867,41 +20937,6 @@
               ],
               "carbon_kg": 0.0,
               "source_id": "1679"
-            },
-            {
-              "name": "Navy Beans",
-              "station": "Allergen Friendly",
-              "station_type": "main",
-              "dish_key": "berkeley:navy-beans",
-              "nutrition": {
-                "kcal": 362.1,
-                "protein_g": 25.4,
-                "carbs_g": 65.5,
-                "fat_g": 0.9,
-                "fiber_g": 16.5,
-                "sugar_g": 2.3,
-                "sodium_mg": 410.1,
-                "serving": "3.86 oz",
-                "sat_fat_g": 0.2,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 261.0,
-                "iron_mg": 11.4,
-                "potassium_mg": 1952.3,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "high_protein",
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.0,
-              "source_id": "407"
             },
             {
               "name": "Chicken Tikka Masala Soup",

@@ -1,7 +1,7 @@
 {
   "school": "uci",
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T21:22:15+00:00",
+  "scraped_at": "2026-12-07T04:16:45+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -605,6 +605,39 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "1923_101628_M16738_1_37395"
+            },
+            {
+              "name": "Red Velvet Cupcake",
+              "station": "Bakery",
+              "station_type": "dessert",
+              "dish_key": "uci:red-velvet-cupcake",
+              "nutrition": {
+                "kcal": 154.5,
+                "protein_g": 1.0,
+                "carbs_g": 29.0,
+                "fat_g": 4.0,
+                "fiber_g": 0.5,
+                "sugar_g": 18.8,
+                "sodium_mg": 216.7,
+                "serving": "1 each",
+                "sat_fat_g": 2.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 5.3,
+                "iron_mg": 1.1,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk",
+                "soy",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M1884_1_3064"
             },
             {
               "name": "Old Fashioned Oatmeal",
@@ -1261,6 +1294,39 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "1923_101628_M16738_1_37395"
+            },
+            {
+              "name": "Red Velvet Cupcake",
+              "station": "Bakery",
+              "station_type": "dessert",
+              "dish_key": "uci:red-velvet-cupcake",
+              "nutrition": {
+                "kcal": 154.5,
+                "protein_g": 1.0,
+                "carbs_g": 29.0,
+                "fat_g": 4.0,
+                "fiber_g": 0.5,
+                "sugar_g": 18.8,
+                "sodium_mg": 216.7,
+                "serving": "1 each",
+                "sat_fat_g": 2.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 5.3,
+                "iron_mg": 1.1,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk",
+                "soy",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M1884_1_3064"
             },
             {
               "name": "Old Fashioned Oatmeal",
@@ -1993,6 +2059,37 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "1923_101628_M33187_1_16363"
+            },
+            {
+              "name": "Cherry Jell-O® Parfait",
+              "station": "Bakery",
+              "station_type": "dessert",
+              "dish_key": "uci:cherry-jell-o-parfait",
+              "nutrition": {
+                "kcal": 121.9,
+                "protein_g": 1.5,
+                "carbs_g": 25.3,
+                "fat_g": 2.0,
+                "fiber_g": 0.0,
+                "sugar_g": 25.2,
+                "sodium_mg": 128.8,
+                "serving": "1 each",
+                "sat_fat_g": 2.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 4.5,
+                "iron_mg": 0.0,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M2329_1_4573"
             }
           ]
         }
@@ -4411,6 +4508,40 @@
               "source_id": "1821_122168_M32561_1_47974"
             },
             {
+              "name": "Baked Penne Casserole",
+              "station": "The Twisted Root",
+              "station_type": "main",
+              "dish_key": "uci:baked-penne-casserole",
+              "nutrition": {
+                "kcal": 148.0,
+                "protein_g": 5.4,
+                "carbs_g": 26.0,
+                "fat_g": 3.5,
+                "fiber_g": 3.3,
+                "sugar_g": 5.2,
+                "sodium_mg": 348.7,
+                "serving": "4 fl oz",
+                "sat_fat_g": 1.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 138.8,
+                "iron_mg": 1.9,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "tree_nuts",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M33864_1_24288"
+            },
+            {
               "name": "Chicken & Tomato Balti",
               "station": "Compass",
               "station_type": "main",
@@ -4774,37 +4905,6 @@
               ],
               "carbon_kg": null,
               "source_id": "1821_122168_M9879_1_19500"
-            },
-            {
-              "name": "Roasted Veggies",
-              "station": "The Twisted Root",
-              "station_type": "main",
-              "dish_key": "uci:roasted-veggies",
-              "nutrition": {
-                "kcal": 34.1,
-                "protein_g": 1.6,
-                "carbs_g": 4.8,
-                "fat_g": 1.5,
-                "fiber_g": 1.8,
-                "sugar_g": 2.8,
-                "sodium_mg": 155.1,
-                "serving": "N/A cup",
-                "sat_fat_g": 0.2,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 18.1,
-                "iron_mg": 0.4,
-                "potassium_mg": null,
-                "vitamin_c_mg": 55.8,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 37.1
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M40953_1_22400"
             },
             {
               "name": "Chili  Con Carne",

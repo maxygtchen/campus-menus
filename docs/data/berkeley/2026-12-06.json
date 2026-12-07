@@ -1,7 +1,7 @@
 {
   "school": "berkeley",
   "date": "2026-12-06",
-  "scraped_at": "2026-12-06T21:21:46+00:00",
+  "scraped_at": "2026-12-07T04:16:16+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -47,44 +47,6 @@
               ],
               "carbon_kg": 0.6,
               "source_id": "2015"
-            },
-            {
-              "name": "Vegan Celebration \"Roast\"",
-              "station": "Center Plate",
-              "station_type": "main",
-              "dish_key": "berkeley:vegan-celebration-roast",
-              "nutrition": {
-                "kcal": 208.9,
-                "protein_g": 20.9,
-                "carbs_g": 15.5,
-                "fat_g": 7.3,
-                "fiber_g": 4.8,
-                "sugar_g": 4.0,
-                "sodium_mg": 644.4,
-                "serving": "3.23 oz",
-                "sat_fat_g": 0.4,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 32.8,
-                "iron_mg": 1.5,
-                "potassium_mg": 4.0,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "wheat",
-                "gluten"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "high_protein",
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.0,
-              "source_id": "1144"
             },
             {
               "name": "Vegan Creamy Mushroom Gravy",
@@ -3238,109 +3200,6 @@
               "source_id": "673"
             },
             {
-              "name": "Bean Sprout Banchan",
-              "station": "Center Plate",
-              "station_type": "main",
-              "dish_key": "berkeley:bean-sprout-banchan",
-              "nutrition": {
-                "kcal": 17.5,
-                "protein_g": 1.0,
-                "carbs_g": 1.5,
-                "fat_g": 1.1,
-                "fiber_g": 0.6,
-                "sugar_g": 0.4,
-                "sodium_mg": 55.9,
-                "serving": "2.01 oz",
-                "sat_fat_g": 0.5,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 17.3,
-                "iron_mg": 0.4,
-                "potassium_mg": 20.1,
-                "vitamin_c_mg": 0.4,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.3
-              },
-              "allergens": [
-                "soy",
-                "sesame"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.0,
-              "source_id": "554"
-            },
-            {
-              "name": "Ancho Lime Chicken",
-              "station": "Kosher Station",
-              "station_type": "main",
-              "dish_key": "berkeley:ancho-lime-chicken",
-              "nutrition": {
-                "kcal": 146.3,
-                "protein_g": 22.3,
-                "carbs_g": 0.1,
-                "fat_g": 5.6,
-                "fiber_g": 0.0,
-                "sugar_g": 0.1,
-                "sodium_mg": 145.5,
-                "serving": "4 oz",
-                "sat_fat_g": 1.4,
-                "cholesterol_mg": 106.6,
-                "calcium_mg": 8.0,
-                "iron_mg": 0.9,
-                "potassium_mg": 275.0,
-                "vitamin_c_mg": 0.1,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 8.0
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "high_protein",
-                "lighter"
-              ],
-              "carbon_kg": 0.5,
-              "source_id": "2787"
-            },
-            {
-              "name": "Spanish Rice & Black Beans",
-              "station": "Kosher Station",
-              "station_type": "main",
-              "dish_key": "berkeley:spanish-rice-black-beans",
-              "nutrition": {
-                "kcal": 265.9,
-                "protein_g": 5.3,
-                "carbs_g": 44.6,
-                "fat_g": 7.0,
-                "fiber_g": 3.1,
-                "sugar_g": 3.7,
-                "sodium_mg": 256.3,
-                "serving": "8 oz",
-                "sat_fat_g": 0.8,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 35.3,
-                "iron_mg": 3.9,
-                "potassium_mg": 383.2,
-                "vitamin_c_mg": 29.9,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 19.8
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.2,
-              "source_id": "2814"
-            },
-            {
               "name": "Garlic Fried Rice",
               "station": "Kosher Station",
               "station_type": "main",
@@ -3446,19 +3305,53 @@
               "source_id": "678"
             },
             {
-              "name": "Farfalle Pasta",
+              "name": "Grilled Cajun Salmon",
+              "station": "Kosher Station",
+              "station_type": "main",
+              "dish_key": "berkeley:grilled-cajun-salmon",
+              "nutrition": {
+                "kcal": 247.0,
+                "protein_g": 21.8,
+                "carbs_g": 0.4,
+                "fat_g": 15.7,
+                "fiber_g": 0.1,
+                "sugar_g": 0.1,
+                "sodium_mg": 234.4,
+                "serving": "4.11 oz",
+                "sat_fat_g": 3.4,
+                "cholesterol_mg": 57.6,
+                "calcium_mg": 11.4,
+                "iron_mg": 0.4,
+                "potassium_mg": 397.1,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 12.1,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "fish"
+              ],
+              "diets": [],
+              "tags": [
+                "high_protein",
+                "lighter"
+              ],
+              "carbon_kg": 0.6,
+              "source_id": "1234"
+            },
+            {
+              "name": "Penne Pasta",
               "station": "Pasta",
               "station_type": "main",
-              "dish_key": "berkeley:farfalle-pasta",
+              "dish_key": "berkeley:penne-pasta",
               "nutrition": {
-                "kcal": 169.0,
+                "kcal": 168.9,
                 "protein_g": 5.6,
                 "carbs_g": 33.4,
                 "fat_g": 1.9,
                 "fiber_g": 1.6,
                 "sugar_g": 1.6,
-                "sodium_mg": 196.7,
-                "serving": "4.02 oz",
+                "sodium_mg": 393.1,
+                "serving": "4.03 oz",
                 "sat_fat_g": 0.1,
                 "cholesterol_mg": 0.0,
                 "calcium_mg": 0.0,
@@ -3479,8 +3372,8 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.0,
-              "source_id": "437"
+              "carbon_kg": 0.1,
+              "source_id": "445"
             },
             {
               "name": "Alfredo Sauce",
@@ -3801,25 +3694,25 @@
               "source_id": "467"
             },
             {
-              "name": "Roasted Potatoes",
+              "name": "Steamed Potato",
               "station": "Allergen Friendly",
               "station_type": "main",
-              "dish_key": "berkeley:roasted-potatoes",
+              "dish_key": "berkeley:steamed-potato",
               "nutrition": {
-                "kcal": 131.2,
+                "kcal": 83.9,
                 "protein_g": 2.2,
-                "carbs_g": 18.9,
-                "fat_g": 5.3,
-                "fiber_g": 2.0,
-                "sugar_g": 1.5,
-                "sodium_mg": 150.1,
-                "serving": "4.19 oz",
-                "sat_fat_g": 0.6,
+                "carbs_g": 19.0,
+                "fat_g": 0.1,
+                "fiber_g": 2.4,
+                "sugar_g": 0.8,
+                "sodium_mg": 6.5,
+                "serving": "3.84 oz",
+                "sat_fat_g": 0.0,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 12.0,
-                "iron_mg": 0.9,
-                "potassium_mg": 541.0,
-                "vitamin_c_mg": 10.2,
+                "calcium_mg": 13.1,
+                "iron_mg": 0.8,
+                "potassium_mg": 458.3,
+                "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
               },
@@ -3832,27 +3725,60 @@
                 "vegan"
               ],
               "carbon_kg": 0.0,
-              "source_id": "1125"
+              "source_id": "1128"
             },
             {
-              "name": "Native Three Sisters Bean Soup",
+              "name": "Split Pea Soup",
               "station": "Soup",
               "station_type": "side",
-              "dish_key": "berkeley:native-three-sisters-bean-soup",
+              "dish_key": "berkeley:split-pea-soup",
               "nutrition": {
-                "kcal": 149.8,
-                "protein_g": 5.0,
-                "carbs_g": 24.9,
-                "fat_g": 4.0,
-                "fiber_g": 5.0,
-                "sugar_g": 6.8,
-                "sodium_mg": 648.6,
+                "kcal": 231.6,
+                "protein_g": 16.7,
+                "carbs_g": 36.1,
+                "fat_g": 1.9,
+                "fiber_g": 6.5,
+                "sugar_g": 2.8,
+                "sodium_mg": 777.6,
                 "serving": "8 oz",
-                "sat_fat_g": 0.5,
+                "sat_fat_g": 0.0,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 91.8,
-                "iron_mg": 2.0,
-                "potassium_mg": 607.8,
+                "calcium_mg": 55.5,
+                "iron_mg": 4.0,
+                "potassium_mg": 481.4,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "520"
+            },
+            {
+              "name": "Bean Chili",
+              "station": "Soup",
+              "station_type": "side",
+              "dish_key": "berkeley:bean-chili",
+              "nutrition": {
+                "kcal": 296.4,
+                "protein_g": 12.0,
+                "carbs_g": 42.6,
+                "fat_g": 6.5,
+                "fiber_g": 11.1,
+                "sugar_g": 6.5,
+                "sodium_mg": 592.4,
+                "serving": "8 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 111.1,
+                "iron_mg": 2.8,
+                "potassium_mg": 712.8,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
@@ -3865,43 +3791,7 @@
                 "vegan"
               ],
               "carbon_kg": 0.2,
-              "source_id": "1468"
-            },
-            {
-              "name": "Broccoli Cheddar Soup",
-              "station": "Soup",
-              "station_type": "side",
-              "dish_key": "berkeley:broccoli-cheddar-soup",
-              "nutrition": {
-                "kcal": 268.6,
-                "protein_g": 10.2,
-                "carbs_g": 11.1,
-                "fat_g": 21.3,
-                "fiber_g": 1.9,
-                "sugar_g": 0.0,
-                "sodium_mg": 552.6,
-                "serving": "8 oz",
-                "sat_fat_g": 10.2,
-                "cholesterol_mg": 60.2,
-                "calcium_mg": 313.8,
-                "iron_mg": 1.0,
-                "potassium_mg": 231.4,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "milk"
-              ],
-              "diets": [
-                "vegetarian",
-                "halal"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": 0.8,
-              "source_id": "510"
+              "source_id": "516"
             },
             {
               "name": "Romaine Lettuce",
@@ -9562,39 +9452,6 @@
               "source_id": "1005"
             },
             {
-              "name": "Louisiana-style Hot Links",
-              "station": "Center Plate",
-              "station_type": "main",
-              "dish_key": "berkeley:louisiana-style-hot-links",
-              "nutrition": {
-                "kcal": 258.4,
-                "protein_g": 10.6,
-                "carbs_g": 3.0,
-                "fat_g": 21.3,
-                "fiber_g": 0.0,
-                "sugar_g": 0.0,
-                "sodium_mg": 926.4,
-                "serving": "3 oz",
-                "sat_fat_g": 9.1,
-                "cholesterol_mg": 45.6,
-                "calcium_mg": 79.0,
-                "iron_mg": 0.5,
-                "potassium_mg": 0.0,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "pork"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": 3.5,
-              "source_id": "117"
-            },
-            {
               "name": "Roasted Root Veggies",
               "station": "Center Plate",
               "station_type": "main",
@@ -9627,6 +9484,39 @@
               ],
               "carbon_kg": 0.1,
               "source_id": "2988"
+            },
+            {
+              "name": "Pork Sausage Patty",
+              "station": "Center Plate",
+              "station_type": "main",
+              "dish_key": "berkeley:pork-sausage-patty",
+              "nutrition": {
+                "kcal": 217.7,
+                "protein_g": 6.9,
+                "carbs_g": 0.0,
+                "fat_g": 20.7,
+                "fiber_g": 0.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 323.3,
+                "serving": "1.79 oz",
+                "sat_fat_g": 7.0,
+                "cholesterol_mg": 34.6,
+                "calcium_mg": 0.0,
+                "iron_mg": 0.5,
+                "potassium_mg": 0.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "pork"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": 0.5,
+              "source_id": "506"
             },
             {
               "name": "Cheese Pizza",
@@ -9703,44 +9593,6 @@
               ],
               "carbon_kg": 0.6,
               "source_id": "853"
-            },
-            {
-              "name": "Baked Rockfish with Piccata Sauce",
-              "station": "Midday Mains",
-              "station_type": "main",
-              "dish_key": "berkeley:baked-rockfish-with-piccata-sauce",
-              "nutrition": {
-                "kcal": 177.3,
-                "protein_g": 20.4,
-                "carbs_g": 3.0,
-                "fat_g": 7.6,
-                "fiber_g": 0.2,
-                "sugar_g": 0.4,
-                "sodium_mg": 228.8,
-                "serving": "4.98 oz",
-                "sat_fat_g": 2.5,
-                "cholesterol_mg": 61.7,
-                "calcium_mg": 21.4,
-                "iron_mg": 0.5,
-                "potassium_mg": 455.4,
-                "vitamin_c_mg": 1.6,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "milk",
-                "fish",
-                "wheat",
-                "gluten",
-                "alcohol"
-              ],
-              "diets": [],
-              "tags": [
-                "high_protein",
-                "lighter"
-              ],
-              "carbon_kg": 0.6,
-              "source_id": "1204"
             },
             {
               "name": "Baked Tofu Piccata",
@@ -9918,6 +9770,43 @@
               ],
               "carbon_kg": 0.0,
               "source_id": "3298"
+            },
+            {
+              "name": "Horseradish-Crusted Cod",
+              "station": "Midday Mains",
+              "station_type": "main",
+              "dish_key": "berkeley:horseradish-crusted-cod",
+              "nutrition": {
+                "kcal": 153.9,
+                "protein_g": 18.9,
+                "carbs_g": 6.0,
+                "fat_g": 6.1,
+                "fiber_g": 0.3,
+                "sugar_g": 0.2,
+                "sodium_mg": 165.0,
+                "serving": "4 oz",
+                "sat_fat_g": 1.1,
+                "cholesterol_mg": 51.3,
+                "calcium_mg": 31.1,
+                "iron_mg": 0.3,
+                "potassium_mg": 340.7,
+                "vitamin_c_mg": 0.1,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.3
+              },
+              "allergens": [
+                "milk",
+                "egg",
+                "fish",
+                "wheat",
+                "gluten"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": 0.6,
+              "source_id": "2816"
             },
             {
               "name": "French Toast",
@@ -12432,42 +12321,6 @@
               "source_id": "628"
             },
             {
-              "name": "Mashed Sweet Potato",
-              "station": "Centerplate",
-              "station_type": "main",
-              "dish_key": "berkeley:mashed-sweet-potato",
-              "nutrition": {
-                "kcal": 205.8,
-                "protein_g": 1.8,
-                "carbs_g": 24.1,
-                "fat_g": 11.2,
-                "fiber_g": 3.4,
-                "sugar_g": 4.7,
-                "sodium_mg": 166.8,
-                "serving": "4.84 oz",
-                "sat_fat_g": 7.4,
-                "cholesterol_mg": 41.5,
-                "calcium_mg": 34.0,
-                "iron_mg": 0.7,
-                "potassium_mg": 381.9,
-                "vitamin_c_mg": 2.7,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 803.4
-              },
-              "allergens": [
-                "milk"
-              ],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": 0.2,
-              "source_id": "1280"
-            },
-            {
               "name": "Mashed Yukon Potato",
               "station": "Centerplate",
               "station_type": "main",
@@ -12538,6 +12391,219 @@
               ],
               "carbon_kg": 0.0,
               "source_id": "1034"
+            },
+            {
+              "name": "Cilantro and Lime Rice",
+              "station": "Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:cilantro-and-lime-rice",
+              "nutrition": {
+                "kcal": 118.4,
+                "protein_g": 2.1,
+                "carbs_g": 23.4,
+                "fat_g": 1.7,
+                "fiber_g": 0.9,
+                "sugar_g": 0.3,
+                "sodium_mg": 102.8,
+                "serving": "5.78 oz",
+                "sat_fat_g": 0.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 17.2,
+                "iron_mg": 1.4,
+                "potassium_mg": 94.2,
+                "vitamin_c_mg": 3.2,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.2
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1064"
+            },
+            {
+              "name": "Horseradish-Crusted Cod",
+              "station": "Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:horseradish-crusted-cod",
+              "nutrition": {
+                "kcal": 153.9,
+                "protein_g": 18.9,
+                "carbs_g": 6.0,
+                "fat_g": 6.1,
+                "fiber_g": 0.3,
+                "sugar_g": 0.2,
+                "sodium_mg": 165.0,
+                "serving": "4 oz",
+                "sat_fat_g": 1.1,
+                "cholesterol_mg": 51.3,
+                "calcium_mg": 31.1,
+                "iron_mg": 0.3,
+                "potassium_mg": 340.7,
+                "vitamin_c_mg": 0.1,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.3
+              },
+              "allergens": [
+                "milk",
+                "egg",
+                "fish",
+                "wheat",
+                "gluten"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": 0.6,
+              "source_id": "2816"
+            },
+            {
+              "name": "Grilled Flank Steak",
+              "station": "While It Last Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:grilled-flank-steak",
+              "nutrition": {
+                "kcal": 261.5,
+                "protein_g": 39.9,
+                "carbs_g": 0.0,
+                "fat_g": 10.1,
+                "fiber_g": 0.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 425.1,
+                "serving": "5 oz",
+                "sat_fat_g": 3.8,
+                "cholesterol_mg": 114.6,
+                "calcium_mg": 44.4,
+                "iron_mg": 2.9,
+                "potassium_mg": 628.4,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "halal"
+              ],
+              "tags": [
+                "high_protein",
+                "lighter"
+              ],
+              "carbon_kg": 7.7,
+              "source_id": "3288"
+            },
+            {
+              "name": "Garlic Fried Rice",
+              "station": "While It Last Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:garlic-fried-rice",
+              "nutrition": {
+                "kcal": 142.5,
+                "protein_g": 2.1,
+                "carbs_g": 20.3,
+                "fat_g": 5.5,
+                "fiber_g": 0.6,
+                "sugar_g": 0.7,
+                "sodium_mg": 18.7,
+                "serving": "3.72 oz",
+                "sat_fat_g": 0.6,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 16.4,
+                "iron_mg": 0.9,
+                "potassium_mg": 91.6,
+                "vitamin_c_mg": 20.5,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 16.6
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1208"
+            },
+            {
+              "name": "Garlic and Parsely Spaghetti",
+              "station": "While It Last Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:garlic-and-parsely-spaghetti",
+              "nutrition": {
+                "kcal": 229.7,
+                "protein_g": 5.3,
+                "carbs_g": 31.5,
+                "fat_g": 9.5,
+                "fiber_g": 1.5,
+                "sugar_g": 1.5,
+                "sodium_mg": 356.9,
+                "serving": "4.11 oz",
+                "sat_fat_g": 2.9,
+                "cholesterol_mg": 9.6,
+                "calcium_mg": 7.6,
+                "iron_mg": 1.4,
+                "potassium_mg": 18.6,
+                "vitamin_c_mg": 1.1,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk",
+                "wheat",
+                "gluten"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "lighter",
+                "vegetarian"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "454"
+            },
+            {
+              "name": "Beef Meatball Marinara",
+              "station": "While It Last Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:beef-meatball-marinara",
+              "nutrition": {
+                "kcal": 215.6,
+                "protein_g": 10.9,
+                "carbs_g": 10.4,
+                "fat_g": 6.5,
+                "fiber_g": 2.6,
+                "sugar_g": 0.0,
+                "sodium_mg": 616.5,
+                "serving": "4 oz",
+                "sat_fat_g": 5.8,
+                "cholesterol_mg": 45.9,
+                "calcium_mg": 160.2,
+                "iron_mg": 2.0,
+                "potassium_mg": 160.7,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk",
+                "wheat",
+                "soy",
+                "gluten"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "735"
             },
             {
               "name": "Macaroni and Cheese Pasta",
@@ -17102,41 +17168,40 @@
               "source_id": "1279"
             },
             {
-              "name": "Mashed Potato",
+              "name": "Steamed Parsley Potato",
               "station": "Chef's Table",
               "station_type": "main",
-              "dish_key": "berkeley:mashed-potato",
+              "dish_key": "berkeley:steamed-parsley-potato",
               "nutrition": {
-                "kcal": 184.6,
-                "protein_g": 2.0,
-                "carbs_g": 19.0,
-                "fat_g": 11.0,
-                "fiber_g": 2.2,
+                "kcal": 149.5,
+                "protein_g": 2.1,
+                "carbs_g": 17.7,
+                "fat_g": 8.0,
+                "fiber_g": 2.3,
                 "sugar_g": 0.8,
-                "sodium_mg": 168.6,
-                "serving": "4.21 oz",
-                "sat_fat_g": 7.2,
-                "cholesterol_mg": 42.8,
-                "calcium_mg": 12.0,
-                "iron_mg": 0.8,
-                "potassium_mg": 422.1,
+                "sodium_mg": 108.4,
+                "serving": "4 oz",
+                "sat_fat_g": 2.5,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 16.6,
+                "iron_mg": 1.0,
+                "potassium_mg": 438.9,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
               },
               "allergens": [
-                "milk"
+                "soy"
               ],
               "diets": [
-                "vegetarian",
-                "halal"
+                "vegan"
               ],
               "tags": [
                 "lighter",
-                "vegetarian"
+                "vegan"
               ],
-              "carbon_kg": 0.2,
-              "source_id": "1130"
+              "carbon_kg": 0.1,
+              "source_id": "1132"
             },
             {
               "name": "Vegan Chili Hot Dog",

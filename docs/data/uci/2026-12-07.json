@@ -1,7 +1,7 @@
 {
   "school": "uci",
   "date": "2026-12-07",
-  "scraped_at": "2026-12-06T21:22:34+00:00",
+  "scraped_at": "2026-12-07T04:17:01+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -534,6 +534,39 @@
               ],
               "carbon_kg": null,
               "source_id": "1923_101628_M10583_1_48526"
+            },
+            {
+              "name": "Tofu-Potato Hash",
+              "station": "The Twisted Root",
+              "station_type": "main",
+              "dish_key": "uci:tofu-potato-hash",
+              "nutrition": {
+                "kcal": 135.4,
+                "protein_g": 8.5,
+                "carbs_g": 11.8,
+                "fat_g": 6.2,
+                "fiber_g": 2.7,
+                "sugar_g": 2.7,
+                "sodium_mg": 289.0,
+                "serving": "1 serving",
+                "sat_fat_g": 1.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 64.5,
+                "iron_mg": 1.1,
+                "potassium_mg": null,
+                "vitamin_c_mg": 17.1,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 5.2
+              },
+              "allergens": [
+                "soy"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M21908_1_16066"
             },
             {
               "name": "Iced Cinnamon Roll",
@@ -1454,41 +1487,6 @@
               "source_id": "1923_101628_M19759_1_29638"
             },
             {
-              "name": "Creamy Marsala Ravioli",
-              "station": "Noodle Bar",
-              "station_type": "main",
-              "dish_key": "uci:creamy-marsala-ravioli",
-              "nutrition": {
-                "kcal": 171.2,
-                "protein_g": 6.7,
-                "carbs_g": 18.2,
-                "fat_g": 7.8,
-                "fiber_g": 0.7,
-                "sugar_g": 1.2,
-                "sodium_mg": 239.1,
-                "serving": "N/A serving",
-                "sat_fat_g": 4.8,
-                "cholesterol_mg": 36.7,
-                "calcium_mg": 99.9,
-                "iron_mg": 0.9,
-                "potassium_mg": null,
-                "vitamin_c_mg": 0.5,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 9.4
-              },
-              "allergens": [
-                "milk",
-                "egg",
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1923_101628_A11139_1_521209"
-            },
-            {
               "name": "Pepperoni Pizza",
               "station": "Oven",
               "station_type": "main",
@@ -1903,6 +1901,41 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "1923_101628_L397238_1_485596"
+            },
+            {
+              "name": "Creamy Marsala Ravioli",
+              "station": "Noodle Bar",
+              "station_type": "main",
+              "dish_key": "uci:creamy-marsala-ravioli",
+              "nutrition": {
+                "kcal": 171.2,
+                "protein_g": 6.7,
+                "carbs_g": 18.2,
+                "fat_g": 7.8,
+                "fiber_g": 0.7,
+                "sugar_g": 1.2,
+                "sodium_mg": 239.1,
+                "serving": "N/A serving",
+                "sat_fat_g": 4.8,
+                "cholesterol_mg": 36.7,
+                "calcium_mg": 99.9,
+                "iron_mg": 0.9,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.5,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 9.4
+              },
+              "allergens": [
+                "milk",
+                "egg",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1923_101628_A11139_1_521209"
             }
           ]
         },
@@ -1912,6 +1945,35 @@
           "start": "16:30",
           "end": "20:30",
           "items": [
+            {
+              "name": "Poutine- UCI",
+              "station": "Fire and Ice",
+              "station_type": "main",
+              "dish_key": "uci:poutine-uci",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "1 serving",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1923_101628_L389473_1_565695"
+            },
             {
               "name": "Beef Birria UCI",
               "station": "Home",
