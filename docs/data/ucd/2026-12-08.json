@@ -1,7 +1,7 @@
 {
   "school": "ucd",
   "date": "2026-12-08",
-  "scraped_at": "2026-12-07T04:16:43+00:00",
+  "scraped_at": "2026-12-08T03:02:51+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -2674,17 +2674,17 @@
           "end": "10:00",
           "items": [
             {
-              "name": "Build Your Own Omelette",
+              "name": "Build Your Own Omelette || Fried Eggs to Order",
               "station": "Yellow Zone",
               "station_type": "main",
-              "dish_key": "ucd:build-your-own-omelette",
+              "dish_key": "ucd:build-your-own-omelette-fried-eggs-to-order",
               "nutrition": {
-                "kcal": 97.7,
-                "protein_g": 6.6,
-                "carbs_g": 5.4,
-                "fat_g": 5.9,
+                "kcal": 68.0,
+                "protein_g": 4.7,
+                "carbs_g": 5.5,
+                "fat_g": 3.5,
                 "fiber_g": null,
-                "sugar_g": 2.8,
+                "sugar_g": 2.9,
                 "sodium_mg": null,
                 "serving": "100 g",
                 "sat_fat_g": null,
@@ -2823,10 +2823,10 @@
               "source_id": ""
             },
             {
-              "name": "Scrambled Tofu",
+              "name": "Scrambled Tofu || Just Egg (Plant-Based)",
               "station": "Yellow Zone",
               "station_type": "main",
-              "dish_key": "ucd:scrambled-tofu",
+              "dish_key": "ucd:scrambled-tofu-just-egg-plant-based",
               "nutrition": {
                 "kcal": 130.8,
                 "protein_g": 12.9,
@@ -3707,6 +3707,41 @@
               ],
               "tags": [
                 "high_protein",
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Sea Saltor Jalapeño Kettle Chips",
+              "station": "Red Zone",
+              "station_type": "main",
+              "dish_key": "ucd:sea-saltor-jalape-o-kettle-chips",
+              "nutrition": {
+                "kcal": 293.7,
+                "protein_g": 4.0,
+                "carbs_g": 30.4,
+                "fat_g": 18.2,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "2 oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan",
+                "halal"
+              ],
+              "tags": [
+                "lighter",
                 "vegan"
               ],
               "carbon_kg": null,
@@ -4796,6 +4831,41 @@
               ],
               "tags": [
                 "high_protein",
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Sea Saltor Jalapeño Kettle Chips",
+              "station": "Red Zone",
+              "station_type": "main",
+              "dish_key": "ucd:sea-saltor-jalape-o-kettle-chips",
+              "nutrition": {
+                "kcal": 293.7,
+                "protein_g": 4.0,
+                "carbs_g": 30.4,
+                "fat_g": 18.2,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "2 oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan",
+                "halal"
+              ],
+              "tags": [
+                "lighter",
                 "vegan"
               ],
               "carbon_kg": null,
