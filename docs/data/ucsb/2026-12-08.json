@@ -1,7 +1,7 @@
 {
   "school": "ucsb",
   "date": "2026-12-08",
-  "scraped_at": "2026-12-08T08:15:38+00:00",
+  "scraped_at": "2026-12-09T00:13:52+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -1138,6 +1138,35 @@
               "source_id": ""
             },
             {
+              "name": "Chocolate Peanut Butter Cupcake(v",
+              "station": "Bakery",
+              "station_type": "dessert",
+              "dish_key": "ucsb:chocolate-peanut-butter-cupcake-v",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
               "name": "Mandarin Orange Cake",
               "station": "Bakery",
               "station_type": "dessert",
@@ -2229,6 +2258,39 @@
               "source_id": ""
             },
             {
+              "name": "Chia Seed Pudding",
+              "station": "Salads/Deli (West Side)",
+              "station_type": "bar",
+              "dish_key": "ucsb:chia-seed-pudding",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
               "name": "Blueberry Scone",
               "station": "Bakery",
               "station_type": "dessert",
@@ -2464,10 +2526,10 @@
               "source_id": ""
             },
             {
-              "name": "Chicken Mole Taco",
+              "name": "Chicken Soft Taco",
               "station": "Taqueria (East Side)",
               "station_type": "side",
-              "dish_key": "ucsb:chicken-mole-taco",
+              "dish_key": "ucsb:chicken-soft-taco",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7256,10 +7318,10 @@
               "source_id": ""
             },
             {
-              "name": "Jalapeno Cheddar Roll",
+              "name": "Whole Wheat Roll",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:jalapeno-cheddar-roll",
+              "dish_key": "ucsb:whole-wheat-roll",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7355,10 +7417,10 @@
               "source_id": ""
             },
             {
-              "name": "Spiced Beef Taco",
+              "name": "Ground Beef Taco",
               "station": "Chef's Choice",
               "station_type": "main",
-              "dish_key": "ucsb:spiced-beef-taco",
+              "dish_key": "ucsb:ground-beef-taco",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,

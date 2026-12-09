@@ -1,7 +1,7 @@
 {
   "school": "berkeley",
   "date": "2026-12-10",
-  "scraped_at": "2026-12-08T08:12:36+00:00",
+  "scraped_at": "2026-12-09T00:10:43+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -29033,6 +29033,2819 @@
               ],
               "carbon_kg": 0.0,
               "source_id": "2718"
+            },
+            {
+              "name": "Coffee (black)",
+              "station": "Beverages",
+              "station_type": "bar",
+              "dish_key": "berkeley:coffee-black",
+              "nutrition": {
+                "kcal": 5,
+                "protein_g": 0.3,
+                "carbs_g": 0,
+                "fat_g": 0,
+                "fiber_g": 0,
+                "sugar_g": 0,
+                "sodium_mg": 5,
+                "serving": "8 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "pantry-bev-coffee"
+            },
+            {
+              "name": "Latte (2% milk)",
+              "station": "Beverages",
+              "station_type": "bar",
+              "dish_key": "berkeley:latte-2pct",
+              "nutrition": {
+                "kcal": 120,
+                "protein_g": 8,
+                "carbs_g": 12,
+                "fat_g": 5,
+                "fiber_g": 0,
+                "sugar_g": 10,
+                "sodium_mg": 95,
+                "serving": "8 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "pantry-bev-latte"
+            },
+            {
+              "name": "Whole Milk",
+              "station": "Beverages",
+              "station_type": "bar",
+              "dish_key": "berkeley:whole-milk",
+              "nutrition": {
+                "kcal": 150,
+                "protein_g": 8,
+                "carbs_g": 12,
+                "fat_g": 8,
+                "fiber_g": 0,
+                "sugar_g": 12,
+                "sodium_mg": 105,
+                "serving": "8 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "pantry-bev-milk-whole"
+            },
+            {
+              "name": "Skim Milk",
+              "station": "Beverages",
+              "station_type": "bar",
+              "dish_key": "berkeley:skim-milk",
+              "nutrition": {
+                "kcal": 83,
+                "protein_g": 8,
+                "carbs_g": 12,
+                "fat_g": 0.2,
+                "fiber_g": 0,
+                "sugar_g": 12,
+                "sodium_mg": 103,
+                "serving": "8 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "pantry-bev-milk-skim"
+            },
+            {
+              "name": "Orange Juice",
+              "station": "Beverages",
+              "station_type": "bar",
+              "dish_key": "berkeley:orange-juice",
+              "nutrition": {
+                "kcal": 110,
+                "protein_g": 2,
+                "carbs_g": 26,
+                "fat_g": 0,
+                "fiber_g": 0,
+                "sugar_g": 22,
+                "sodium_mg": 10,
+                "serving": "8 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "pantry-bev-oj"
+            },
+            {
+              "name": "Iced Tea (unsweetened)",
+              "station": "Beverages",
+              "station_type": "bar",
+              "dish_key": "berkeley:iced-tea-unsweetened",
+              "nutrition": {
+                "kcal": 2,
+                "protein_g": 0,
+                "carbs_g": 0.5,
+                "fat_g": 0,
+                "fiber_g": 0,
+                "sugar_g": 0,
+                "sodium_mg": 10,
+                "serving": "8 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "pantry-bev-tea"
+            },
+            {
+              "name": "Fountain Soda",
+              "station": "Beverages",
+              "station_type": "bar",
+              "dish_key": "berkeley:fountain-soda",
+              "nutrition": {
+                "kcal": 140,
+                "protein_g": 0,
+                "carbs_g": 39,
+                "fat_g": 0,
+                "fiber_g": 0,
+                "sugar_g": 39,
+                "sodium_mg": 45,
+                "serving": "12 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "pantry-bev-soda"
+            },
+            {
+              "name": "Sparkling Water",
+              "station": "Beverages",
+              "station_type": "bar",
+              "dish_key": "berkeley:sparkling-water",
+              "nutrition": {
+                "kcal": 0,
+                "protein_g": 0,
+                "carbs_g": 0,
+                "fat_g": 0,
+                "fiber_g": 0,
+                "sugar_g": 0,
+                "sodium_mg": 0,
+                "serving": "12 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "pantry-bev-sparkling"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Local x Design",
+      "kind": "dining_hall",
+      "meals": [
+        {
+          "period": "Breakfast",
+          "raw_period": "Fall - Breakfast",
+          "start": "08:00",
+          "end": "10:30",
+          "items": [
+            {
+              "name": "Boichik Everything Bagel",
+              "station": "Bagels",
+              "station_type": "bar",
+              "dish_key": "berkeley:boichik-everything-bagel",
+              "nutrition": {
+                "kcal": 330.1,
+                "protein_g": 11.0,
+                "carbs_g": 67.0,
+                "fat_g": 1.5,
+                "fiber_g": 2.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 770.1,
+                "serving": "4.41 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 30.0,
+                "iron_mg": 1.2,
+                "potassium_mg": 130.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "wheat",
+                "gluten",
+                "sesame"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "1798"
+            },
+            {
+              "name": "Boichick Plain Bagel",
+              "station": "Bagels",
+              "station_type": "bar",
+              "dish_key": "berkeley:boichick-plain-bagel",
+              "nutrition": {
+                "kcal": 320.1,
+                "protein_g": 11.0,
+                "carbs_g": 67.0,
+                "fat_g": 1.0,
+                "fiber_g": 2.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 570.1,
+                "serving": "4.41 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 20.0,
+                "iron_mg": 1.1,
+                "potassium_mg": 110.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "wheat",
+                "gluten"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "1799"
+            },
+            {
+              "name": "Boichik Sesame Bagel",
+              "station": "Bagels",
+              "station_type": "bar",
+              "dish_key": "berkeley:boichik-sesame-bagel",
+              "nutrition": {
+                "kcal": 320.1,
+                "protein_g": 11.0,
+                "carbs_g": 67.0,
+                "fat_g": 1.0,
+                "fiber_g": 0.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 570.1,
+                "serving": "4.41 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 20.0,
+                "iron_mg": 11.0,
+                "potassium_mg": 110.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "wheat",
+                "gluten",
+                "sesame"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1800"
+            },
+            {
+              "name": "Plain Cream Cheese",
+              "station": "Spreads",
+              "station_type": "main",
+              "dish_key": "berkeley:plain-cream-cheese",
+              "nutrition": {
+                "kcal": 91.2,
+                "protein_g": 2.0,
+                "carbs_g": 2.0,
+                "fat_g": 9.1,
+                "fiber_g": 0.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 96.2,
+                "serving": "1 oz",
+                "sat_fat_g": 6.1,
+                "cholesterol_mg": 30.4,
+                "calcium_mg": 27.3,
+                "iron_mg": 0.0,
+                "potassium_mg": 0.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "lighter",
+                "vegetarian"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "1747"
+            },
+            {
+              "name": "Avocado Mash",
+              "station": "Spreads",
+              "station_type": "main",
+              "dish_key": "berkeley:avocado-mash",
+              "nutrition": {
+                "kcal": 91.8,
+                "protein_g": 1.1,
+                "carbs_g": 5.2,
+                "fat_g": 8.3,
+                "fiber_g": 3.8,
+                "sugar_g": 0.5,
+                "sodium_mg": 396.4,
+                "serving": "2.19 oz",
+                "sat_fat_g": 1.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 7.5,
+                "iron_mg": 0.3,
+                "potassium_mg": 280.1,
+                "vitamin_c_mg": 7.1,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 4.1
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1775"
+            },
+            {
+              "name": "Roasted Garlic and Chive Cream Cheese",
+              "station": "Spreads",
+              "station_type": "main",
+              "dish_key": "berkeley:roasted-garlic-and-chive-cream-cheese",
+              "nutrition": {
+                "kcal": 686.0,
+                "protein_g": 15.7,
+                "carbs_g": 25.7,
+                "fat_g": 59.3,
+                "fiber_g": 0.1,
+                "sugar_g": 16.2,
+                "sodium_mg": 1157.3,
+                "serving": "2.18 oz",
+                "sat_fat_g": 37.8,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 329.4,
+                "iron_mg": 0.3,
+                "potassium_mg": 486.2,
+                "vitamin_c_mg": 1.9,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 2.1
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1783"
+            },
+            {
+              "name": "Vegan Sundried Tomato Cream Cheese",
+              "station": "Spreads",
+              "station_type": "main",
+              "dish_key": "berkeley:vegan-sundried-tomato-cream-cheese",
+              "nutrition": {
+                "kcal": 169.7,
+                "protein_g": 2.9,
+                "carbs_g": 11.7,
+                "fat_g": 13.3,
+                "fiber_g": 1.0,
+                "sugar_g": 0.6,
+                "sodium_mg": 248.0,
+                "serving": "2.29 oz",
+                "sat_fat_g": 8.5,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 30.6,
+                "iron_mg": 0.6,
+                "potassium_mg": 218.6,
+                "vitamin_c_mg": 0.9,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 4.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.3,
+              "source_id": "1784"
+            },
+            {
+              "name": "Salmon Smoked Cream Cheese",
+              "station": "Spreads",
+              "station_type": "main",
+              "dish_key": "berkeley:salmon-smoked-cream-cheese",
+              "nutrition": {
+                "kcal": 399.9,
+                "protein_g": 13.7,
+                "carbs_g": 12.2,
+                "fat_g": 33.7,
+                "fiber_g": 0.0,
+                "sugar_g": 8.1,
+                "sodium_mg": 877.5,
+                "serving": "2 oz",
+                "sat_fat_g": 19.9,
+                "cholesterol_mg": 14.9,
+                "calcium_mg": 163.6,
+                "iron_mg": 0.1,
+                "potassium_mg": 338.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk",
+                "fish"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "3111"
+            },
+            {
+              "name": "Side of Smoked Salmon",
+              "station": "Spreads",
+              "station_type": "main",
+              "dish_key": "berkeley:side-of-smoked-salmon",
+              "nutrition": {
+                "kcal": 119.5,
+                "protein_g": 11.9,
+                "carbs_g": 0.0,
+                "fat_g": 8.0,
+                "fiber_g": 0.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 596.8,
+                "serving": "2 oz",
+                "sat_fat_g": 2.0,
+                "cholesterol_mg": 29.8,
+                "calcium_mg": 6.0,
+                "iron_mg": 0.0,
+                "potassium_mg": 208.9,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "fish"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": 0.3,
+              "source_id": "3267"
+            },
+            {
+              "name": "Turkey Avocado Sesame Bagel",
+              "station": "Breakfast Bagel Sandwiches",
+              "station_type": "bar",
+              "dish_key": "berkeley:turkey-avocado-sesame-bagel",
+              "nutrition": {
+                "kcal": 1084.6,
+                "protein_g": 44.9,
+                "carbs_g": 100.3,
+                "fat_g": 58.8,
+                "fiber_g": 7.3,
+                "sugar_g": 16.4,
+                "sodium_mg": 2122.0,
+                "serving": "12.41 oz",
+                "sat_fat_g": 30.4,
+                "cholesterol_mg": 37.4,
+                "calcium_mg": 287.9,
+                "iron_mg": 12.7,
+                "potassium_mg": 1060.7,
+                "vitamin_c_mg": 9.1,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 6.5
+              },
+              "allergens": [
+                "milk",
+                "wheat",
+                "gluten",
+                "sesame"
+              ],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": 0.4,
+              "source_id": "1788"
+            },
+            {
+              "name": "Sunrise Stack",
+              "station": "Breakfast Bagel Sandwiches",
+              "station_type": "bar",
+              "dish_key": "berkeley:sunrise-stack",
+              "nutrition": {
+                "kcal": 1120.6,
+                "protein_g": 57.5,
+                "carbs_g": 74.7,
+                "fat_g": 71.1,
+                "fiber_g": 2.8,
+                "sugar_g": 1.6,
+                "sodium_mg": 2540.3,
+                "serving": "12.41 oz",
+                "sat_fat_g": 30.3,
+                "cholesterol_mg": 365.1,
+                "calcium_mg": 279.7,
+                "iron_mg": 2.4,
+                "potassium_mg": 835.0,
+                "vitamin_c_mg": 8.8,
+                "vitamin_d_iu": 0.1,
+                "vitamin_a_iu": 32.3
+              },
+              "allergens": [
+                "milk",
+                "egg",
+                "wheat",
+                "gluten",
+                "pork"
+              ],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": 1.9,
+              "source_id": "1743"
+            },
+            {
+              "name": "Lox Legacy",
+              "station": "Breakfast Bagel Sandwiches",
+              "station_type": "bar",
+              "dish_key": "berkeley:lox-legacy",
+              "nutrition": {
+                "kcal": 547.9,
+                "protein_g": 23.1,
+                "carbs_g": 70.3,
+                "fat_g": 20.7,
+                "fiber_g": 2.0,
+                "sugar_g": 0.1,
+                "sodium_mg": 1264.7,
+                "serving": "7.76 oz",
+                "sat_fat_g": 10.6,
+                "cholesterol_mg": 68.0,
+                "calcium_mg": 68.1,
+                "iron_mg": 1.2,
+                "potassium_mg": 277.0,
+                "vitamin_c_mg": 0.9,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 4.0
+              },
+              "allergens": [
+                "milk",
+                "fish",
+                "wheat",
+                "gluten"
+              ],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": 0.8,
+              "source_id": "3264"
+            },
+            {
+              "name": "Garden Delight Bagel",
+              "station": "Breakfast Bagel Sandwiches",
+              "station_type": "bar",
+              "dish_key": "berkeley:garden-delight-bagel",
+              "nutrition": {
+                "kcal": 519.8,
+                "protein_g": 15.7,
+                "carbs_g": 74.5,
+                "fat_g": 19.6,
+                "fiber_g": 2.9,
+                "sugar_g": 2.0,
+                "sodium_mg": 1078.2,
+                "serving": "9 oz",
+                "sat_fat_g": 12.2,
+                "cholesterol_mg": 60.8,
+                "calcium_mg": 85.4,
+                "iron_mg": 1.4,
+                "potassium_mg": 288.5,
+                "vitamin_c_mg": 0.8,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 1.4
+              },
+              "allergens": [
+                "milk",
+                "wheat",
+                "gluten"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": 0.7,
+              "source_id": "3085"
+            },
+            {
+              "name": "Base - Arugula",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:base-arugula",
+              "nutrition": {
+                "kcal": 28.5,
+                "protein_g": 2.9,
+                "carbs_g": 4.1,
+                "fat_g": 0.8,
+                "fiber_g": 1.8,
+                "sugar_g": 2.3,
+                "sodium_mg": 30.6,
+                "serving": "4 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 181.4,
+                "iron_mg": 1.7,
+                "potassium_mg": 418.4,
+                "vitamin_c_mg": 17.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 134.9
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1801"
+            },
+            {
+              "name": "Base - Mixed Greens",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:base-mixed-greens",
+              "nutrition": {
+                "kcal": 26.3,
+                "protein_g": 3.2,
+                "carbs_g": 4.1,
+                "fat_g": 0.4,
+                "fiber_g": 2.5,
+                "sugar_g": 0.5,
+                "sodium_mg": 89.6,
+                "serving": "4 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 112.3,
+                "iron_mg": 3.1,
+                "potassium_mg": 632.8,
+                "vitamin_c_mg": 31.9,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 531.8
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1802"
+            },
+            {
+              "name": "Sides - Balsamic Brussels Sprouts",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:sides-balsamic-brussels-sprouts",
+              "nutrition": {
+                "kcal": 177.0,
+                "protein_g": 8.9,
+                "carbs_g": 8.9,
+                "fat_g": 12.8,
+                "fiber_g": 3.5,
+                "sugar_g": 2.7,
+                "sodium_mg": 482.5,
+                "serving": "3.26 oz",
+                "sat_fat_g": 3.1,
+                "cholesterol_mg": 20.4,
+                "calcium_mg": 79.5,
+                "iron_mg": 1.5,
+                "potassium_mg": 417.8,
+                "vitamin_c_mg": 77.5,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 34.6
+              },
+              "allergens": [
+                "milk",
+                "pork"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": 0.2,
+              "source_id": "1695"
+            },
+            {
+              "name": "Sides - Roasted Sweet Potato",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:sides-roasted-sweet-potato",
+              "nutrition": {
+                "kcal": 89.6,
+                "protein_g": 1.3,
+                "carbs_g": 18.8,
+                "fat_g": 1.2,
+                "fiber_g": 2.6,
+                "sugar_g": 5.4,
+                "sodium_mg": 213.1,
+                "serving": "2.32 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 25.1,
+                "iron_mg": 0.5,
+                "potassium_mg": 282.4,
+                "vitamin_c_mg": 2.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 594.1
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1694"
+            },
+            {
+              "name": "Sides - Roasted Root Vegetables",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:sides-roasted-root-vegetables",
+              "nutrition": {
+                "kcal": 80.5,
+                "protein_g": 1.1,
+                "carbs_g": 11.6,
+                "fat_g": 3.6,
+                "fiber_g": 3.1,
+                "sugar_g": 4.8,
+                "sodium_mg": 338.6,
+                "serving": "4.01 oz",
+                "sat_fat_g": 0.4,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 34.6,
+                "iron_mg": 0.6,
+                "potassium_mg": 262.0,
+                "vitamin_c_mg": 11.2,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 188.8
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1780"
+            },
+            {
+              "name": "Sides - Moroccan Cauliflower",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:sides-moroccan-cauliflower",
+              "nutrition": {
+                "kcal": 87.3,
+                "protein_g": 2.3,
+                "carbs_g": 5.8,
+                "fat_g": 6.8,
+                "fiber_g": 2.4,
+                "sugar_g": 2.2,
+                "sodium_mg": 232.4,
+                "serving": "4.41 oz",
+                "sat_fat_g": 1.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 28.9,
+                "iron_mg": 0.7,
+                "potassium_mg": 355.1,
+                "vitamin_c_mg": 54.7,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1779"
+            },
+            {
+              "name": "Sides - Cold Beet Salad",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:sides-cold-beet-salad",
+              "nutrition": {
+                "kcal": 55.8,
+                "protein_g": 1.8,
+                "carbs_g": 12.4,
+                "fat_g": 0.3,
+                "fiber_g": 3.2,
+                "sugar_g": 9.2,
+                "sodium_mg": 245.8,
+                "serving": "4.33 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 18.7,
+                "iron_mg": 0.9,
+                "potassium_mg": 372.0,
+                "vitamin_c_mg": 6.2,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 2.9
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1778"
+            },
+            {
+              "name": "Protein - Herbed Chicken",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:protein-herbed-chicken",
+              "nutrition": {
+                "kcal": 24.7,
+                "protein_g": 0.4,
+                "carbs_g": 1.7,
+                "fat_g": 1.9,
+                "fiber_g": 0.5,
+                "sugar_g": 0.1,
+                "sodium_mg": 396.3,
+                "serving": "3.51 oz",
+                "sat_fat_g": 0.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 18.6,
+                "iron_mg": 0.6,
+                "potassium_mg": 53.6,
+                "vitamin_c_mg": 3.9,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 4.4
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": 0.0,
+              "source_id": "1698"
+            },
+            {
+              "name": "Protein - Lemon Garlic Salmon",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:protein-lemon-garlic-salmon",
+              "nutrition": {
+                "kcal": 277.0,
+                "protein_g": 23.5,
+                "carbs_g": 2.0,
+                "fat_g": 18.5,
+                "fiber_g": 0.2,
+                "sugar_g": 0.1,
+                "sodium_mg": 314.2,
+                "serving": "3.94 oz",
+                "sat_fat_g": 3.9,
+                "cholesterol_mg": 62.3,
+                "calcium_mg": 20.1,
+                "iron_mg": 0.5,
+                "potassium_mg": 431.3,
+                "vitamin_c_mg": 6.0,
+                "vitamin_d_iu": 12.5,
+                "vitamin_a_iu": 65.7
+              },
+              "allergens": [
+                "fish",
+                "alcohol"
+              ],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1688"
+            },
+            {
+              "name": "Protein - Sweet Chili Tofu",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:protein-sweet-chili-tofu",
+              "nutrition": {
+                "kcal": 238.0,
+                "protein_g": 18.7,
+                "carbs_g": 25.1,
+                "fat_g": 6.8,
+                "fiber_g": 3.6,
+                "sugar_g": 11.5,
+                "sodium_mg": 525.1,
+                "serving": "4.45 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 267.9,
+                "iron_mg": 0.0,
+                "potassium_mg": 191.5,
+                "vitamin_c_mg": 0.3,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.8
+              },
+              "allergens": [
+                "soy"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "1699"
+            },
+            {
+              "name": "Dressing - Cilantro Lime Vinaigrette",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:dressing-cilantro-lime-vinaigrette",
+              "nutrition": {
+                "kcal": 48.9,
+                "protein_g": 0.0,
+                "carbs_g": 2.0,
+                "fat_g": 3.4,
+                "fiber_g": 0.0,
+                "sugar_g": 1.0,
+                "sodium_mg": 215.1,
+                "serving": "1 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 0.0,
+                "potassium_mg": 19.6,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1803"
+            },
+            {
+              "name": "Dressing - Roasted Garlic Avocado",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:dressing-roasted-garlic-avocado",
+              "nutrition": {
+                "kcal": 44.5,
+                "protein_g": 2.7,
+                "carbs_g": 3.9,
+                "fat_g": 2.3,
+                "fiber_g": 1.1,
+                "sugar_g": 1.9,
+                "sodium_mg": 352.0,
+                "serving": "2.18 oz",
+                "sat_fat_g": 0.5,
+                "cholesterol_mg": 1.8,
+                "calcium_mg": 51.9,
+                "iron_mg": 0.1,
+                "potassium_mg": 140.7,
+                "vitamin_c_mg": 3.4,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 5.2
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "1776"
+            },
+            {
+              "name": "Dressing - Green Goddess",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:dressing-green-goddess",
+              "nutrition": {
+                "kcal": 283.7,
+                "protein_g": 1.9,
+                "carbs_g": 3.8,
+                "fat_g": 26.5,
+                "fiber_g": 0.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 198.4,
+                "serving": "2 oz",
+                "sat_fat_g": 1.9,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 102.1,
+                "iron_mg": 0.0,
+                "potassium_mg": 359.1,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "3273"
+            },
+            {
+              "name": "Dressing - Creamy Red Pepper",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:dressing-creamy-red-pepper",
+              "nutrition": {
+                "kcal": 79.8,
+                "protein_g": 1.7,
+                "carbs_g": 3.7,
+                "fat_g": 6.5,
+                "fiber_g": 0.3,
+                "sugar_g": 2.5,
+                "sodium_mg": 325.8,
+                "serving": "1.71 oz",
+                "sat_fat_g": 0.9,
+                "cholesterol_mg": 0.7,
+                "calcium_mg": 23.1,
+                "iron_mg": 0.2,
+                "potassium_mg": 54.6,
+                "vitamin_c_mg": 2.2,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.1
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1777"
+            },
+            {
+              "name": "Topping - Pickled Onions",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:topping-pickled-onions",
+              "nutrition": {
+                "kcal": 48.6,
+                "protein_g": 0.3,
+                "carbs_g": 12.5,
+                "fat_g": 0.0,
+                "fiber_g": 0.5,
+                "sugar_g": 11.1,
+                "sodium_mg": 221.2,
+                "serving": "2.25 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 6.8,
+                "iron_mg": 0.1,
+                "potassium_mg": 46.8,
+                "vitamin_c_mg": 0.1,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "742"
+            },
+            {
+              "name": "Topping - Crispy Parsnips",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:topping-crispy-parsnips",
+              "nutrition": {
+                "kcal": 31.7,
+                "protein_g": 0.1,
+                "carbs_g": 1.3,
+                "fat_g": 2.9,
+                "fiber_g": 0.3,
+                "sugar_g": 0.3,
+                "sodium_mg": 164.6,
+                "serving": "0.36 oz",
+                "sat_fat_g": 0.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 2.5,
+                "iron_mg": 0.0,
+                "potassium_mg": 26.6,
+                "vitamin_c_mg": 1.2,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1787"
+            },
+            {
+              "name": "Topping - Pomegranate Arils",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:topping-pomegranate-arils",
+              "nutrition": {
+                "kcal": 19.0,
+                "protein_g": 0.2,
+                "carbs_g": 2.7,
+                "fat_g": 0.9,
+                "fiber_g": 0.4,
+                "sugar_g": 1.9,
+                "sodium_mg": 66.3,
+                "serving": "0.47 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 2.2,
+                "iron_mg": 0.1,
+                "potassium_mg": 29.3,
+                "vitamin_c_mg": 1.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1785"
+            },
+            {
+              "name": "Topping - Candied Walnuts",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:topping-candied-walnuts",
+              "nutrition": {
+                "kcal": 224.1,
+                "protein_g": 4.1,
+                "carbs_g": 14.8,
+                "fat_g": 18.4,
+                "fiber_g": 2.0,
+                "sugar_g": 11.6,
+                "sodium_mg": 0.0,
+                "serving": "1.41 oz",
+                "sat_fat_g": 1.5,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 30.7,
+                "iron_mg": 0.8,
+                "potassium_mg": 122.7,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "tree_nuts"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1786"
+            },
+            {
+              "name": "Topping - Crispy Parmesan",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:topping-crispy-parmesan",
+              "nutrition": {
+                "kcal": 3.3,
+                "protein_g": 0.3,
+                "carbs_g": 0.0,
+                "fat_g": 0.2,
+                "fiber_g": 0.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 10.9,
+                "serving": "0.03 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.8,
+                "calcium_mg": 8.1,
+                "iron_mg": 0.0,
+                "potassium_mg": 0.8,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "3261"
+            },
+            {
+              "name": "Coffee (black)",
+              "station": "Beverages",
+              "station_type": "bar",
+              "dish_key": "berkeley:coffee-black",
+              "nutrition": {
+                "kcal": 5,
+                "protein_g": 0.3,
+                "carbs_g": 0,
+                "fat_g": 0,
+                "fiber_g": 0,
+                "sugar_g": 0,
+                "sodium_mg": 5,
+                "serving": "8 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "pantry-bev-coffee"
+            },
+            {
+              "name": "Latte (2% milk)",
+              "station": "Beverages",
+              "station_type": "bar",
+              "dish_key": "berkeley:latte-2pct",
+              "nutrition": {
+                "kcal": 120,
+                "protein_g": 8,
+                "carbs_g": 12,
+                "fat_g": 5,
+                "fiber_g": 0,
+                "sugar_g": 10,
+                "sodium_mg": 95,
+                "serving": "8 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "pantry-bev-latte"
+            },
+            {
+              "name": "Whole Milk",
+              "station": "Beverages",
+              "station_type": "bar",
+              "dish_key": "berkeley:whole-milk",
+              "nutrition": {
+                "kcal": 150,
+                "protein_g": 8,
+                "carbs_g": 12,
+                "fat_g": 8,
+                "fiber_g": 0,
+                "sugar_g": 12,
+                "sodium_mg": 105,
+                "serving": "8 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "pantry-bev-milk-whole"
+            },
+            {
+              "name": "Skim Milk",
+              "station": "Beverages",
+              "station_type": "bar",
+              "dish_key": "berkeley:skim-milk",
+              "nutrition": {
+                "kcal": 83,
+                "protein_g": 8,
+                "carbs_g": 12,
+                "fat_g": 0.2,
+                "fiber_g": 0,
+                "sugar_g": 12,
+                "sodium_mg": 103,
+                "serving": "8 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "pantry-bev-milk-skim"
+            },
+            {
+              "name": "Orange Juice",
+              "station": "Beverages",
+              "station_type": "bar",
+              "dish_key": "berkeley:orange-juice",
+              "nutrition": {
+                "kcal": 110,
+                "protein_g": 2,
+                "carbs_g": 26,
+                "fat_g": 0,
+                "fiber_g": 0,
+                "sugar_g": 22,
+                "sodium_mg": 10,
+                "serving": "8 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "pantry-bev-oj"
+            },
+            {
+              "name": "Iced Tea (unsweetened)",
+              "station": "Beverages",
+              "station_type": "bar",
+              "dish_key": "berkeley:iced-tea-unsweetened",
+              "nutrition": {
+                "kcal": 2,
+                "protein_g": 0,
+                "carbs_g": 0.5,
+                "fat_g": 0,
+                "fiber_g": 0,
+                "sugar_g": 0,
+                "sodium_mg": 10,
+                "serving": "8 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "pantry-bev-tea"
+            },
+            {
+              "name": "Fountain Soda",
+              "station": "Beverages",
+              "station_type": "bar",
+              "dish_key": "berkeley:fountain-soda",
+              "nutrition": {
+                "kcal": 140,
+                "protein_g": 0,
+                "carbs_g": 39,
+                "fat_g": 0,
+                "fiber_g": 0,
+                "sugar_g": 39,
+                "sodium_mg": 45,
+                "serving": "12 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "pantry-bev-soda"
+            },
+            {
+              "name": "Sparkling Water",
+              "station": "Beverages",
+              "station_type": "bar",
+              "dish_key": "berkeley:sparkling-water",
+              "nutrition": {
+                "kcal": 0,
+                "protein_g": 0,
+                "carbs_g": 0,
+                "fat_g": 0,
+                "fiber_g": 0,
+                "sugar_g": 0,
+                "sodium_mg": 0,
+                "serving": "12 fl oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "pantry-bev-sparkling"
+            }
+          ]
+        },
+        {
+          "period": "Lunch",
+          "raw_period": "Fall - Lunch",
+          "start": "11:00",
+          "end": "18:00",
+          "items": [
+            {
+              "name": "Base - Arugula",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:base-arugula",
+              "nutrition": {
+                "kcal": 28.5,
+                "protein_g": 2.9,
+                "carbs_g": 4.1,
+                "fat_g": 0.8,
+                "fiber_g": 1.8,
+                "sugar_g": 2.3,
+                "sodium_mg": 30.6,
+                "serving": "4 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 181.4,
+                "iron_mg": 1.7,
+                "potassium_mg": 418.4,
+                "vitamin_c_mg": 17.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 134.9
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1801"
+            },
+            {
+              "name": "Base - Mixed Greens",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:base-mixed-greens",
+              "nutrition": {
+                "kcal": 26.3,
+                "protein_g": 3.2,
+                "carbs_g": 4.1,
+                "fat_g": 0.4,
+                "fiber_g": 2.5,
+                "sugar_g": 0.5,
+                "sodium_mg": 89.6,
+                "serving": "4 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 112.3,
+                "iron_mg": 3.1,
+                "potassium_mg": 632.8,
+                "vitamin_c_mg": 31.9,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 531.8
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1802"
+            },
+            {
+              "name": "Sides - Balsamic Brussels Sprouts",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:sides-balsamic-brussels-sprouts",
+              "nutrition": {
+                "kcal": 177.0,
+                "protein_g": 8.9,
+                "carbs_g": 8.9,
+                "fat_g": 12.8,
+                "fiber_g": 3.5,
+                "sugar_g": 2.7,
+                "sodium_mg": 482.5,
+                "serving": "3.26 oz",
+                "sat_fat_g": 3.1,
+                "cholesterol_mg": 20.4,
+                "calcium_mg": 79.5,
+                "iron_mg": 1.5,
+                "potassium_mg": 417.8,
+                "vitamin_c_mg": 77.5,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 34.6
+              },
+              "allergens": [
+                "milk",
+                "pork"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": 0.2,
+              "source_id": "1695"
+            },
+            {
+              "name": "Sides - Roasted Sweet Potato",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:sides-roasted-sweet-potato",
+              "nutrition": {
+                "kcal": 89.6,
+                "protein_g": 1.3,
+                "carbs_g": 18.8,
+                "fat_g": 1.2,
+                "fiber_g": 2.6,
+                "sugar_g": 5.4,
+                "sodium_mg": 213.1,
+                "serving": "2.32 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 25.1,
+                "iron_mg": 0.5,
+                "potassium_mg": 282.4,
+                "vitamin_c_mg": 2.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 594.1
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1694"
+            },
+            {
+              "name": "Sides - Roasted Root Vegetables",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:sides-roasted-root-vegetables",
+              "nutrition": {
+                "kcal": 80.5,
+                "protein_g": 1.1,
+                "carbs_g": 11.6,
+                "fat_g": 3.6,
+                "fiber_g": 3.1,
+                "sugar_g": 4.8,
+                "sodium_mg": 338.6,
+                "serving": "4.01 oz",
+                "sat_fat_g": 0.4,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 34.6,
+                "iron_mg": 0.6,
+                "potassium_mg": 262.0,
+                "vitamin_c_mg": 11.2,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 188.8
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1780"
+            },
+            {
+              "name": "Sides - Moroccan Cauliflower",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:sides-moroccan-cauliflower",
+              "nutrition": {
+                "kcal": 87.3,
+                "protein_g": 2.3,
+                "carbs_g": 5.8,
+                "fat_g": 6.8,
+                "fiber_g": 2.4,
+                "sugar_g": 2.2,
+                "sodium_mg": 232.4,
+                "serving": "4.41 oz",
+                "sat_fat_g": 1.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 28.9,
+                "iron_mg": 0.7,
+                "potassium_mg": 355.1,
+                "vitamin_c_mg": 54.7,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1779"
+            },
+            {
+              "name": "Sides - Cold Beet Salad",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:sides-cold-beet-salad",
+              "nutrition": {
+                "kcal": 55.8,
+                "protein_g": 1.8,
+                "carbs_g": 12.4,
+                "fat_g": 0.3,
+                "fiber_g": 3.2,
+                "sugar_g": 9.2,
+                "sodium_mg": 245.8,
+                "serving": "4.33 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 18.7,
+                "iron_mg": 0.9,
+                "potassium_mg": 372.0,
+                "vitamin_c_mg": 6.2,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 2.9
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1778"
+            },
+            {
+              "name": "Protein - Herbed Chicken",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:protein-herbed-chicken",
+              "nutrition": {
+                "kcal": 24.7,
+                "protein_g": 0.4,
+                "carbs_g": 1.7,
+                "fat_g": 1.9,
+                "fiber_g": 0.5,
+                "sugar_g": 0.1,
+                "sodium_mg": 396.3,
+                "serving": "3.51 oz",
+                "sat_fat_g": 0.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 18.6,
+                "iron_mg": 0.6,
+                "potassium_mg": 53.6,
+                "vitamin_c_mg": 3.9,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 4.4
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": 0.0,
+              "source_id": "1698"
+            },
+            {
+              "name": "Protein - Lemon Garlic Salmon",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:protein-lemon-garlic-salmon",
+              "nutrition": {
+                "kcal": 277.0,
+                "protein_g": 23.5,
+                "carbs_g": 2.0,
+                "fat_g": 18.5,
+                "fiber_g": 0.2,
+                "sugar_g": 0.1,
+                "sodium_mg": 314.2,
+                "serving": "3.94 oz",
+                "sat_fat_g": 3.9,
+                "cholesterol_mg": 62.3,
+                "calcium_mg": 20.1,
+                "iron_mg": 0.5,
+                "potassium_mg": 431.3,
+                "vitamin_c_mg": 6.0,
+                "vitamin_d_iu": 12.5,
+                "vitamin_a_iu": 65.7
+              },
+              "allergens": [
+                "fish",
+                "alcohol"
+              ],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1688"
+            },
+            {
+              "name": "Protein - Sweet Chili Tofu",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:protein-sweet-chili-tofu",
+              "nutrition": {
+                "kcal": 238.0,
+                "protein_g": 18.7,
+                "carbs_g": 25.1,
+                "fat_g": 6.8,
+                "fiber_g": 3.6,
+                "sugar_g": 11.5,
+                "sodium_mg": 525.1,
+                "serving": "4.45 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 267.9,
+                "iron_mg": 0.0,
+                "potassium_mg": 191.5,
+                "vitamin_c_mg": 0.3,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.8
+              },
+              "allergens": [
+                "soy"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "1699"
+            },
+            {
+              "name": "Dressing - Cilantro Lime Vinaigrette",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:dressing-cilantro-lime-vinaigrette",
+              "nutrition": {
+                "kcal": 48.9,
+                "protein_g": 0.0,
+                "carbs_g": 2.0,
+                "fat_g": 3.4,
+                "fiber_g": 0.0,
+                "sugar_g": 1.0,
+                "sodium_mg": 215.1,
+                "serving": "1 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 0.0,
+                "potassium_mg": 19.6,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1803"
+            },
+            {
+              "name": "Dressing - Roasted Garlic Avocado",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:dressing-roasted-garlic-avocado",
+              "nutrition": {
+                "kcal": 44.5,
+                "protein_g": 2.7,
+                "carbs_g": 3.9,
+                "fat_g": 2.3,
+                "fiber_g": 1.1,
+                "sugar_g": 1.9,
+                "sodium_mg": 352.0,
+                "serving": "2.18 oz",
+                "sat_fat_g": 0.5,
+                "cholesterol_mg": 1.8,
+                "calcium_mg": 51.9,
+                "iron_mg": 0.1,
+                "potassium_mg": 140.7,
+                "vitamin_c_mg": 3.4,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 5.2
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "1776"
+            },
+            {
+              "name": "Dressing - Green Goddess",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:dressing-green-goddess",
+              "nutrition": {
+                "kcal": 283.7,
+                "protein_g": 1.9,
+                "carbs_g": 3.8,
+                "fat_g": 26.5,
+                "fiber_g": 0.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 198.4,
+                "serving": "2 oz",
+                "sat_fat_g": 1.9,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 102.1,
+                "iron_mg": 0.0,
+                "potassium_mg": 359.1,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "3273"
+            },
+            {
+              "name": "Dressing - Creamy Red Pepper",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:dressing-creamy-red-pepper",
+              "nutrition": {
+                "kcal": 79.8,
+                "protein_g": 1.7,
+                "carbs_g": 3.7,
+                "fat_g": 6.5,
+                "fiber_g": 0.3,
+                "sugar_g": 2.5,
+                "sodium_mg": 325.8,
+                "serving": "1.71 oz",
+                "sat_fat_g": 0.9,
+                "cholesterol_mg": 0.7,
+                "calcium_mg": 23.1,
+                "iron_mg": 0.2,
+                "potassium_mg": 54.6,
+                "vitamin_c_mg": 2.2,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.1
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1777"
+            },
+            {
+              "name": "Topping - Pickled Onions",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:topping-pickled-onions",
+              "nutrition": {
+                "kcal": 48.6,
+                "protein_g": 0.3,
+                "carbs_g": 12.5,
+                "fat_g": 0.0,
+                "fiber_g": 0.5,
+                "sugar_g": 11.1,
+                "sodium_mg": 221.2,
+                "serving": "2.25 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 6.8,
+                "iron_mg": 0.1,
+                "potassium_mg": 46.8,
+                "vitamin_c_mg": 0.1,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "742"
+            },
+            {
+              "name": "Topping - Crispy Parsnips",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:topping-crispy-parsnips",
+              "nutrition": {
+                "kcal": 31.7,
+                "protein_g": 0.1,
+                "carbs_g": 1.3,
+                "fat_g": 2.9,
+                "fiber_g": 0.3,
+                "sugar_g": 0.3,
+                "sodium_mg": 164.6,
+                "serving": "0.36 oz",
+                "sat_fat_g": 0.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 2.5,
+                "iron_mg": 0.0,
+                "potassium_mg": 26.6,
+                "vitamin_c_mg": 1.2,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1787"
+            },
+            {
+              "name": "Topping - Pomegranate Arils",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:topping-pomegranate-arils",
+              "nutrition": {
+                "kcal": 19.0,
+                "protein_g": 0.2,
+                "carbs_g": 2.7,
+                "fat_g": 0.9,
+                "fiber_g": 0.4,
+                "sugar_g": 1.9,
+                "sodium_mg": 66.3,
+                "serving": "0.47 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 2.2,
+                "iron_mg": 0.1,
+                "potassium_mg": 29.3,
+                "vitamin_c_mg": 1.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1785"
+            },
+            {
+              "name": "Topping - Candied Walnuts",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:topping-candied-walnuts",
+              "nutrition": {
+                "kcal": 224.1,
+                "protein_g": 4.1,
+                "carbs_g": 14.8,
+                "fat_g": 18.4,
+                "fiber_g": 2.0,
+                "sugar_g": 11.6,
+                "sodium_mg": 0.0,
+                "serving": "1.41 oz",
+                "sat_fat_g": 1.5,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 30.7,
+                "iron_mg": 0.8,
+                "potassium_mg": 122.7,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "tree_nuts"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1786"
+            },
+            {
+              "name": "Topping - Crispy Parmesan",
+              "station": "Salad Bowl (Built to order)",
+              "station_type": "bar",
+              "dish_key": "berkeley:topping-crispy-parmesan",
+              "nutrition": {
+                "kcal": 3.3,
+                "protein_g": 0.3,
+                "carbs_g": 0.0,
+                "fat_g": 0.2,
+                "fiber_g": 0.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 10.9,
+                "serving": "0.03 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.8,
+                "calcium_mg": 8.1,
+                "iron_mg": 0.0,
+                "potassium_mg": 0.8,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "3261"
+            },
+            {
+              "name": "Wheeler Sandwich",
+              "station": "Sandwiches and Burgers",
+              "station_type": "main",
+              "dish_key": "berkeley:wheeler-sandwich",
+              "nutrition": {
+                "kcal": 424.3,
+                "protein_g": 39.1,
+                "carbs_g": 46.7,
+                "fat_g": 8.6,
+                "fiber_g": 3.2,
+                "sugar_g": 3.4,
+                "sodium_mg": 1469.9,
+                "serving": "10.25 oz",
+                "sat_fat_g": 4.5,
+                "cholesterol_mg": 91.1,
+                "calcium_mg": 340.9,
+                "iron_mg": 5.8,
+                "potassium_mg": 966.3,
+                "vitamin_c_mg": 11.4,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 89.1
+              },
+              "allergens": [
+                "milk",
+                "wheat",
+                "gluten"
+              ],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": 0.8,
+              "source_id": "1487"
+            },
+            {
+              "name": "Sather Sandwich",
+              "station": "Sandwiches and Burgers",
+              "station_type": "main",
+              "dish_key": "berkeley:sather-sandwich",
+              "nutrition": {
+                "kcal": 552.3,
+                "protein_g": 29.3,
+                "carbs_g": 69.1,
+                "fat_g": 17.5,
+                "fiber_g": 4.7,
+                "sugar_g": 5.1,
+                "sodium_mg": 1284.8,
+                "serving": "9.53 oz",
+                "sat_fat_g": 11.2,
+                "cholesterol_mg": 45.5,
+                "calcium_mg": 415.0,
+                "iron_mg": 4.5,
+                "potassium_mg": 429.2,
+                "vitamin_c_mg": 11.4,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 89.1
+              },
+              "allergens": [
+                "milk",
+                "wheat",
+                "gluten"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "high_protein",
+                "vegetarian"
+              ],
+              "carbon_kg": 0.9,
+              "source_id": "3385"
+            },
+            {
+              "name": "Base - Lime Rice",
+              "station": "Protein Bowl (Built to order)",
+              "station_type": "main",
+              "dish_key": "berkeley:base-lime-rice",
+              "nutrition": {
+                "kcal": 294.9,
+                "protein_g": 6.2,
+                "carbs_g": 61.2,
+                "fat_g": 2.3,
+                "fiber_g": 1.7,
+                "sugar_g": 0.3,
+                "sodium_mg": 297.6,
+                "serving": "7.58 oz",
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 5.8,
+                "iron_mg": 0.1,
+                "potassium_mg": 83.3,
+                "vitamin_c_mg": 4.8,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.3
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "1702"
+            },
+            {
+              "name": "Base - Sesame Brown Rice",
+              "station": "Protein Bowl (Built to order)",
+              "station_type": "main",
+              "dish_key": "berkeley:base-sesame-brown-rice",
+              "nutrition": {
+                "kcal": 423.8,
+                "protein_g": 7.1,
+                "carbs_g": 69.6,
+                "fat_g": 12.5,
+                "fiber_g": 3.5,
+                "sugar_g": 0.7,
+                "sodium_mg": 299.8,
+                "serving": "7.66 oz",
+                "sat_fat_g": 1.9,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 22.1,
+                "iron_mg": 1.4,
+                "potassium_mg": 239.2,
+                "vitamin_c_mg": 0.4,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 1.2
+              },
+              "allergens": [
+                "soy",
+                "sesame"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1701"
+            },
+            {
+              "name": "Sides - Cold Farro Salad",
+              "station": "Protein Bowl (Built to order)",
+              "station_type": "main",
+              "dish_key": "berkeley:sides-cold-farro-salad",
+              "nutrition": {
+                "kcal": 188.7,
+                "protein_g": 5.8,
+                "carbs_g": 28.3,
+                "fat_g": 6.8,
+                "fiber_g": 5.3,
+                "sugar_g": 3.5,
+                "sodium_mg": 351.7,
+                "serving": "3.47 oz",
+                "sat_fat_g": 0.9,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 17.7,
+                "iron_mg": 2.2,
+                "potassium_mg": 487.1,
+                "vitamin_c_mg": 3.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 1.2
+              },
+              "allergens": [
+                "wheat",
+                "gluten"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1782"
+            },
+            {
+              "name": "Sides - Balsamic Brussels Sprouts",
+              "station": "Protein Bowl (Built to order)",
+              "station_type": "main",
+              "dish_key": "berkeley:sides-balsamic-brussels-sprouts",
+              "nutrition": {
+                "kcal": 177.0,
+                "protein_g": 8.9,
+                "carbs_g": 8.9,
+                "fat_g": 12.8,
+                "fiber_g": 3.5,
+                "sugar_g": 2.7,
+                "sodium_mg": 482.5,
+                "serving": "3.26 oz",
+                "sat_fat_g": 3.1,
+                "cholesterol_mg": 20.4,
+                "calcium_mg": 79.5,
+                "iron_mg": 1.5,
+                "potassium_mg": 417.8,
+                "vitamin_c_mg": 77.5,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 34.6
+              },
+              "allergens": [
+                "milk",
+                "pork"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "1695"
+            },
+            {
+              "name": "Sides - Roasted Sweet Potato",
+              "station": "Protein Bowl (Built to order)",
+              "station_type": "main",
+              "dish_key": "berkeley:sides-roasted-sweet-potato",
+              "nutrition": {
+                "kcal": 89.6,
+                "protein_g": 1.3,
+                "carbs_g": 18.8,
+                "fat_g": 1.2,
+                "fiber_g": 2.6,
+                "sugar_g": 5.4,
+                "sodium_mg": 213.1,
+                "serving": "2.32 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 25.1,
+                "iron_mg": 0.5,
+                "potassium_mg": 282.4,
+                "vitamin_c_mg": 2.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 594.1
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1694"
+            },
+            {
+              "name": "Sides - Roasted Root Vegetables",
+              "station": "Protein Bowl (Built to order)",
+              "station_type": "main",
+              "dish_key": "berkeley:sides-roasted-root-vegetables",
+              "nutrition": {
+                "kcal": 80.5,
+                "protein_g": 1.1,
+                "carbs_g": 11.6,
+                "fat_g": 3.6,
+                "fiber_g": 3.1,
+                "sugar_g": 4.8,
+                "sodium_mg": 338.6,
+                "serving": "4.01 oz",
+                "sat_fat_g": 0.4,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 34.6,
+                "iron_mg": 0.6,
+                "potassium_mg": 262.0,
+                "vitamin_c_mg": 11.2,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 188.8
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1780"
+            },
+            {
+              "name": "Sides - Moroccan Cauliflower",
+              "station": "Protein Bowl (Built to order)",
+              "station_type": "main",
+              "dish_key": "berkeley:sides-moroccan-cauliflower",
+              "nutrition": {
+                "kcal": 87.3,
+                "protein_g": 2.3,
+                "carbs_g": 5.8,
+                "fat_g": 6.8,
+                "fiber_g": 2.4,
+                "sugar_g": 2.2,
+                "sodium_mg": 232.4,
+                "serving": "4.41 oz",
+                "sat_fat_g": 1.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 28.9,
+                "iron_mg": 0.7,
+                "potassium_mg": 355.1,
+                "vitamin_c_mg": 54.7,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1779"
+            },
+            {
+              "name": "Sides - Cold Beet Salad",
+              "station": "Protein Bowl (Built to order)",
+              "station_type": "main",
+              "dish_key": "berkeley:sides-cold-beet-salad",
+              "nutrition": {
+                "kcal": 55.8,
+                "protein_g": 1.8,
+                "carbs_g": 12.4,
+                "fat_g": 0.3,
+                "fiber_g": 3.2,
+                "sugar_g": 9.2,
+                "sodium_mg": 245.8,
+                "serving": "4.33 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 18.7,
+                "iron_mg": 0.9,
+                "potassium_mg": 372.0,
+                "vitamin_c_mg": 6.2,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 2.9
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1778"
+            },
+            {
+              "name": "Protein - Honey Ginger Chicken",
+              "station": "Protein Bowl (Built to order)",
+              "station_type": "main",
+              "dish_key": "berkeley:protein-honey-ginger-chicken",
+              "nutrition": {
+                "kcal": 156.9,
+                "protein_g": 22.8,
+                "carbs_g": 3.7,
+                "fat_g": 5.2,
+                "fiber_g": 0.3,
+                "sugar_g": 1.6,
+                "sodium_mg": 223.3,
+                "serving": "4.45 oz",
+                "sat_fat_g": 1.3,
+                "cholesterol_mg": 106.6,
+                "calcium_mg": 18.1,
+                "iron_mg": 1.1,
+                "potassium_mg": 308.0,
+                "vitamin_c_mg": 1.2,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 8.1
+              },
+              "allergens": [
+                "soy"
+              ],
+              "diets": [],
+              "tags": [
+                "high_protein",
+                "lighter"
+              ],
+              "carbon_kg": 0.5,
+              "source_id": "1781"
+            },
+            {
+              "name": "Protein - Lemon Garlic Salmon",
+              "station": "Protein Bowl (Built to order)",
+              "station_type": "main",
+              "dish_key": "berkeley:protein-lemon-garlic-salmon",
+              "nutrition": {
+                "kcal": 277.0,
+                "protein_g": 23.5,
+                "carbs_g": 2.0,
+                "fat_g": 18.5,
+                "fiber_g": 0.2,
+                "sugar_g": 0.1,
+                "sodium_mg": 314.2,
+                "serving": "3.94 oz",
+                "sat_fat_g": 3.9,
+                "cholesterol_mg": 62.3,
+                "calcium_mg": 20.1,
+                "iron_mg": 0.5,
+                "potassium_mg": 431.3,
+                "vitamin_c_mg": 6.0,
+                "vitamin_d_iu": 12.5,
+                "vitamin_a_iu": 65.7
+              },
+              "allergens": [
+                "fish",
+                "alcohol"
+              ],
+              "diets": [],
+              "tags": [
+                "high_protein",
+                "lighter"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1688"
+            },
+            {
+              "name": "Protein - Sweet Chili Tofu",
+              "station": "Protein Bowl (Built to order)",
+              "station_type": "main",
+              "dish_key": "berkeley:protein-sweet-chili-tofu",
+              "nutrition": {
+                "kcal": 238.0,
+                "protein_g": 18.7,
+                "carbs_g": 25.1,
+                "fat_g": 6.8,
+                "fiber_g": 3.6,
+                "sugar_g": 11.5,
+                "sodium_mg": 525.1,
+                "serving": "4.45 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 267.9,
+                "iron_mg": 0.0,
+                "potassium_mg": 191.5,
+                "vitamin_c_mg": 0.3,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.8
+              },
+              "allergens": [
+                "soy"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "1699"
+            },
+            {
+              "name": "Classic Fries",
+              "station": "Fries",
+              "station_type": "main",
+              "dish_key": "berkeley:classic-fries",
+              "nutrition": {
+                "kcal": 310.9,
+                "protein_g": 2.0,
+                "carbs_g": 40.5,
+                "fat_g": 15.2,
+                "fiber_g": 2.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 1024.2,
+                "serving": "5.58 oz",
+                "sat_fat_g": 2.4,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 1.0,
+                "potassium_mg": 465.9,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1705"
+            },
+            {
+              "name": "Garlic Fries",
+              "station": "Fries",
+              "station_type": "main",
+              "dish_key": "berkeley:garlic-fries",
+              "nutrition": {
+                "kcal": 291.9,
+                "protein_g": 2.1,
+                "carbs_g": 40.8,
+                "fat_g": 13.1,
+                "fiber_g": 2.1,
+                "sugar_g": 0.0,
+                "sodium_mg": 1023.9,
+                "serving": "5.56 oz",
+                "sat_fat_g": 2.3,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 2.7,
+                "iron_mg": 1.1,
+                "potassium_mg": 473.6,
+                "vitamin_c_mg": 0.3,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1712"
             },
             {
               "name": "Coffee (black)",

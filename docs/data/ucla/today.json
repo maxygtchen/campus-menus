@@ -1,7 +1,7 @@
 {
   "school": "ucla",
   "date": "2026-12-08",
-  "scraped_at": "2026-12-08T08:13:42+00:00",
+  "scraped_at": "2026-12-09T00:11:47+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -656,45 +656,6 @@
               "source_id": "6442"
             },
             {
-              "name": "Multi-Grain Bread",
-              "station": "Sweet Bites",
-              "station_type": "dessert",
-              "dish_key": "ucla:multi-grain-bread",
-              "nutrition": {
-                "kcal": 97.0,
-                "protein_g": 3.4,
-                "carbs_g": 18.7,
-                "fat_g": 1.0,
-                "fiber_g": 2.3,
-                "sugar_g": 2.2,
-                "sodium_mg": 143.4,
-                "serving": "1.48oz",
-                "sat_fat_g": 0.3,
-                "cholesterol_mg": 1.2,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "gluten",
-                "wheat",
-                "milk"
-              ],
-              "diets": [
-                "vegetarian",
-                "halal"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": "5427"
-            },
-            {
               "name": "Raisin Walnut Bread",
               "station": "Sweet Bites",
               "station_type": "dessert",
@@ -848,93 +809,20 @@
               "source_id": "1395"
             },
             {
-              "name": "Almond Butter",
+              "name": "Almond Cashew Butter",
               "station": "Sweet Bites",
               "station_type": "dessert",
-              "dish_key": "ucla:almond-butter",
+              "dish_key": "ucla:almond-cashew-butter",
               "nutrition": {
-                "kcal": 195.0,
-                "protein_g": 5.5,
-                "carbs_g": 5.5,
-                "fat_g": 17.9,
-                "fiber_g": 2.9,
-                "sugar_g": 1.3,
-                "sodium_mg": 68.3,
-                "serving": "1.08oz",
-                "sat_fat_g": 1.5,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "tree_nuts"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "2256"
-            },
-            {
-              "name": "Cacao Butter",
-              "station": "Sweet Bites",
-              "station_type": "dessert",
-              "dish_key": "ucla:cacao-butter",
-              "nutrition": {
-                "kcal": 38.0,
-                "protein_g": 1.0,
-                "carbs_g": 7.1,
-                "fat_g": 0.7,
-                "fiber_g": 0.7,
-                "sugar_g": 2.9,
-                "sodium_mg": 56.5,
-                "serving": "1.09oz",
-                "sat_fat_g": 0.2,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "tree_nuts",
-                "milk"
-              ],
-              "diets": [
-                "vegetarian",
-                "halal"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": "888"
-            },
-            {
-              "name": "Chocolate Peanut Butter",
-              "station": "Sweet Bites",
-              "station_type": "dessert",
-              "dish_key": "ucla:chocolate-peanut-butter",
-              "nutrition": {
-                "kcal": 99.0,
-                "protein_g": 3.6,
-                "carbs_g": 8.0,
-                "fat_g": 6.5,
-                "fiber_g": 2.5,
-                "sugar_g": 2.8,
-                "sodium_mg": 189.5,
-                "serving": "1.03oz",
-                "sat_fat_g": 1.4,
+                "kcal": 167.0,
+                "protein_g": 5.1,
+                "carbs_g": 7.2,
+                "fat_g": 14.1,
+                "fiber_g": 2.1,
+                "sugar_g": 1.2,
+                "sodium_mg": 0.5,
+                "serving": "1oz",
+                "sat_fat_g": 1.7,
                 "cholesterol_mg": 0.0,
                 "calcium_mg": null,
                 "iron_mg": null,
@@ -946,8 +834,76 @@
               "allergens": [
                 "soy",
                 "peanuts",
-                "milk"
+                "tree_nuts"
               ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "2939"
+            },
+            {
+              "name": "Peanut Butter",
+              "station": "Sweet Bites",
+              "station_type": "dessert",
+              "dish_key": "ucla:peanut-butter",
+              "nutrition": {
+                "kcal": 91.0,
+                "protein_g": 3.8,
+                "carbs_g": 6.0,
+                "fat_g": 6.2,
+                "fiber_g": 2.5,
+                "sugar_g": 0.7,
+                "sodium_mg": 211.8,
+                "serving": "1oz",
+                "sat_fat_g": 0.9,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "peanuts"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "2945"
+            },
+            {
+              "name": "Pear-Pineapple Compote",
+              "station": "Sweet Bites",
+              "station_type": "dessert",
+              "dish_key": "ucla:pear-pineapple-compote",
+              "nutrition": {
+                "kcal": 48.0,
+                "protein_g": 0.3,
+                "carbs_g": 11.9,
+                "fat_g": 0.1,
+                "fiber_g": 1.1,
+                "sugar_g": 9.3,
+                "sodium_mg": 1.7,
+                "serving": "1.76oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
               "diets": [
                 "vegetarian"
               ],
@@ -955,23 +911,23 @@
                 "vegetarian"
               ],
               "carbon_kg": null,
-              "source_id": "3156"
+              "source_id": "994"
             },
             {
-              "name": "Apple, Pear & Cranberry Compote",
+              "name": "Pineapple Compote",
               "station": "Sweet Bites",
               "station_type": "dessert",
-              "dish_key": "ucla:apple-pear-cranberry-compote",
+              "dish_key": "ucla:pineapple-compote",
               "nutrition": {
-                "kcal": 56.0,
-                "protein_g": 0.2,
-                "carbs_g": 7.6,
-                "fat_g": 2.9,
-                "fiber_g": 1.3,
-                "sugar_g": 5.4,
-                "sodium_mg": 1.2,
-                "serving": "1.73oz",
-                "sat_fat_g": 0.2,
+                "kcal": 35.0,
+                "protein_g": 0.1,
+                "carbs_g": 9.1,
+                "fat_g": 0.0,
+                "fiber_g": 0.3,
+                "sugar_g": 8.3,
+                "sodium_mg": 0.2,
+                "serving": "1.02oz",
+                "sat_fat_g": 0.0,
                 "cholesterol_mg": 0.0,
                 "calcium_mg": null,
                 "iron_mg": null,
@@ -988,7 +944,7 @@
                 "vegan"
               ],
               "carbon_kg": null,
-              "source_id": "3259"
+              "source_id": "2179"
             },
             {
               "name": "Lowfat Cottage Cheese",
@@ -1094,21 +1050,21 @@
               "source_id": "6517"
             },
             {
-              "name": "Blueberry Yogurt",
+              "name": "Strawberry Yogurt",
               "station": "Yogurt Bar",
               "station_type": "bar",
-              "dish_key": "ucla:blueberry-yogurt",
+              "dish_key": "ucla:strawberry-yogurt",
               "nutrition": {
-                "kcal": 27.0,
-                "protein_g": 0.9,
-                "carbs_g": 5.0,
-                "fat_g": 0.2,
+                "kcal": 21.0,
+                "protein_g": 1.0,
+                "carbs_g": 4.0,
+                "fat_g": 0.0,
                 "fiber_g": 0.0,
-                "sugar_g": 4.2,
-                "sodium_mg": 13.7,
+                "sugar_g": 3.1,
+                "sodium_mg": 15.8,
                 "serving": "1oz",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 1.2,
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.8,
                 "calcium_mg": null,
                 "iron_mg": null,
                 "potassium_mg": null,
@@ -1126,7 +1082,7 @@
                 "vegetarian"
               ],
               "carbon_kg": null,
-              "source_id": "6662"
+              "source_id": "6520"
             },
             {
               "name": "Wild Blueberries",
@@ -5399,6 +5355,38 @@
           "end": "10:00",
           "items": [
             {
+              "name": "Create-Your-Own Omelet Bar",
+              "station": "The Front Burner",
+              "station_type": "main",
+              "dish_key": "ucla:create-your-own-omelet-bar",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk",
+                "egg"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "10797"
+            },
+            {
               "name": "Scrambled Eggs",
               "station": "The Kitchen",
               "station_type": "main",
@@ -7810,6 +7798,141 @@
               "source_id": "463"
             },
             {
+              "name": "Shrimp Aguachile Tostada Bar",
+              "station": "Market Salads & Fruit",
+              "station_type": "bar",
+              "dish_key": "ucla:shrimp-aguachile-tostada-bar",
+              "nutrition": {
+                "kcal": 106.0,
+                "protein_g": 7.9,
+                "carbs_g": 8.4,
+                "fat_g": 4.4,
+                "fiber_g": 2.1,
+                "sugar_g": 1.8,
+                "sodium_mg": 1130.9,
+                "serving": "4.2oz",
+                "sat_fat_g": 1.7,
+                "cholesterol_mg": 49.5,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "shellfish",
+                "gluten",
+                "wheat",
+                "milk"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "9799"
+            },
+            {
+              "name": "Golden Beet & Greens Salad w/ Blood Orange Mint Vinaigrette",
+              "station": "Market Salads & Fruit",
+              "station_type": "bar",
+              "dish_key": "ucla:golden-beet-greens-salad-w-blood-orange-mint-vinaigrette",
+              "nutrition": {
+                "kcal": 40.0,
+                "protein_g": 0.9,
+                "carbs_g": 6.7,
+                "fat_g": 1.4,
+                "fiber_g": 2.2,
+                "sugar_g": 3.2,
+                "sodium_mg": 67.0,
+                "serving": "2oz",
+                "sat_fat_g": 0.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "133"
+            },
+            {
+              "name": "Three-Bean Salad",
+              "station": "Market Salads & Fruit",
+              "station_type": "bar",
+              "dish_key": "ucla:three-bean-salad",
+              "nutrition": {
+                "kcal": 4920.0,
+                "protein_g": 159.7,
+                "carbs_g": 486.2,
+                "fat_g": 260.4,
+                "fiber_g": 169.2,
+                "sugar_g": 102.1,
+                "sodium_mg": 9331.5,
+                "serving": "160oz",
+                "sat_fat_g": 19.5,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "high_protein",
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "10626"
+            },
+            {
+              "name": "Sonoma Chicken Walnut Salad",
+              "station": "Market Salads & Fruit",
+              "station_type": "bar",
+              "dish_key": "ucla:sonoma-chicken-walnut-salad",
+              "nutrition": {
+                "kcal": 247.0,
+                "protein_g": 10.0,
+                "carbs_g": 5.3,
+                "fat_g": 20.2,
+                "fiber_g": 1.3,
+                "sugar_g": 3.3,
+                "sodium_mg": 161.4,
+                "serving": "3.28oz",
+                "sat_fat_g": 2.2,
+                "cholesterol_mg": 30.9,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "tree_nuts",
+                "egg"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "9349"
+            },
+            {
               "name": "Chocoflan",
               "station": "The Sweet Stop",
               "station_type": "dessert",
@@ -8126,6 +8249,89 @@
               ],
               "carbon_kg": null,
               "source_id": "9600"
+            },
+            {
+              "name": "Kitchen Special",
+              "station": "The Sweet Stop",
+              "station_type": "dessert",
+              "dish_key": "ucla:kitchen-special",
+              "nutrition": {
+                "kcal": 0.0,
+                "protein_g": 0.0,
+                "carbs_g": null,
+                "fat_g": 0.0,
+                "fiber_g": 0.0,
+                "sugar_g": null,
+                "sodium_mg": 0.0,
+                "serving": "4oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "fish",
+                "soy",
+                "shellfish",
+                "gluten",
+                "peanuts",
+                "tree_nuts",
+                "wheat",
+                "sesame",
+                "milk",
+                "egg",
+                "alcohol"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "6245"
+            },
+            {
+              "name": "Chocolate Muffin",
+              "station": "The Sweet Stop",
+              "station_type": "dessert",
+              "dish_key": "ucla:chocolate-muffin",
+              "nutrition": {
+                "kcal": 170.0,
+                "protein_g": 2.3,
+                "carbs_g": 20.9,
+                "fat_g": 9.2,
+                "fiber_g": 0.8,
+                "sugar_g": 13.4,
+                "sodium_mg": 160.7,
+                "serving": "1.59oz",
+                "sat_fat_g": 1.8,
+                "cholesterol_mg": 27.4,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "gluten",
+                "tree_nuts",
+                "wheat",
+                "sesame",
+                "milk",
+                "egg"
+              ],
+              "diets": [
+                "vegetarian",
+                "halal"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "270"
             }
           ]
         },
@@ -10604,6 +10810,116 @@
               "source_id": "8016"
             },
             {
+              "name": "Calamari Fritto",
+              "station": "Mezze",
+              "station_type": "main",
+              "dish_key": "ucla:calamari-fritto",
+              "nutrition": {
+                "kcal": 1582.0,
+                "protein_g": 168.6,
+                "carbs_g": 157.2,
+                "fat_g": 25.7,
+                "fiber_g": 25.6,
+                "sugar_g": 24.7,
+                "sodium_mg": 2249.1,
+                "serving": "47.04oz",
+                "sat_fat_g": 4.4,
+                "cholesterol_mg": 1754.3,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": null,
+              "source_id": "8077"
+            },
+            {
+              "name": "Citrus Basmati Rice",
+              "station": "Mezze",
+              "station_type": "main",
+              "dish_key": "ucla:citrus-basmati-rice",
+              "nutrition": {
+                "kcal": 428.0,
+                "protein_g": 7.3,
+                "carbs_g": 76.9,
+                "fat_g": 9.4,
+                "fiber_g": 1.7,
+                "sugar_g": 0.7,
+                "sodium_mg": 10.4,
+                "serving": "3.96oz",
+                "sat_fat_g": 0.8,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan",
+                "halal"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "1515"
+            },
+            {
+              "name": "Mezze Vegetarian Special",
+              "station": "Mezze",
+              "station_type": "main",
+              "dish_key": "ucla:mezze-vegetarian-special",
+              "nutrition": {
+                "kcal": 0.0,
+                "protein_g": 0.0,
+                "carbs_g": null,
+                "fat_g": 0.0,
+                "fiber_g": 0.0,
+                "sugar_g": null,
+                "sodium_mg": 0.0,
+                "serving": "4oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "fish",
+                "soy",
+                "shellfish",
+                "gluten",
+                "peanuts",
+                "tree_nuts",
+                "wheat",
+                "sesame",
+                "milk",
+                "egg",
+                "alcohol"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "6181"
+            },
+            {
               "name": "Focaccia",
               "station": "Mezze",
               "station_type": "main",
@@ -10862,42 +11178,6 @@
               "source_id": "2748"
             },
             {
-              "name": "Baba Ghanoush",
-              "station": "Mezze",
-              "station_type": "main",
-              "dish_key": "ucla:baba-ghanoush",
-              "nutrition": {
-                "kcal": 71.0,
-                "protein_g": 2.1,
-                "carbs_g": 8.6,
-                "fat_g": 3.8,
-                "fiber_g": 3.8,
-                "sugar_g": 4.1,
-                "sodium_mg": 183.0,
-                "serving": "4.64oz",
-                "sat_fat_g": 0.6,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "sesame"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "4416"
-            },
-            {
               "name": "Muhammara (Spicy Roasted Pepper Dip)",
               "station": "Mezze",
               "station_type": "main",
@@ -10970,43 +11250,6 @@
               ],
               "carbon_kg": null,
               "source_id": "1511"
-            },
-            {
-              "name": "Cauliflower Skordalia Spread",
-              "station": "Mezze",
-              "station_type": "main",
-              "dish_key": "ucla:cauliflower-skordalia-spread",
-              "nutrition": {
-                "kcal": 49.0,
-                "protein_g": 1.5,
-                "carbs_g": 3.7,
-                "fat_g": 3.3,
-                "fiber_g": 1.1,
-                "sugar_g": 0.6,
-                "sodium_mg": 63.5,
-                "serving": "1.21oz",
-                "sat_fat_g": 0.3,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "tree_nuts"
-              ],
-              "diets": [
-                "vegan",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "2565"
             },
             {
               "name": "Smoked Mozzarella Spread",
@@ -11195,40 +11438,6 @@
               "source_id": "1274"
             },
             {
-              "name": "Zhug",
-              "station": "Mezze",
-              "station_type": "main",
-              "dish_key": "ucla:zhug",
-              "nutrition": {
-                "kcal": 1797.0,
-                "protein_g": 0.5,
-                "carbs_g": 1.7,
-                "fat_g": 198.1,
-                "fiber_g": 0.8,
-                "sugar_g": 0.2,
-                "sodium_mg": 225.4,
-                "serving": "1.08oz",
-                "sat_fat_g": 14.2,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan",
-                "halal"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "3043"
-            },
-            {
               "name": "Garlic Lebneh",
               "station": "Mezze",
               "station_type": "main",
@@ -11304,110 +11513,6 @@
               "source_id": "1870"
             },
             {
-              "name": "Marinated Red Grape Tomatoes",
-              "station": "Mezze",
-              "station_type": "main",
-              "dish_key": "ucla:marinated-red-grape-tomatoes",
-              "nutrition": {
-                "kcal": 293.0,
-                "protein_g": 0.9,
-                "carbs_g": 4.3,
-                "fat_g": 30.9,
-                "fiber_g": 1.2,
-                "sugar_g": 3.0,
-                "sodium_mg": 311.6,
-                "serving": "4.7oz",
-                "sat_fat_g": 2.3,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "alcohol"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "3852"
-            },
-            {
-              "name": "Pitted Kalamata Olives",
-              "station": "Mezze",
-              "station_type": "main",
-              "dish_key": "ucla:pitted-kalamata-olives",
-              "nutrition": {
-                "kcal": 237.0,
-                "protein_g": 0.0,
-                "carbs_g": 9.4,
-                "fat_g": 28.2,
-                "fiber_g": 0.0,
-                "sugar_g": null,
-                "sodium_mg": 2444.0,
-                "serving": "1oz",
-                "sat_fat_g": 0.0,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "6553"
-            },
-            {
-              "name": "Pickled Vegetables",
-              "station": "Mezze",
-              "station_type": "main",
-              "dish_key": "ucla:pickled-vegetables",
-              "nutrition": {
-                "kcal": 15.0,
-                "protein_g": 0.3,
-                "carbs_g": 2.4,
-                "fat_g": 0.1,
-                "fiber_g": 0.7,
-                "sugar_g": 1.2,
-                "sodium_mg": 215.1,
-                "serving": "2.05oz",
-                "sat_fat_g": 0.0,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "1267"
-            },
-            {
               "name": "Dolma",
               "station": "Mezze",
               "station_type": "main",
@@ -11443,43 +11548,6 @@
               ],
               "carbon_kg": null,
               "source_id": "9172"
-            },
-            {
-              "name": "Grated Parmesan Cheese",
-              "station": "Mezze",
-              "station_type": "main",
-              "dish_key": "ucla:grated-parmesan-cheese",
-              "nutrition": {
-                "kcal": 95.0,
-                "protein_g": 9.4,
-                "carbs_g": null,
-                "fat_g": 4.7,
-                "fiber_g": 0.0,
-                "sugar_g": null,
-                "sodium_mg": 211.5,
-                "serving": "1oz",
-                "sat_fat_g": 4.7,
-                "cholesterol_mg": 23.5,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk"
-              ],
-              "diets": [
-                "vegetarian",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": "7054"
             },
             {
               "name": "Cheese Pizza",
@@ -11554,6 +11622,43 @@
               ],
               "carbon_kg": null,
               "source_id": "1714"
+            },
+            {
+              "name": "Pizza Romano",
+              "station": "Capri Pizza",
+              "station_type": "main",
+              "dish_key": "ucla:pizza-romano",
+              "nutrition": {
+                "kcal": 231.0,
+                "protein_g": 11.4,
+                "carbs_g": 24.0,
+                "fat_g": 9.5,
+                "fiber_g": 1.0,
+                "sugar_g": 0.8,
+                "sodium_mg": 417.6,
+                "serving": "3.99oz",
+                "sat_fat_g": 4.5,
+                "cholesterol_mg": 28.3,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "gluten",
+                "wheat",
+                "milk"
+              ],
+              "diets": [
+                "halal"
+              ],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1957"
             },
             {
               "name": "Margherita Pizza",

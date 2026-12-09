@@ -1,7 +1,7 @@
 {
   "school": "uci",
   "date": "2026-12-08",
-  "scraped_at": "2026-12-08T08:12:52+00:00",
+  "scraped_at": "2026-12-09T00:11:01+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -208,30 +208,32 @@
               "source_id": "1923_101628_L248459_1_482650"
             },
             {
-              "name": "Margherita Pizza",
+              "name": "Meat Lover's Pizza",
               "station": "Oven",
               "station_type": "main",
-              "dish_key": "uci:margherita-pizza",
+              "dish_key": "uci:meat-lover-s-pizza",
               "nutrition": {
-                "kcal": 340.6,
-                "protein_g": 14.5,
-                "carbs_g": 45.3,
-                "fat_g": 11.5,
-                "fiber_g": 2.0,
-                "sugar_g": 3.2,
-                "sodium_mg": 746.7,
+                "kcal": 370.7,
+                "protein_g": 15.3,
+                "carbs_g": 36.8,
+                "fat_g": 19.0,
+                "fiber_g": 2.3,
+                "sugar_g": 2.6,
+                "sodium_mg": 734.4,
                 "serving": "N/A cut",
-                "sat_fat_g": 6.7,
-                "cholesterol_mg": 25.5,
-                "calcium_mg": 186.0,
-                "iron_mg": 2.9,
+                "sat_fat_g": 7.7,
+                "cholesterol_mg": 46.5,
+                "calcium_mg": 178.9,
+                "iron_mg": 2.7,
                 "potassium_mg": null,
-                "vitamin_c_mg": 9.6,
+                "vitamin_c_mg": 3.7,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 64.9
+                "vitamin_a_iu": 58.3
               },
               "allergens": [
                 "milk",
+                "egg",
+                "soy",
                 "wheat"
               ],
               "diets": [],
@@ -239,7 +241,7 @@
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1923_101628_M40410_1_41179"
+              "source_id": "1923_101628_M20861_1_45328"
             },
             {
               "name": "Pepperoni Pizza",
@@ -371,59 +373,59 @@
               "source_id": "1923_101628_M34864_1_2837"
             },
             {
-              "name": "Beef & Rice Soup",
+              "name": "Chicken Noodle Soup",
               "station": "Soups",
               "station_type": "side",
-              "dish_key": "uci:beef-rice-soup",
+              "dish_key": "uci:chicken-noodle-soup",
               "nutrition": {
-                "kcal": 72.1,
-                "protein_g": 4.6,
-                "carbs_g": 7.5,
+                "kcal": 85.5,
+                "protein_g": 5.7,
+                "carbs_g": 10.1,
                 "fat_g": 2.6,
-                "fiber_g": 0.6,
-                "sugar_g": 0.9,
-                "sodium_mg": 678.8,
+                "fiber_g": 0.9,
+                "sugar_g": 1.2,
+                "sodium_mg": 274.8,
                 "serving": "6 fl oz",
                 "sat_fat_g": 0.5,
-                "cholesterol_mg": 9.2,
-                "calcium_mg": 23.0,
-                "iron_mg": 0.5,
+                "cholesterol_mg": 25.8,
+                "calcium_mg": 22.5,
+                "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 2.0,
+                "vitamin_c_mg": 2.2,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 59.0
+                "vitamin_a_iu": 59.8
               },
               "allergens": [
-                "soy",
+                "egg",
                 "wheat"
               ],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1923_101628_M34443_1_470"
+              "source_id": "1923_101628_M34469_1_1479"
             },
             {
-              "name": "Cheddar Cauliflower Soup",
+              "name": "Cream of Mushroom Soup",
               "station": "Soups",
               "station_type": "side",
-              "dish_key": "uci:cheddar-cauliflower-soup",
+              "dish_key": "uci:cream-of-mushroom-soup",
               "nutrition": {
-                "kcal": 183.6,
-                "protein_g": 7.3,
-                "carbs_g": 12.0,
-                "fat_g": 12.2,
-                "fiber_g": 1.1,
-                "sugar_g": 4.1,
-                "sodium_mg": 315.9,
+                "kcal": 149.6,
+                "protein_g": 4.8,
+                "carbs_g": 12.1,
+                "fat_g": 9.5,
+                "fiber_g": 0.7,
+                "sugar_g": 5.3,
+                "sodium_mg": 132.0,
                 "serving": "6 fl oz",
-                "sat_fat_g": 6.0,
-                "cholesterol_mg": 17.8,
-                "calcium_mg": 195.2,
+                "sat_fat_g": 3.2,
+                "cholesterol_mg": 8.5,
+                "calcium_mg": 101.6,
                 "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 17.7,
+                "vitamin_c_mg": 1.3,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 136.1
+                "vitamin_a_iu": 76.9
               },
               "allergens": [
                 "milk",
@@ -433,7 +435,7 @@
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1923_101628_M34427_1_22516"
+              "source_id": "1923_101628_M34425_1_32162"
             }
           ]
         },
@@ -443,6 +445,40 @@
           "start": "07:15",
           "end": "11:00",
           "items": [
+            {
+              "name": "3 Cheese Egg Bite",
+              "station": "Oven",
+              "station_type": "main",
+              "dish_key": "uci:3-cheese-egg-bite",
+              "nutrition": {
+                "kcal": 167.6,
+                "protein_g": 12.8,
+                "carbs_g": 0.4,
+                "fat_g": 12.1,
+                "fiber_g": 0.0,
+                "sugar_g": 0.1,
+                "sodium_mg": 179.5,
+                "serving": "1 each",
+                "sat_fat_g": 5.7,
+                "cholesterol_mg": 229.1,
+                "calcium_mg": 195.3,
+                "iron_mg": 1.3,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 56.8
+              },
+              "allergens": [
+                "milk",
+                "egg"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1923_101628_A11619_1_464098"
+            },
             {
               "name": "Scrambled Eggs",
               "station": "Home",
@@ -477,27 +513,27 @@
               "source_id": "1923_101628_M859_1_25416"
             },
             {
-              "name": "Turkey Sausage Patty",
+              "name": "Turkey Bacon",
               "station": "Home",
               "station_type": "main",
-              "dish_key": "uci:turkey-sausage-patty",
+              "dish_key": "uci:turkey-bacon",
               "nutrition": {
-                "kcal": 89.9,
-                "protein_g": 7.0,
-                "carbs_g": 0.5,
-                "fat_g": 6.5,
-                "fiber_g": 0.1,
-                "sugar_g": 0.1,
-                "sodium_mg": 281.0,
-                "serving": "1 patty",
-                "sat_fat_g": 1.9,
-                "cholesterol_mg": 29.5,
-                "calcium_mg": 9.2,
-                "iron_mg": 0.6,
+                "kcal": 43.6,
+                "protein_g": 3.1,
+                "carbs_g": 0.6,
+                "fat_g": 3.5,
+                "fiber_g": 0.0,
+                "sugar_g": 0.5,
+                "sodium_mg": 92.2,
+                "serving": "2 slice",
+                "sat_fat_g": 0.7,
+                "cholesterol_mg": 12.7,
+                "calcium_mg": 2.6,
+                "iron_mg": 0.3,
                 "potassium_mg": null,
-                "vitamin_c_mg": 0.1,
+                "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 0.0
+                "vitamin_a_iu": 0.2
               },
               "allergens": [],
               "diets": [],
@@ -505,30 +541,30 @@
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1923_101628_M14647_1_35801"
+              "source_id": "1923_101628_M12296_1_4742"
             },
             {
-              "name": "Crispy Tater Tots",
+              "name": "O'Brien Potatoes",
               "station": "Home",
               "station_type": "main",
-              "dish_key": "uci:crispy-tater-tots",
+              "dish_key": "uci:o-brien-potatoes",
               "nutrition": {
-                "kcal": 93.4,
-                "protein_g": 0.9,
-                "carbs_g": 11.8,
-                "fat_g": 5.2,
-                "fiber_g": 1.0,
-                "sugar_g": 0.5,
-                "sodium_mg": 264.9,
+                "kcal": 139.9,
+                "protein_g": 1.5,
+                "carbs_g": 17.7,
+                "fat_g": 6.8,
+                "fiber_g": 1.7,
+                "sugar_g": 0.7,
+                "sodium_mg": 204.7,
                 "serving": "N/A cup",
                 "sat_fat_g": 0.7,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 6.8,
-                "iron_mg": 0.2,
+                "calcium_mg": 5.5,
+                "iron_mg": 0.3,
                 "potassium_mg": null,
-                "vitamin_c_mg": 4.0,
+                "vitamin_c_mg": 8.1,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 0.3
+                "vitamin_a_iu": 6.0
               },
               "allergens": [],
               "diets": [],
@@ -536,7 +572,7 @@
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1923_101628_M5768_1_34775"
+              "source_id": "1923_101628_M9734_1_38425"
             },
             {
               "name": "Turmeric Tofu Scramble",
@@ -573,23 +609,118 @@
               "source_id": "1923_101628_M34970_1_48101"
             },
             {
-              "name": "Iced Cinnamon Roll",
+              "name": "Vegan Banana Bread- UCI",
+              "station": "The Twisted Root",
+              "station_type": "main",
+              "dish_key": "uci:vegan-banana-bread-uci",
+              "nutrition": {
+                "kcal": 123.1,
+                "protein_g": 1.1,
+                "carbs_g": 19.0,
+                "fat_g": 5.1,
+                "fiber_g": 0.6,
+                "sugar_g": 10.3,
+                "sodium_mg": 64.6,
+                "serving": "N/A piece",
+                "sat_fat_g": 0.6,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 13.4,
+                "iron_mg": 0.5,
+                "potassium_mg": null,
+                "vitamin_c_mg": 1.2,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 0.3
+              },
+              "allergens": [
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1923_101628_L397264_1_486218"
+            },
+            {
+              "name": "Danish Pastry",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "uci:iced-cinnamon-roll",
+              "dish_key": "uci:danish-pastry",
               "nutrition": {
-                "kcal": 202.1,
-                "protein_g": 3.0,
-                "carbs_g": 30.8,
-                "fat_g": 7.7,
-                "fiber_g": 0.8,
-                "sugar_g": 16.1,
-                "sodium_mg": 245.3,
-                "serving": "1 roll",
-                "sat_fat_g": 4.0,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 0.0,
-                "iron_mg": 1.3,
+                "kcal": 122.8,
+                "protein_g": 1.7,
+                "carbs_g": 17.2,
+                "fat_g": 6.0,
+                "fiber_g": 0.3,
+                "sugar_g": 6.6,
+                "sodium_mg": 144.4,
+                "serving": "1 each",
+                "sat_fat_g": 3.0,
+                "cholesterol_mg": 3.7,
+                "calcium_mg": 11.3,
+                "iron_mg": 0.7,
+                "potassium_mg": null,
+                "vitamin_c_mg": 5.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 20.5
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M20278_1_13971"
+            },
+            {
+              "name": "Assorted Muffin UCI",
+              "station": "Bakery",
+              "station_type": "dessert",
+              "dish_key": "uci:assorted-muffin-uci",
+              "nutrition": {
+                "kcal": 211.4,
+                "protein_g": 2.7,
+                "carbs_g": 31.6,
+                "fat_g": 8.1,
+                "fiber_g": 0.5,
+                "sugar_g": 12.8,
+                "sodium_mg": 113.5,
+                "serving": "1 muffin",
+                "sat_fat_g": 2.0,
+                "cholesterol_mg": 19.4,
+                "calcium_mg": 18.1,
+                "iron_mg": 1.0,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk",
+                "egg",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1923_101628_L397529_1_467499"
+            },
+            {
+              "name": "Donut Bites",
+              "station": "Bakery",
+              "station_type": "dessert",
+              "dish_key": "uci:donut-bites",
+              "nutrition": {
+                "kcal": 210.6,
+                "protein_g": 2.3,
+                "carbs_g": 23.7,
+                "fat_g": 11.9,
+                "fiber_g": 0.6,
+                "sugar_g": 10.0,
+                "sodium_mg": 296.0,
+                "serving": "4 each",
+                "sat_fat_g": 5.7,
+                "cholesterol_mg": 8.8,
+                "calcium_mg": 7.9,
+                "iron_mg": 1.0,
                 "potassium_mg": null,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": null,
@@ -597,13 +728,14 @@
               },
               "allergens": [
                 "milk",
+                "egg",
                 "soy",
                 "wheat"
               ],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1923_101628_M16738_1_37395"
+              "source_id": "1923_101628_M14113_1_31144"
             },
             {
               "name": "Cream of Rice",
@@ -666,6 +798,37 @@
               ],
               "carbon_kg": null,
               "source_id": "1923_101628_M34520_1_40978"
+            },
+            {
+              "name": "Tropical  Banana Smoothie",
+              "station": "Farmer's Market",
+              "station_type": "main",
+              "dish_key": "uci:tropical-banana-smoothie",
+              "nutrition": {
+                "kcal": 76.4,
+                "protein_g": 0.8,
+                "carbs_g": 18.1,
+                "fat_g": 0.7,
+                "fiber_g": 1.4,
+                "sugar_g": 13.5,
+                "sodium_mg": 13.0,
+                "serving": "4 fl oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 35.9,
+                "iron_mg": 0.3,
+                "potassium_mg": null,
+                "vitamin_c_mg": 32.7,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 18.0
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1923_101628_A9708_1_389082"
             },
             {
               "name": "Hard-Cooked Egg",
@@ -902,30 +1065,32 @@
               "source_id": "1923_101628_L248459_1_482650"
             },
             {
-              "name": "Margherita Pizza",
+              "name": "Meat Lover's Pizza",
               "station": "Oven",
               "station_type": "main",
-              "dish_key": "uci:margherita-pizza",
+              "dish_key": "uci:meat-lover-s-pizza",
               "nutrition": {
-                "kcal": 340.6,
-                "protein_g": 14.5,
-                "carbs_g": 45.3,
-                "fat_g": 11.5,
-                "fiber_g": 2.0,
-                "sugar_g": 3.2,
-                "sodium_mg": 746.7,
+                "kcal": 370.7,
+                "protein_g": 15.3,
+                "carbs_g": 36.8,
+                "fat_g": 19.0,
+                "fiber_g": 2.3,
+                "sugar_g": 2.6,
+                "sodium_mg": 734.4,
                 "serving": "N/A cut",
-                "sat_fat_g": 6.7,
-                "cholesterol_mg": 25.5,
-                "calcium_mg": 186.0,
-                "iron_mg": 2.9,
+                "sat_fat_g": 7.7,
+                "cholesterol_mg": 46.5,
+                "calcium_mg": 178.9,
+                "iron_mg": 2.7,
                 "potassium_mg": null,
-                "vitamin_c_mg": 9.6,
+                "vitamin_c_mg": 3.7,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 64.9
+                "vitamin_a_iu": 58.3
               },
               "allergens": [
                 "milk",
+                "egg",
+                "soy",
                 "wheat"
               ],
               "diets": [],
@@ -933,7 +1098,7 @@
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1923_101628_M40410_1_41179"
+              "source_id": "1923_101628_M20861_1_45328"
             },
             {
               "name": "Pepperoni Pizza",
@@ -1065,59 +1230,59 @@
               "source_id": "1923_101628_M34864_1_2837"
             },
             {
-              "name": "Beef & Rice Soup",
+              "name": "Chicken Noodle Soup",
               "station": "Soups",
               "station_type": "side",
-              "dish_key": "uci:beef-rice-soup",
+              "dish_key": "uci:chicken-noodle-soup",
               "nutrition": {
-                "kcal": 72.1,
-                "protein_g": 4.6,
-                "carbs_g": 7.5,
+                "kcal": 85.5,
+                "protein_g": 5.7,
+                "carbs_g": 10.1,
                 "fat_g": 2.6,
-                "fiber_g": 0.6,
-                "sugar_g": 0.9,
-                "sodium_mg": 678.8,
+                "fiber_g": 0.9,
+                "sugar_g": 1.2,
+                "sodium_mg": 274.8,
                 "serving": "6 fl oz",
                 "sat_fat_g": 0.5,
-                "cholesterol_mg": 9.2,
-                "calcium_mg": 23.0,
-                "iron_mg": 0.5,
+                "cholesterol_mg": 25.8,
+                "calcium_mg": 22.5,
+                "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 2.0,
+                "vitamin_c_mg": 2.2,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 59.0
+                "vitamin_a_iu": 59.8
               },
               "allergens": [
-                "soy",
+                "egg",
                 "wheat"
               ],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1923_101628_M34443_1_470"
+              "source_id": "1923_101628_M34469_1_1479"
             },
             {
-              "name": "Cheddar Cauliflower Soup",
+              "name": "Cream of Mushroom Soup",
               "station": "Soups",
               "station_type": "side",
-              "dish_key": "uci:cheddar-cauliflower-soup",
+              "dish_key": "uci:cream-of-mushroom-soup",
               "nutrition": {
-                "kcal": 183.6,
-                "protein_g": 7.3,
-                "carbs_g": 12.0,
-                "fat_g": 12.2,
-                "fiber_g": 1.1,
-                "sugar_g": 4.1,
-                "sodium_mg": 315.9,
+                "kcal": 149.6,
+                "protein_g": 4.8,
+                "carbs_g": 12.1,
+                "fat_g": 9.5,
+                "fiber_g": 0.7,
+                "sugar_g": 5.3,
+                "sodium_mg": 132.0,
                 "serving": "6 fl oz",
-                "sat_fat_g": 6.0,
-                "cholesterol_mg": 17.8,
-                "calcium_mg": 195.2,
+                "sat_fat_g": 3.2,
+                "cholesterol_mg": 8.5,
+                "calcium_mg": 101.6,
                 "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 17.7,
+                "vitamin_c_mg": 1.3,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 136.1
+                "vitamin_a_iu": 76.9
               },
               "allergens": [
                 "milk",
@@ -1127,7 +1292,7 @@
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1923_101628_M34427_1_22516"
+              "source_id": "1923_101628_M34425_1_32162"
             }
           ]
         },
@@ -1398,30 +1563,32 @@
               "source_id": "1923_101628_M18660_1_44175"
             },
             {
-              "name": "Margherita Pizza",
+              "name": "Meat Lover's Pizza",
               "station": "Oven",
               "station_type": "main",
-              "dish_key": "uci:margherita-pizza",
+              "dish_key": "uci:meat-lover-s-pizza",
               "nutrition": {
-                "kcal": 340.6,
-                "protein_g": 14.5,
-                "carbs_g": 45.3,
-                "fat_g": 11.5,
-                "fiber_g": 2.0,
-                "sugar_g": 3.2,
-                "sodium_mg": 746.7,
+                "kcal": 370.7,
+                "protein_g": 15.3,
+                "carbs_g": 36.8,
+                "fat_g": 19.0,
+                "fiber_g": 2.3,
+                "sugar_g": 2.6,
+                "sodium_mg": 734.4,
                 "serving": "N/A cut",
-                "sat_fat_g": 6.7,
-                "cholesterol_mg": 25.5,
-                "calcium_mg": 186.0,
-                "iron_mg": 2.9,
+                "sat_fat_g": 7.7,
+                "cholesterol_mg": 46.5,
+                "calcium_mg": 178.9,
+                "iron_mg": 2.7,
                 "potassium_mg": null,
-                "vitamin_c_mg": 9.6,
+                "vitamin_c_mg": 3.7,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 64.9
+                "vitamin_a_iu": 58.3
               },
               "allergens": [
                 "milk",
+                "egg",
+                "soy",
                 "wheat"
               ],
               "diets": [],
@@ -1429,7 +1596,7 @@
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1923_101628_M40410_1_41179"
+              "source_id": "1923_101628_M20861_1_45328"
             },
             {
               "name": "Pepperoni Pizza",
@@ -1466,38 +1633,37 @@
               "source_id": "1923_101628_M40418_1_30821"
             },
             {
-              "name": "Chipotle Plant-Based Chicken Taco",
-              "station": "The Twisted Root",
-              "station_type": "main",
-              "dish_key": "uci:chipotle-plant-based-chicken-taco",
+              "name": "Italian Wrap",
+              "station": "Deli",
+              "station_type": "bar",
+              "dish_key": "uci:italian-wrap",
               "nutrition": {
-                "kcal": 347.6,
-                "protein_g": 12.9,
-                "carbs_g": 52.2,
-                "fat_g": 10.5,
-                "fiber_g": 2.8,
-                "sugar_g": 2.2,
-                "sodium_mg": 737.6,
-                "serving": "1 each",
-                "sat_fat_g": 4.3,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 131.3,
-                "iron_mg": 3.6,
+                "kcal": 250.8,
+                "protein_g": 9.1,
+                "carbs_g": 26.6,
+                "fat_g": 12.5,
+                "fiber_g": 1.9,
+                "sugar_g": 1.8,
+                "sodium_mg": 601.6,
+                "serving": "N/A sandwich",
+                "sat_fat_g": 4.8,
+                "cholesterol_mg": 15.1,
+                "calcium_mg": 131.0,
+                "iron_mg": 2.0,
                 "potassium_mg": null,
-                "vitamin_c_mg": 15.4,
+                "vitamin_c_mg": 3.6,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 23.0
+                "vitamin_a_iu": 152.8
               },
               "allergens": [
-                "soy",
+                "milk",
+                "fish",
                 "wheat"
               ],
               "diets": [],
-              "tags": [
-                "lighter"
-              ],
+              "tags": [],
               "carbon_kg": null,
-              "source_id": "1923_101628_M20953_1_45598"
+              "source_id": "1923_101628_M20170_1_19981"
             },
             {
               "name": "Roasted Cauliflower",
@@ -1595,59 +1761,59 @@
               "source_id": "1923_101628_M34864_1_2837"
             },
             {
-              "name": "Beef & Rice Soup",
+              "name": "Chicken Noodle Soup",
               "station": "Soups",
               "station_type": "side",
-              "dish_key": "uci:beef-rice-soup",
+              "dish_key": "uci:chicken-noodle-soup",
               "nutrition": {
-                "kcal": 72.1,
-                "protein_g": 4.6,
-                "carbs_g": 7.5,
+                "kcal": 85.5,
+                "protein_g": 5.7,
+                "carbs_g": 10.1,
                 "fat_g": 2.6,
-                "fiber_g": 0.6,
-                "sugar_g": 0.9,
-                "sodium_mg": 678.8,
+                "fiber_g": 0.9,
+                "sugar_g": 1.2,
+                "sodium_mg": 274.8,
                 "serving": "6 fl oz",
                 "sat_fat_g": 0.5,
-                "cholesterol_mg": 9.2,
-                "calcium_mg": 23.0,
-                "iron_mg": 0.5,
+                "cholesterol_mg": 25.8,
+                "calcium_mg": 22.5,
+                "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 2.0,
+                "vitamin_c_mg": 2.2,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 59.0
+                "vitamin_a_iu": 59.8
               },
               "allergens": [
-                "soy",
+                "egg",
                 "wheat"
               ],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1923_101628_M34443_1_470"
+              "source_id": "1923_101628_M34469_1_1479"
             },
             {
-              "name": "Cheddar Cauliflower Soup",
+              "name": "Cream of Mushroom Soup",
               "station": "Soups",
               "station_type": "side",
-              "dish_key": "uci:cheddar-cauliflower-soup",
+              "dish_key": "uci:cream-of-mushroom-soup",
               "nutrition": {
-                "kcal": 183.6,
-                "protein_g": 7.3,
-                "carbs_g": 12.0,
-                "fat_g": 12.2,
-                "fiber_g": 1.1,
-                "sugar_g": 4.1,
-                "sodium_mg": 315.9,
+                "kcal": 149.6,
+                "protein_g": 4.8,
+                "carbs_g": 12.1,
+                "fat_g": 9.5,
+                "fiber_g": 0.7,
+                "sugar_g": 5.3,
+                "sodium_mg": 132.0,
                 "serving": "6 fl oz",
-                "sat_fat_g": 6.0,
-                "cholesterol_mg": 17.8,
-                "calcium_mg": 195.2,
+                "sat_fat_g": 3.2,
+                "cholesterol_mg": 8.5,
+                "calcium_mg": 101.6,
                 "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 17.7,
+                "vitamin_c_mg": 1.3,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 136.1
+                "vitamin_a_iu": 76.9
               },
               "allergens": [
                 "milk",
@@ -1657,7 +1823,41 @@
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1923_101628_M34427_1_22516"
+              "source_id": "1923_101628_M34425_1_32162"
+            },
+            {
+              "name": "Chocolate Chip Blondie",
+              "station": "Bakery",
+              "station_type": "dessert",
+              "dish_key": "uci:chocolate-chip-blondie",
+              "nutrition": {
+                "kcal": 289.2,
+                "protein_g": 3.0,
+                "carbs_g": 41.7,
+                "fat_g": 12.9,
+                "fiber_g": 0.8,
+                "sugar_g": 29.1,
+                "sodium_mg": 246.0,
+                "serving": "N/A cut",
+                "sat_fat_g": 6.2,
+                "cholesterol_mg": 34.0,
+                "calcium_mg": 11.8,
+                "iron_mg": 1.5,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 75.5
+              },
+              "allergens": [
+                "milk",
+                "egg",
+                "soy",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M14457_1_15688"
             },
             {
               "name": "Craveworthy® Chocolate Chip Cookie",
@@ -2096,30 +2296,32 @@
               "source_id": "1923_101628_A18103_1_543245"
             },
             {
-              "name": "Margherita Pizza",
+              "name": "Meat Lover's Pizza",
               "station": "Oven",
               "station_type": "main",
-              "dish_key": "uci:margherita-pizza",
+              "dish_key": "uci:meat-lover-s-pizza",
               "nutrition": {
-                "kcal": 340.6,
-                "protein_g": 14.5,
-                "carbs_g": 45.3,
-                "fat_g": 11.5,
-                "fiber_g": 2.0,
-                "sugar_g": 3.2,
-                "sodium_mg": 746.7,
+                "kcal": 370.7,
+                "protein_g": 15.3,
+                "carbs_g": 36.8,
+                "fat_g": 19.0,
+                "fiber_g": 2.3,
+                "sugar_g": 2.6,
+                "sodium_mg": 734.4,
                 "serving": "N/A cut",
-                "sat_fat_g": 6.7,
-                "cholesterol_mg": 25.5,
-                "calcium_mg": 186.0,
-                "iron_mg": 2.9,
+                "sat_fat_g": 7.7,
+                "cholesterol_mg": 46.5,
+                "calcium_mg": 178.9,
+                "iron_mg": 2.7,
                 "potassium_mg": null,
-                "vitamin_c_mg": 9.6,
+                "vitamin_c_mg": 3.7,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 64.9
+                "vitamin_a_iu": 58.3
               },
               "allergens": [
                 "milk",
+                "egg",
+                "soy",
                 "wheat"
               ],
               "diets": [],
@@ -2127,7 +2329,7 @@
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1923_101628_M40410_1_41179"
+              "source_id": "1923_101628_M20861_1_45328"
             },
             {
               "name": "Pepperoni Pizza",
@@ -2259,59 +2461,59 @@
               "source_id": "1923_101628_M34864_1_2837"
             },
             {
-              "name": "Beef & Rice Soup",
+              "name": "Chicken Noodle Soup",
               "station": "Soups",
               "station_type": "side",
-              "dish_key": "uci:beef-rice-soup",
+              "dish_key": "uci:chicken-noodle-soup",
               "nutrition": {
-                "kcal": 72.1,
-                "protein_g": 4.6,
-                "carbs_g": 7.5,
+                "kcal": 85.5,
+                "protein_g": 5.7,
+                "carbs_g": 10.1,
                 "fat_g": 2.6,
-                "fiber_g": 0.6,
-                "sugar_g": 0.9,
-                "sodium_mg": 678.8,
+                "fiber_g": 0.9,
+                "sugar_g": 1.2,
+                "sodium_mg": 274.8,
                 "serving": "6 fl oz",
                 "sat_fat_g": 0.5,
-                "cholesterol_mg": 9.2,
-                "calcium_mg": 23.0,
-                "iron_mg": 0.5,
+                "cholesterol_mg": 25.8,
+                "calcium_mg": 22.5,
+                "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 2.0,
+                "vitamin_c_mg": 2.2,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 59.0
+                "vitamin_a_iu": 59.8
               },
               "allergens": [
-                "soy",
+                "egg",
                 "wheat"
               ],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1923_101628_M34443_1_470"
+              "source_id": "1923_101628_M34469_1_1479"
             },
             {
-              "name": "Cheddar Cauliflower Soup",
+              "name": "Cream of Mushroom Soup",
               "station": "Soups",
               "station_type": "side",
-              "dish_key": "uci:cheddar-cauliflower-soup",
+              "dish_key": "uci:cream-of-mushroom-soup",
               "nutrition": {
-                "kcal": 183.6,
-                "protein_g": 7.3,
-                "carbs_g": 12.0,
-                "fat_g": 12.2,
-                "fiber_g": 1.1,
-                "sugar_g": 4.1,
-                "sodium_mg": 315.9,
+                "kcal": 149.6,
+                "protein_g": 4.8,
+                "carbs_g": 12.1,
+                "fat_g": 9.5,
+                "fiber_g": 0.7,
+                "sugar_g": 5.3,
+                "sodium_mg": 132.0,
                 "serving": "6 fl oz",
-                "sat_fat_g": 6.0,
-                "cholesterol_mg": 17.8,
-                "calcium_mg": 195.2,
+                "sat_fat_g": 3.2,
+                "cholesterol_mg": 8.5,
+                "calcium_mg": 101.6,
                 "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 17.7,
+                "vitamin_c_mg": 1.3,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 136.1
+                "vitamin_a_iu": 76.9
               },
               "allergens": [
                 "milk",
@@ -2321,7 +2523,7 @@
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1923_101628_M34427_1_22516"
+              "source_id": "1923_101628_M34425_1_32162"
             },
             {
               "name": "Red Velvet Cupcake",
@@ -2503,6 +2705,40 @@
               ],
               "carbon_kg": null,
               "source_id": "1821_122168_M40391_1_28974"
+            },
+            {
+              "name": "Grilled Vegetable Pizza",
+              "station": "Hearth",
+              "station_type": "main",
+              "dish_key": "uci:grilled-vegetable-pizza",
+              "nutrition": {
+                "kcal": 363.9,
+                "protein_g": 14.8,
+                "carbs_g": 47.7,
+                "fat_g": 13.0,
+                "fiber_g": 2.5,
+                "sugar_g": 4.5,
+                "sodium_mg": 815.3,
+                "serving": "N/A cut",
+                "sat_fat_g": 6.8,
+                "cholesterol_mg": 25.5,
+                "calcium_mg": 190.7,
+                "iron_mg": 3.1,
+                "potassium_mg": null,
+                "vitamin_c_mg": 20.8,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 131.2
+              },
+              "allergens": [
+                "milk",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M40472_1_14469"
             },
             {
               "name": "Pepperoni Pizza",
@@ -2776,66 +3012,62 @@
               "source_id": "1821_122168_M9879_1_19500"
             },
             {
-              "name": "Beef & Rice Soup",
+              "name": "Chicken & Rice Soup Florentine",
               "station": "Soups ",
               "station_type": "side",
-              "dish_key": "uci:beef-rice-soup",
+              "dish_key": "uci:chicken-rice-soup-florentine",
               "nutrition": {
-                "kcal": 76.0,
+                "kcal": 68.7,
                 "protein_g": 4.7,
-                "carbs_g": 7.7,
-                "fat_g": 2.7,
-                "fiber_g": 0.6,
-                "sugar_g": 0.8,
-                "sodium_mg": 298.7,
+                "carbs_g": 8.7,
+                "fat_g": 1.7,
+                "fiber_g": 0.9,
+                "sugar_g": 0.9,
+                "sodium_mg": 291.5,
                 "serving": "6 fl oz",
-                "sat_fat_g": 0.6,
-                "cholesterol_mg": 9.4,
-                "calcium_mg": 20.8,
-                "iron_mg": 0.5,
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 13.4,
+                "calcium_mg": 32.3,
+                "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 2.0,
+                "vitamin_c_mg": 2.1,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 59.0
+                "vitamin_a_iu": 119.9
               },
               "allergens": [],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1821_122168_M34443_1_470"
+              "source_id": "1821_122168_M34446_1_41039"
             },
             {
-              "name": "Cheddar Cauliflower Soup",
+              "name": "Vegetable Soup",
               "station": "Soups ",
               "station_type": "side",
-              "dish_key": "uci:cheddar-cauliflower-soup",
+              "dish_key": "uci:vegetable-soup",
               "nutrition": {
-                "kcal": 185.5,
-                "protein_g": 7.2,
-                "carbs_g": 12.4,
-                "fat_g": 12.4,
-                "fiber_g": 1.1,
-                "sugar_g": 4.2,
-                "sodium_mg": 318.8,
+                "kcal": 76.1,
+                "protein_g": 1.8,
+                "carbs_g": 13.0,
+                "fat_g": 2.3,
+                "fiber_g": 1.5,
+                "sugar_g": 2.3,
+                "sodium_mg": 293.0,
                 "serving": "6 fl oz",
-                "sat_fat_g": 6.0,
-                "cholesterol_mg": 18.3,
-                "calcium_mg": 193.4,
-                "iron_mg": 0.6,
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 22.3,
+                "iron_mg": 0.4,
                 "potassium_mg": null,
-                "vitamin_c_mg": 17.7,
+                "vitamin_c_mg": 10.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 142.9
+                "vitamin_a_iu": 61.8
               },
-              "allergens": [
-                "milk",
-                "soy",
-                "wheat"
-              ],
+              "allergens": [],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1821_122168_M34427_1_22516"
+              "source_id": "1821_122168_M34448_1_17595"
             },
             {
               "name": "Dinner Roll",
@@ -3074,6 +3306,39 @@
               "source_id": "1821_122168_M35609_1_26587"
             },
             {
+              "name": "Tofu-Potato Hash",
+              "station": "The Twisted Root",
+              "station_type": "main",
+              "dish_key": "uci:tofu-potato-hash",
+              "nutrition": {
+                "kcal": 135.4,
+                "protein_g": 8.5,
+                "carbs_g": 11.8,
+                "fat_g": 6.2,
+                "fiber_g": 2.7,
+                "sugar_g": 2.7,
+                "sodium_mg": 289.0,
+                "serving": "1 serving",
+                "sat_fat_g": 1.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 64.5,
+                "iron_mg": 1.1,
+                "potassium_mg": null,
+                "vitamin_c_mg": 17.1,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 5.2
+              },
+              "allergens": [
+                "soy"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M21908_1_16066"
+            },
+            {
               "name": "Bacon",
               "station": "Grubb",
               "station_type": "main",
@@ -3105,37 +3370,6 @@
               "source_id": "1821_122168_M9519_1_10921"
             },
             {
-              "name": "Hash Brown Potato Patty",
-              "station": "Grubb",
-              "station_type": "main",
-              "dish_key": "uci:hash-brown-potato-patty",
-              "nutrition": {
-                "kcal": 100.6,
-                "protein_g": 0.9,
-                "carbs_g": 11.6,
-                "fat_g": 6.1,
-                "fiber_g": 1.0,
-                "sugar_g": 0.5,
-                "sodium_mg": 264.3,
-                "serving": "1 each",
-                "sat_fat_g": 0.8,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 6.8,
-                "iron_mg": 0.2,
-                "potassium_mg": null,
-                "vitamin_c_mg": 4.0,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 0.3
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M10583_1_48526"
-            },
-            {
               "name": "Danish Pastry",
               "station": "Honeycakes",
               "station_type": "main",
@@ -3165,6 +3399,41 @@
               ],
               "carbon_kg": null,
               "source_id": "1821_122168_M20278_1_13971"
+            },
+            {
+              "name": "Iced Cinnamon Roll",
+              "station": "Honeycakes",
+              "station_type": "main",
+              "dish_key": "uci:iced-cinnamon-roll",
+              "nutrition": {
+                "kcal": 202.1,
+                "protein_g": 3.0,
+                "carbs_g": 30.8,
+                "fat_g": 7.7,
+                "fiber_g": 0.8,
+                "sugar_g": 16.1,
+                "sodium_mg": 245.3,
+                "serving": "1 roll",
+                "sat_fat_g": 4.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 1.3,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk",
+                "soy",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M16738_1_37395"
             },
             {
               "name": "Assorted Muffin UCI",
@@ -3202,58 +3471,27 @@
               "source_id": "1821_122168_L397529_1_467499"
             },
             {
-              "name": "Croissant",
-              "station": "Honeycakes",
-              "station_type": "main",
-              "dish_key": "uci:croissant",
-              "nutrition": {
-                "kcal": 370.8,
-                "protein_g": 8.5,
-                "carbs_g": 47.6,
-                "fat_g": 17.0,
-                "fiber_g": 1.2,
-                "sugar_g": 7.1,
-                "sodium_mg": 425.2,
-                "serving": "1 each",
-                "sat_fat_g": 9.4,
-                "cholesterol_mg": 41.7,
-                "calcium_mg": 23.8,
-                "iron_mg": 3.0,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M35964_1_7802"
-            },
-            {
-              "name": "Overnight Strawberry Oats",
+              "name": "Apple  Cinnamon Overnight Oats",
               "station": "The Farm Stand- Salad",
               "station_type": "bar",
-              "dish_key": "uci:overnight-strawberry-oats",
+              "dish_key": "uci:apple-cinnamon-overnight-oats",
               "nutrition": {
-                "kcal": 168.3,
-                "protein_g": 7.6,
-                "carbs_g": 33.3,
-                "fat_g": 1.6,
-                "fiber_g": 2.5,
-                "sugar_g": 21.0,
-                "sodium_mg": 76.6,
+                "kcal": 186.5,
+                "protein_g": 8.4,
+                "carbs_g": 32.6,
+                "fat_g": 3.6,
+                "fiber_g": 4.0,
+                "sugar_g": 20.4,
+                "sodium_mg": 84.3,
                 "serving": "4 fl oz",
-                "sat_fat_g": 0.5,
-                "cholesterol_mg": 3.6,
-                "calcium_mg": 94.1,
-                "iron_mg": 1.0,
+                "sat_fat_g": 0.9,
+                "cholesterol_mg": 5.0,
+                "calcium_mg": 143.2,
+                "iron_mg": 1.1,
                 "potassium_mg": null,
-                "vitamin_c_mg": 24.2,
+                "vitamin_c_mg": 1.6,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 13.4
+                "vitamin_a_iu": 23.2
               },
               "allergens": [
                 "milk"
@@ -3261,7 +3499,7 @@
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1821_122168_M39593_1_9157"
+              "source_id": "1821_122168_A9644_1_365756"
             }
           ]
         },
@@ -3304,6 +3542,40 @@
               ],
               "carbon_kg": null,
               "source_id": "1821_122168_M40391_1_28974"
+            },
+            {
+              "name": "Grilled Vegetable Pizza",
+              "station": "Hearth",
+              "station_type": "main",
+              "dish_key": "uci:grilled-vegetable-pizza",
+              "nutrition": {
+                "kcal": 363.9,
+                "protein_g": 14.8,
+                "carbs_g": 47.7,
+                "fat_g": 13.0,
+                "fiber_g": 2.5,
+                "sugar_g": 4.5,
+                "sodium_mg": 815.3,
+                "serving": "N/A cut",
+                "sat_fat_g": 6.8,
+                "cholesterol_mg": 25.5,
+                "calcium_mg": 190.7,
+                "iron_mg": 3.1,
+                "potassium_mg": null,
+                "vitamin_c_mg": 20.8,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 131.2
+              },
+              "allergens": [
+                "milk",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M40472_1_14469"
             },
             {
               "name": "Pepperoni Pizza",
@@ -3577,66 +3849,62 @@
               "source_id": "1821_122168_M9879_1_19500"
             },
             {
-              "name": "Beef & Rice Soup",
+              "name": "Chicken & Rice Soup Florentine",
               "station": "Soups ",
               "station_type": "side",
-              "dish_key": "uci:beef-rice-soup",
+              "dish_key": "uci:chicken-rice-soup-florentine",
               "nutrition": {
-                "kcal": 76.0,
+                "kcal": 68.7,
                 "protein_g": 4.7,
-                "carbs_g": 7.7,
-                "fat_g": 2.7,
-                "fiber_g": 0.6,
-                "sugar_g": 0.8,
-                "sodium_mg": 298.7,
+                "carbs_g": 8.7,
+                "fat_g": 1.7,
+                "fiber_g": 0.9,
+                "sugar_g": 0.9,
+                "sodium_mg": 291.5,
                 "serving": "6 fl oz",
-                "sat_fat_g": 0.6,
-                "cholesterol_mg": 9.4,
-                "calcium_mg": 20.8,
-                "iron_mg": 0.5,
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 13.4,
+                "calcium_mg": 32.3,
+                "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 2.0,
+                "vitamin_c_mg": 2.1,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 59.0
+                "vitamin_a_iu": 119.9
               },
               "allergens": [],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1821_122168_M34443_1_470"
+              "source_id": "1821_122168_M34446_1_41039"
             },
             {
-              "name": "Cheddar Cauliflower Soup",
+              "name": "Vegetable Soup",
               "station": "Soups ",
               "station_type": "side",
-              "dish_key": "uci:cheddar-cauliflower-soup",
+              "dish_key": "uci:vegetable-soup",
               "nutrition": {
-                "kcal": 185.5,
-                "protein_g": 7.2,
-                "carbs_g": 12.4,
-                "fat_g": 12.4,
-                "fiber_g": 1.1,
-                "sugar_g": 4.2,
-                "sodium_mg": 318.8,
+                "kcal": 76.1,
+                "protein_g": 1.8,
+                "carbs_g": 13.0,
+                "fat_g": 2.3,
+                "fiber_g": 1.5,
+                "sugar_g": 2.3,
+                "sodium_mg": 293.0,
                 "serving": "6 fl oz",
-                "sat_fat_g": 6.0,
-                "cholesterol_mg": 18.3,
-                "calcium_mg": 193.4,
-                "iron_mg": 0.6,
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 22.3,
+                "iron_mg": 0.4,
                 "potassium_mg": null,
-                "vitamin_c_mg": 17.7,
+                "vitamin_c_mg": 10.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 142.9
+                "vitamin_a_iu": 61.8
               },
-              "allergens": [
-                "milk",
-                "soy",
-                "wheat"
-              ],
+              "allergens": [],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1821_122168_M34427_1_22516"
+              "source_id": "1821_122168_M34448_1_17595"
             },
             {
               "name": "Dinner Roll",
@@ -3846,35 +4114,37 @@
               "source_id": "1821_122168_L396704_1_543742"
             },
             {
-              "name": "Southwest Roasted Corn",
+              "name": "Seasoned Corn",
               "station": "Grubb",
               "station_type": "main",
-              "dish_key": "uci:southwest-roasted-corn",
+              "dish_key": "uci:seasoned-corn",
               "nutrition": {
-                "kcal": 109.1,
-                "protein_g": 3.0,
-                "carbs_g": 20.9,
-                "fat_g": 3.0,
-                "fiber_g": 2.1,
-                "sugar_g": 2.6,
-                "sodium_mg": 52.8,
+                "kcal": 107.8,
+                "protein_g": 2.7,
+                "carbs_g": 18.4,
+                "fat_g": 4.0,
+                "fiber_g": 1.9,
+                "sugar_g": 2.2,
+                "sodium_mg": 71.5,
                 "serving": "N/A cup",
-                "sat_fat_g": 0.4,
+                "sat_fat_g": 1.5,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 4.6,
-                "iron_mg": 0.5,
+                "calcium_mg": 3.6,
+                "iron_mg": 0.4,
                 "potassium_mg": null,
-                "vitamin_c_mg": 6.4,
+                "vitamin_c_mg": 5.7,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 9.9
+                "vitamin_a_iu": 52.9
               },
-              "allergens": [],
+              "allergens": [
+                "soy"
+              ],
               "diets": [],
               "tags": [
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1821_122168_M10569_1_28915"
+              "source_id": "1821_122168_M10180_1_16970"
             },
             {
               "name": "Vegetarian Baked Beans",
@@ -4003,6 +4273,40 @@
               ],
               "carbon_kg": null,
               "source_id": "1821_122168_M40391_1_28974"
+            },
+            {
+              "name": "Grilled Vegetable Pizza",
+              "station": "Hearth",
+              "station_type": "main",
+              "dish_key": "uci:grilled-vegetable-pizza",
+              "nutrition": {
+                "kcal": 363.9,
+                "protein_g": 14.8,
+                "carbs_g": 47.7,
+                "fat_g": 13.0,
+                "fiber_g": 2.5,
+                "sugar_g": 4.5,
+                "sodium_mg": 815.3,
+                "serving": "N/A cut",
+                "sat_fat_g": 6.8,
+                "cholesterol_mg": 25.5,
+                "calcium_mg": 190.7,
+                "iron_mg": 3.1,
+                "potassium_mg": null,
+                "vitamin_c_mg": 20.8,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 131.2
+              },
+              "allergens": [
+                "milk",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M40472_1_14469"
             },
             {
               "name": "Pepperoni Pizza",
@@ -4373,66 +4677,62 @@
               "source_id": "1821_122168_M10134_1_34415"
             },
             {
-              "name": "Beef & Rice Soup",
+              "name": "Chicken & Rice Soup Florentine",
               "station": "Soups ",
               "station_type": "side",
-              "dish_key": "uci:beef-rice-soup",
+              "dish_key": "uci:chicken-rice-soup-florentine",
               "nutrition": {
-                "kcal": 76.0,
+                "kcal": 68.7,
                 "protein_g": 4.7,
-                "carbs_g": 7.7,
-                "fat_g": 2.7,
-                "fiber_g": 0.6,
-                "sugar_g": 0.8,
-                "sodium_mg": 298.7,
+                "carbs_g": 8.7,
+                "fat_g": 1.7,
+                "fiber_g": 0.9,
+                "sugar_g": 0.9,
+                "sodium_mg": 291.5,
                 "serving": "6 fl oz",
-                "sat_fat_g": 0.6,
-                "cholesterol_mg": 9.4,
-                "calcium_mg": 20.8,
-                "iron_mg": 0.5,
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 13.4,
+                "calcium_mg": 32.3,
+                "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 2.0,
+                "vitamin_c_mg": 2.1,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 59.0
+                "vitamin_a_iu": 119.9
               },
               "allergens": [],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1821_122168_M34443_1_470"
+              "source_id": "1821_122168_M34446_1_41039"
             },
             {
-              "name": "Cheddar Cauliflower Soup",
+              "name": "Vegetable Soup",
               "station": "Soups ",
               "station_type": "side",
-              "dish_key": "uci:cheddar-cauliflower-soup",
+              "dish_key": "uci:vegetable-soup",
               "nutrition": {
-                "kcal": 185.5,
-                "protein_g": 7.2,
-                "carbs_g": 12.4,
-                "fat_g": 12.4,
-                "fiber_g": 1.1,
-                "sugar_g": 4.2,
-                "sodium_mg": 318.8,
+                "kcal": 76.1,
+                "protein_g": 1.8,
+                "carbs_g": 13.0,
+                "fat_g": 2.3,
+                "fiber_g": 1.5,
+                "sugar_g": 2.3,
+                "sodium_mg": 293.0,
                 "serving": "6 fl oz",
-                "sat_fat_g": 6.0,
-                "cholesterol_mg": 18.3,
-                "calcium_mg": 193.4,
-                "iron_mg": 0.6,
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 22.3,
+                "iron_mg": 0.4,
                 "potassium_mg": null,
-                "vitamin_c_mg": 17.7,
+                "vitamin_c_mg": 10.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 142.9
+                "vitamin_a_iu": 61.8
               },
-              "allergens": [
-                "milk",
-                "soy",
-                "wheat"
-              ],
+              "allergens": [],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1821_122168_M34427_1_22516"
+              "source_id": "1821_122168_M34448_1_17595"
             },
             {
               "name": "Dinner Roll",
@@ -4646,27 +4946,27 @@
           "end": "20:30",
           "items": [
             {
-              "name": "Beef & Mushroom Pot Roast",
+              "name": "Rotisserie-Style Chicken",
               "station": "Compass",
               "station_type": "main",
-              "dish_key": "uci:beef-mushroom-pot-roast",
+              "dish_key": "uci:rotisserie-style-chicken",
               "nutrition": {
-                "kcal": 204.4,
-                "protein_g": 26.6,
-                "carbs_g": 6.8,
-                "fat_g": 7.1,
-                "fiber_g": 1.2,
-                "sugar_g": 2.4,
-                "sodium_mg": 546.6,
-                "serving": "1 serving",
-                "sat_fat_g": 2.0,
-                "cholesterol_mg": 63.8,
-                "calcium_mg": 26.1,
-                "iron_mg": 2.1,
+                "kcal": 262.7,
+                "protein_g": 22.6,
+                "carbs_g": 0.6,
+                "fat_g": 18.2,
+                "fiber_g": 0.2,
+                "sugar_g": 0.0,
+                "sodium_mg": 307.9,
+                "serving": "2 piece",
+                "sat_fat_g": 5.2,
+                "cholesterol_mg": 90.6,
+                "calcium_mg": 16.8,
+                "iron_mg": 1.2,
                 "potassium_mg": null,
-                "vitamin_c_mg": 3.4,
+                "vitamin_c_mg": 1.9,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 7.7
+                "vitamin_a_iu": null
               },
               "allergens": [],
               "diets": [],
@@ -4675,61 +4975,30 @@
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1821_122168_M34754_1_24742"
+              "source_id": "1821_122168_M32248_1_28766"
             },
             {
-              "name": "Steamed Corn",
+              "name": "Collard Greens",
               "station": "Compass",
               "station_type": "main",
-              "dish_key": "uci:steamed-corn",
+              "dish_key": "uci:collard-greens",
               "nutrition": {
-                "kcal": 78.2,
-                "protein_g": 2.7,
-                "carbs_g": 18.4,
-                "fat_g": 0.7,
-                "fiber_g": 1.9,
-                "sugar_g": 2.2,
-                "sodium_mg": 2.7,
+                "kcal": 46.5,
+                "protein_g": 2.6,
+                "carbs_g": 7.2,
+                "fat_g": 1.5,
+                "fiber_g": 3.5,
+                "sugar_g": 0.6,
+                "sodium_mg": 137.0,
                 "serving": "N/A cup",
-                "sat_fat_g": 0.1,
+                "sat_fat_g": 0.2,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 3.6,
-                "iron_mg": 0.4,
-                "potassium_mg": null,
-                "vitamin_c_mg": 5.7,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 8.9
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M39035_1_41780"
-            },
-            {
-              "name": "Roasted Garlic Rice",
-              "station": "Compass",
-              "station_type": "main",
-              "dish_key": "uci:roasted-garlic-rice",
-              "nutrition": {
-                "kcal": 137.2,
-                "protein_g": 3.0,
-                "carbs_g": 27.9,
-                "fat_g": 1.4,
-                "fiber_g": 0.8,
-                "sugar_g": 0.0,
-                "sodium_mg": 71.7,
-                "serving": "N/A cup",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 30.0,
+                "calcium_mg": 183.2,
                 "iron_mg": 1.0,
                 "potassium_mg": null,
-                "vitamin_c_mg": 1.1,
+                "vitamin_c_mg": 36.8,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 0.0
+                "vitamin_a_iu": 410.7
               },
               "allergens": [],
               "diets": [],
@@ -4737,7 +5006,38 @@
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1821_122168_M40821_1_8451"
+              "source_id": "1821_122168_M10216_1_29504"
+            },
+            {
+              "name": "Red Beans & Rice",
+              "station": "Compass",
+              "station_type": "main",
+              "dish_key": "uci:red-beans-rice",
+              "nutrition": {
+                "kcal": 128.8,
+                "protein_g": 4.0,
+                "carbs_g": 26.8,
+                "fat_g": 0.7,
+                "fiber_g": 2.5,
+                "sugar_g": 0.8,
+                "sodium_mg": 139.3,
+                "serving": "N/A cup",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 31.4,
+                "iron_mg": 1.4,
+                "potassium_mg": null,
+                "vitamin_c_mg": 6.4,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 1.2
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M40920_1_3816"
             },
             {
               "name": "Grilled BBQ Pork Chops",
@@ -4868,6 +5168,40 @@
               ],
               "carbon_kg": null,
               "source_id": "1821_122168_M40391_1_28974"
+            },
+            {
+              "name": "Grilled Vegetable Pizza",
+              "station": "Hearth",
+              "station_type": "main",
+              "dish_key": "uci:grilled-vegetable-pizza",
+              "nutrition": {
+                "kcal": 363.9,
+                "protein_g": 14.8,
+                "carbs_g": 47.7,
+                "fat_g": 13.0,
+                "fiber_g": 2.5,
+                "sugar_g": 4.5,
+                "sodium_mg": 815.3,
+                "serving": "N/A cut",
+                "sat_fat_g": 6.8,
+                "cholesterol_mg": 25.5,
+                "calcium_mg": 190.7,
+                "iron_mg": 3.1,
+                "potassium_mg": null,
+                "vitamin_c_mg": 20.8,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 131.2
+              },
+              "allergens": [
+                "milk",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M40472_1_14469"
             },
             {
               "name": "Pepperoni Pizza",
@@ -5175,66 +5509,62 @@
               "source_id": "1821_122168_M33406_1_17820"
             },
             {
-              "name": "Beef & Rice Soup",
+              "name": "Chicken & Rice Soup Florentine",
               "station": "Soups ",
               "station_type": "side",
-              "dish_key": "uci:beef-rice-soup",
+              "dish_key": "uci:chicken-rice-soup-florentine",
               "nutrition": {
-                "kcal": 76.0,
+                "kcal": 68.7,
                 "protein_g": 4.7,
-                "carbs_g": 7.7,
-                "fat_g": 2.7,
-                "fiber_g": 0.6,
-                "sugar_g": 0.8,
-                "sodium_mg": 298.7,
+                "carbs_g": 8.7,
+                "fat_g": 1.7,
+                "fiber_g": 0.9,
+                "sugar_g": 0.9,
+                "sodium_mg": 291.5,
                 "serving": "6 fl oz",
-                "sat_fat_g": 0.6,
-                "cholesterol_mg": 9.4,
-                "calcium_mg": 20.8,
-                "iron_mg": 0.5,
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 13.4,
+                "calcium_mg": 32.3,
+                "iron_mg": 0.6,
                 "potassium_mg": null,
-                "vitamin_c_mg": 2.0,
+                "vitamin_c_mg": 2.1,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 59.0
+                "vitamin_a_iu": 119.9
               },
               "allergens": [],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1821_122168_M34443_1_470"
+              "source_id": "1821_122168_M34446_1_41039"
             },
             {
-              "name": "Cheddar Cauliflower Soup",
+              "name": "Vegetable Soup",
               "station": "Soups ",
               "station_type": "side",
-              "dish_key": "uci:cheddar-cauliflower-soup",
+              "dish_key": "uci:vegetable-soup",
               "nutrition": {
-                "kcal": 185.5,
-                "protein_g": 7.2,
-                "carbs_g": 12.4,
-                "fat_g": 12.4,
-                "fiber_g": 1.1,
-                "sugar_g": 4.2,
-                "sodium_mg": 318.8,
+                "kcal": 76.1,
+                "protein_g": 1.8,
+                "carbs_g": 13.0,
+                "fat_g": 2.3,
+                "fiber_g": 1.5,
+                "sugar_g": 2.3,
+                "sodium_mg": 293.0,
                 "serving": "6 fl oz",
-                "sat_fat_g": 6.0,
-                "cholesterol_mg": 18.3,
-                "calcium_mg": 193.4,
-                "iron_mg": 0.6,
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 22.3,
+                "iron_mg": 0.4,
                 "potassium_mg": null,
-                "vitamin_c_mg": 17.7,
+                "vitamin_c_mg": 10.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 142.9
+                "vitamin_a_iu": 61.8
               },
-              "allergens": [
-                "milk",
-                "soy",
-                "wheat"
-              ],
+              "allergens": [],
               "diets": [],
               "tags": [],
               "carbon_kg": null,
-              "source_id": "1821_122168_M34427_1_22516"
+              "source_id": "1821_122168_M34448_1_17595"
             },
             {
               "name": "Dinner Roll",

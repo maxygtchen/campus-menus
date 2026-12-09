@@ -1,7 +1,7 @@
 {
   "school": "uci",
   "date": "2026-12-09",
-  "scraped_at": "2026-12-08T08:13:09+00:00",
+  "scraped_at": "2026-12-09T00:11:16+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -1749,6 +1749,41 @@
               "source_id": "1923_101628_M34864_1_2837"
             },
             {
+              "name": "Cheese Ravioli",
+              "station": "Noodle Bar",
+              "station_type": "main",
+              "dish_key": "uci:cheese-ravioli",
+              "nutrition": {
+                "kcal": 129.2,
+                "protein_g": 6.2,
+                "carbs_g": 15.8,
+                "fat_g": 4.5,
+                "fiber_g": 0.5,
+                "sugar_g": 0.9,
+                "sodium_mg": 195.4,
+                "serving": "2 each",
+                "sat_fat_g": 2.7,
+                "cholesterol_mg": 25.3,
+                "calcium_mg": 96.8,
+                "iron_mg": 0.8,
+                "potassium_mg": null,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk",
+                "egg",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M3918_1_30061"
+            },
+            {
               "name": "Chicken Noodle Soup",
               "station": "Soups",
               "station_type": "side",
@@ -3247,6 +3282,37 @@
               "source_id": "1821_122168_M14647_1_35801"
             },
             {
+              "name": "Hash Brown Potato Patty",
+              "station": "Grubb",
+              "station_type": "main",
+              "dish_key": "uci:hash-brown-potato-patty",
+              "nutrition": {
+                "kcal": 100.6,
+                "protein_g": 0.9,
+                "carbs_g": 11.6,
+                "fat_g": 6.1,
+                "fiber_g": 1.0,
+                "sugar_g": 0.5,
+                "sodium_mg": 264.3,
+                "serving": "1 each",
+                "sat_fat_g": 0.8,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 6.8,
+                "iron_mg": 0.2,
+                "potassium_mg": null,
+                "vitamin_c_mg": 4.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 0.3
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M10583_1_48526"
+            },
+            {
               "name": "French Toast Sticks",
               "station": "Grubb",
               "station_type": "main",
@@ -3917,36 +3983,101 @@
           "end": "14:30",
           "items": [
             {
-              "name": "Mediterranean Pot Roast",
-              "station": "Compass",
+              "name": "Spicy Plant-Based Chicken Tenders",
+              "station": "The Twisted Root",
               "station_type": "main",
-              "dish_key": "uci:mediterranean-pot-roast",
+              "dish_key": "uci:spicy-plant-based-chicken-tenders",
               "nutrition": {
-                "kcal": 207.3,
-                "protein_g": 26.1,
-                "carbs_g": 8.7,
-                "fat_g": 7.4,
-                "fiber_g": 2.3,
-                "sugar_g": 3.9,
-                "sodium_mg": 469.2,
-                "serving": "1 serving",
-                "sat_fat_g": 1.8,
-                "cholesterol_mg": 62.6,
-                "calcium_mg": 43.3,
-                "iron_mg": 3.4,
+                "kcal": 396.6,
+                "protein_g": 32.7,
+                "carbs_g": 39.7,
+                "fat_g": 13.9,
+                "fiber_g": 6.5,
+                "sugar_g": 1.8,
+                "sodium_mg": 2071.7,
+                "serving": "3 each",
+                "sat_fat_g": 2.1,
+                "cholesterol_mg": 0.3,
+                "calcium_mg": 173.0,
+                "iron_mg": 3.9,
                 "potassium_mg": null,
-                "vitamin_c_mg": 24.0,
+                "vitamin_c_mg": 0.3,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 42.4
+                "vitamin_a_iu": 0.0
               },
-              "allergens": [],
+              "allergens": [
+                "soy",
+                "wheat"
+              ],
               "diets": [],
               "tags": [
                 "high_protein",
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1821_122168_M40817_1_20264"
+              "source_id": "1821_122168_M39931_1_26211"
+            },
+            {
+              "name": "Plant-Based Mac & Cheese",
+              "station": "The Twisted Root",
+              "station_type": "main",
+              "dish_key": "uci:plant-based-mac-cheese",
+              "nutrition": {
+                "kcal": 204.5,
+                "protein_g": 5.6,
+                "carbs_g": 28.3,
+                "fat_g": 8.2,
+                "fiber_g": 2.8,
+                "sugar_g": 3.1,
+                "sodium_mg": 367.3,
+                "serving": "N/A cup",
+                "sat_fat_g": 4.3,
+                "cholesterol_mg": 0.4,
+                "calcium_mg": 282.6,
+                "iron_mg": 1.4,
+                "potassium_mg": null,
+                "vitamin_c_mg": 8.3,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 13.6
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_A12942_1_535188"
+            },
+            {
+              "name": "Chicken & Tomato Balti",
+              "station": "Compass",
+              "station_type": "main",
+              "dish_key": "uci:chicken-tomato-balti",
+              "nutrition": {
+                "kcal": 147.9,
+                "protein_g": 17.3,
+                "carbs_g": 4.9,
+                "fat_g": 6.5,
+                "fiber_g": 1.4,
+                "sugar_g": 1.9,
+                "sodium_mg": 273.3,
+                "serving": "1 serving",
+                "sat_fat_g": 1.1,
+                "cholesterol_mg": 77.8,
+                "calcium_mg": 24.4,
+                "iron_mg": 1.4,
+                "potassium_mg": null,
+                "vitamin_c_mg": 8.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 28.1
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M40906_1_25299"
             },
             {
               "name": "Steamed Veggies",
@@ -4009,72 +4140,6 @@
               ],
               "carbon_kg": null,
               "source_id": "1821_122168_M40821_1_8451"
-            },
-            {
-              "name": "Spicy Plant-Based Chicken Tenders",
-              "station": "The Twisted Root",
-              "station_type": "main",
-              "dish_key": "uci:spicy-plant-based-chicken-tenders",
-              "nutrition": {
-                "kcal": 396.6,
-                "protein_g": 32.7,
-                "carbs_g": 39.7,
-                "fat_g": 13.9,
-                "fiber_g": 6.5,
-                "sugar_g": 1.8,
-                "sodium_mg": 2071.7,
-                "serving": "3 each",
-                "sat_fat_g": 2.1,
-                "cholesterol_mg": 0.3,
-                "calcium_mg": 173.0,
-                "iron_mg": 3.9,
-                "potassium_mg": null,
-                "vitamin_c_mg": 0.3,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "soy",
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [
-                "high_protein",
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M39931_1_26211"
-            },
-            {
-              "name": "Oven Roasted Carrots",
-              "station": "The Twisted Root",
-              "station_type": "main",
-              "dish_key": "uci:oven-roasted-carrots",
-              "nutrition": {
-                "kcal": 75.7,
-                "protein_g": 1.3,
-                "carbs_g": 13.0,
-                "fat_g": 2.6,
-                "fiber_g": 3.8,
-                "sugar_g": 6.4,
-                "sodium_mg": 184.2,
-                "serving": "2 ozw",
-                "sat_fat_g": 0.3,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 45.8,
-                "iron_mg": 0.5,
-                "potassium_mg": null,
-                "vitamin_c_mg": 8.4,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 1119.9
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M34605_1_22307"
             },
             {
               "name": "Grilled Zucchini Squash",
@@ -4347,40 +4412,6 @@
               "source_id": "1821_122168_M9879_1_19500"
             },
             {
-              "name": "Cheese Quesadilla",
-              "station": "Crossroads",
-              "station_type": "main",
-              "dish_key": "uci:cheese-quesadilla",
-              "nutrition": {
-                "kcal": 517.8,
-                "protein_g": 23.1,
-                "carbs_g": 36.3,
-                "fat_g": 31.4,
-                "fiber_g": 1.2,
-                "sugar_g": 1.1,
-                "sodium_mg": 918.9,
-                "serving": "2 each",
-                "sat_fat_g": 17.0,
-                "cholesterol_mg": 81.6,
-                "calcium_mg": 722.0,
-                "iron_mg": 2.1,
-                "potassium_mg": null,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 272.2
-              },
-              "allergens": [
-                "milk",
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [
-                "high_protein"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M20732_1_3218"
-            },
-            {
               "name": "Spicy Vegetable Lo Mein",
               "station": "Saute ",
               "station_type": "main",
@@ -4414,6 +4445,40 @@
               ],
               "carbon_kg": null,
               "source_id": "1821_122168_M16559_1_13812"
+            },
+            {
+              "name": "Shrimp & Garlic Saute",
+              "station": "Saute ",
+              "station_type": "main",
+              "dish_key": "uci:shrimp-garlic-saute",
+              "nutrition": {
+                "kcal": 376.9,
+                "protein_g": 52.8,
+                "carbs_g": 9.8,
+                "fat_g": 13.7,
+                "fiber_g": 1.4,
+                "sugar_g": 2.1,
+                "sodium_mg": 3442.8,
+                "serving": "1 pound",
+                "sat_fat_g": 1.5,
+                "cholesterol_mg": 405.2,
+                "calcium_mg": 179.3,
+                "iron_mg": 0.8,
+                "potassium_mg": null,
+                "vitamin_c_mg": 18.9,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 30.2
+              },
+              "allergens": [
+                "shellfish"
+              ],
+              "diets": [],
+              "tags": [
+                "high_protein",
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M3259_1_36783"
             },
             {
               "name": "Barley Vegetable Soup",
@@ -4653,27 +4718,59 @@
           "end": "20:30",
           "items": [
             {
-              "name": "Red Beans & Rice",
+              "name": "Beef & Mushroom Pot Roast",
               "station": "Compass",
               "station_type": "main",
-              "dish_key": "uci:red-beans-rice",
+              "dish_key": "uci:beef-mushroom-pot-roast",
               "nutrition": {
-                "kcal": 128.8,
-                "protein_g": 4.0,
-                "carbs_g": 26.8,
-                "fat_g": 0.7,
-                "fiber_g": 2.5,
-                "sugar_g": 0.8,
-                "sodium_mg": 139.3,
+                "kcal": 204.4,
+                "protein_g": 26.6,
+                "carbs_g": 6.8,
+                "fat_g": 7.1,
+                "fiber_g": 1.2,
+                "sugar_g": 2.4,
+                "sodium_mg": 546.6,
+                "serving": "1 serving",
+                "sat_fat_g": 2.0,
+                "cholesterol_mg": 63.8,
+                "calcium_mg": 26.1,
+                "iron_mg": 2.1,
+                "potassium_mg": null,
+                "vitamin_c_mg": 3.4,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 7.7
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "high_protein",
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M34754_1_24742"
+            },
+            {
+              "name": "Roasted Garlic Rice",
+              "station": "Compass",
+              "station_type": "main",
+              "dish_key": "uci:roasted-garlic-rice",
+              "nutrition": {
+                "kcal": 137.2,
+                "protein_g": 3.0,
+                "carbs_g": 27.9,
+                "fat_g": 1.4,
+                "fiber_g": 0.8,
+                "sugar_g": 0.0,
+                "sodium_mg": 71.7,
                 "serving": "N/A cup",
                 "sat_fat_g": 0.1,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 31.4,
-                "iron_mg": 1.4,
+                "calcium_mg": 30.0,
+                "iron_mg": 1.0,
                 "potassium_mg": null,
-                "vitamin_c_mg": 6.4,
+                "vitamin_c_mg": 1.1,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 1.2
+                "vitamin_a_iu": 0.0
               },
               "allergens": [],
               "diets": [],
@@ -4681,38 +4778,7 @@
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1821_122168_M40920_1_3816"
-            },
-            {
-              "name": "Chicken Taquito-UCI",
-              "station": "Saute ",
-              "station_type": "main",
-              "dish_key": "uci:chicken-taquito-uci",
-              "nutrition": {
-                "kcal": 147.9,
-                "protein_g": 4.8,
-                "carbs_g": 18.8,
-                "fat_g": 6.4,
-                "fiber_g": 2.0,
-                "sugar_g": 0.8,
-                "sodium_mg": 319.8,
-                "serving": "2 each",
-                "sat_fat_g": 1.0,
-                "cholesterol_mg": 10.0,
-                "calcium_mg": 31.2,
-                "iron_mg": 0.7,
-                "potassium_mg": null,
-                "vitamin_c_mg": 0.7,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 28.8
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_L398332_1_466021"
+              "source_id": "1821_122168_M40821_1_8451"
             },
             {
               "name": "Beef Teriyaki",

@@ -1,7 +1,7 @@
 {
   "school": "ucd",
   "date": "2026-12-10",
-  "scraped_at": "2026-12-08T08:12:50+00:00",
+  "scraped_at": "2026-12-09T00:10:59+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -163,10 +163,10 @@
               "source_id": ""
             },
             {
-              "name": "Build Your Own Omelette",
+              "name": "Omelette",
               "station": "Yellow Zone",
               "station_type": "main",
-              "dish_key": "ucd:build-your-own-omelette",
+              "dish_key": "ucd:omelette",
               "nutrition": {
                 "kcal": 97.7,
                 "protein_g": 6.6,
@@ -198,10 +198,10 @@
               "source_id": ""
             },
             {
-              "name": "Build Your Own Veggie Omelette",
+              "name": "Veggie Omelette",
               "station": "Yellow Zone",
               "station_type": "main",
-              "dish_key": "ucd:build-your-own-veggie-omelette",
+              "dish_key": "ucd:veggie-omelette",
               "nutrition": {
                 "kcal": 49.9,
                 "protein_g": 2.1,
@@ -351,10 +351,10 @@
               "source_id": ""
             },
             {
-              "name": "Just Egg - Plant Based",
+              "name": "Just Egg - Plant Based Omelette",
               "station": "Yellow Zone",
               "station_type": "main",
-              "dish_key": "ucd:just-egg-plant-based",
+              "dish_key": "ucd:just-egg-plant-based-omelette",
               "nutrition": {
                 "kcal": 136.6,
                 "protein_g": 9.8,
@@ -379,43 +379,6 @@
               "diets": [
                 "vegan",
                 "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Chia Pudding",
-              "station": "Green Zone",
-              "station_type": "main",
-              "dish_key": "ucd:chia-pudding",
-              "nutrition": {
-                "kcal": 150.0,
-                "protein_g": 2.0,
-                "carbs_g": 17.0,
-                "fat_g": 8.0,
-                "fiber_g": null,
-                "sugar_g": 12.0,
-                "sodium_mg": null,
-                "serving": "100 g",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "tree_nuts",
-                "alcohol"
-              ],
-              "diets": [
-                "vegan"
               ],
               "tags": [
                 "lighter",
@@ -1362,43 +1325,6 @@
               "source_id": ""
             },
             {
-              "name": "Traditional Hummus",
-              "station": "Green Zone",
-              "station_type": "main",
-              "dish_key": "ucd:traditional-hummus",
-              "nutrition": {
-                "kcal": 250.0,
-                "protein_g": 7.1,
-                "carbs_g": 17.9,
-                "fat_g": 16.1,
-                "fiber_g": null,
-                "sugar_g": 3.6,
-                "sodium_mg": null,
-                "serving": "100 g",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "sesame"
-              ],
-              "diets": [
-                "vegan",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
               "name": "Picnic Potato Salad",
               "station": "Green Zone",
               "station_type": "main",
@@ -1651,164 +1577,6 @@
               "tags": [
                 "lighter",
                 "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Dark Chocolate Cranberry Cookie",
-              "station": "Pink Zone",
-              "station_type": "main",
-              "dish_key": "ucd:dark-chocolate-cranberry-cookie",
-              "nutrition": {
-                "kcal": 233.0,
-                "protein_g": 3.0,
-                "carbs_g": 38.8,
-                "fat_g": 8.9,
-                "fiber_g": null,
-                "sugar_g": 14.9,
-                "sodium_mg": null,
-                "serving": "2 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "egg",
-                "wheat",
-                "gluten",
-                "alcohol"
-              ],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Macadamias and White Chocolate Chips Cookie",
-              "station": "Pink Zone",
-              "station_type": "main",
-              "dish_key": "ucd:macadamias-and-white-chocolate-chips-cookie",
-              "nutrition": {
-                "kcal": 241.5,
-                "protein_g": 3.0,
-                "carbs_g": 30.8,
-                "fat_g": 11.9,
-                "fiber_g": null,
-                "sugar_g": 18.9,
-                "sodium_mg": null,
-                "serving": "2 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "egg",
-                "tree_nuts",
-                "wheat",
-                "gluten",
-                "alcohol"
-              ],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Chocolate Chip Cookie",
-              "station": "Pink Zone",
-              "station_type": "main",
-              "dish_key": "ucd:chocolate-chip-cookie",
-              "nutrition": {
-                "kcal": 188.8,
-                "protein_g": 2.3,
-                "carbs_g": 37.8,
-                "fat_g": 10.9,
-                "fiber_g": null,
-                "sugar_g": 24.9,
-                "sodium_mg": null,
-                "serving": "2 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "wheat",
-                "gluten",
-                "alcohol"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Lemon Drop Cookie",
-              "station": "Pink Zone",
-              "station_type": "main",
-              "dish_key": "ucd:lemon-drop-cookie",
-              "nutrition": {
-                "kcal": 155.9,
-                "protein_g": 2.0,
-                "carbs_g": 36.8,
-                "fat_g": 9.9,
-                "fiber_g": null,
-                "sugar_g": 20.9,
-                "sodium_mg": null,
-                "serving": "2 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "wheat",
-                "gluten",
-                "alcohol"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
               ],
               "carbon_kg": null,
               "source_id": ""
