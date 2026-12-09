@@ -1,7 +1,7 @@
 {
   "school": "uci",
   "date": "2026-12-08",
-  "scraped_at": "2026-12-09T00:11:01+00:00",
+  "scraped_at": "2026-12-09T07:41:59+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -1529,40 +1529,6 @@
               "source_id": "1923_101628_M3685_1_526486"
             },
             {
-              "name": "Bow Tie Alfredo with Bacon",
-              "station": "Noodle Bar",
-              "station_type": "main",
-              "dish_key": "uci:bow-tie-alfredo-with-bacon",
-              "nutrition": {
-                "kcal": 320.9,
-                "protein_g": 11.8,
-                "carbs_g": 40.0,
-                "fat_g": 13.3,
-                "fiber_g": 3.7,
-                "sugar_g": 6.7,
-                "sodium_mg": 978.4,
-                "serving": "1 cup",
-                "sat_fat_g": 4.2,
-                "cholesterol_mg": 17.3,
-                "calcium_mg": 156.9,
-                "iron_mg": 1.4,
-                "potassium_mg": null,
-                "vitamin_c_mg": 6.0,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 40.4
-              },
-              "allergens": [
-                "milk",
-                "wheat"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1923_101628_M18660_1_44175"
-            },
-            {
               "name": "Meat Lover's Pizza",
               "station": "Oven",
               "station_type": "main",
@@ -1958,6 +1924,40 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "1923_101628_M33187_1_16363"
+            },
+            {
+              "name": "Bow Tie Alfredo with Bacon",
+              "station": "Noodle Bar",
+              "station_type": "main",
+              "dish_key": "uci:bow-tie-alfredo-with-bacon",
+              "nutrition": {
+                "kcal": 320.9,
+                "protein_g": 11.8,
+                "carbs_g": 40.0,
+                "fat_g": 13.3,
+                "fiber_g": 3.7,
+                "sugar_g": 6.7,
+                "sodium_mg": 978.4,
+                "serving": "1 cup",
+                "sat_fat_g": 4.2,
+                "cholesterol_mg": 17.3,
+                "calcium_mg": 156.9,
+                "iron_mg": 1.4,
+                "potassium_mg": null,
+                "vitamin_c_mg": 6.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 40.4
+              },
+              "allergens": [
+                "milk",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M18660_1_44175"
             }
           ]
         },

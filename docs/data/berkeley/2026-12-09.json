@@ -1,7 +1,7 @@
 {
   "school": "berkeley",
   "date": "2026-12-09",
-  "scraped_at": "2026-12-09T00:10:29+00:00",
+  "scraped_at": "2026-12-09T07:41:25+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -5515,45 +5515,6 @@
               "source_id": "724"
             },
             {
-              "name": "Vegan BBQ \"Beef\" Strips",
-              "station": "Center Plate",
-              "station_type": "main",
-              "dish_key": "berkeley:vegan-bbq-beef-strips",
-              "nutrition": {
-                "kcal": 152.1,
-                "protein_g": 22.7,
-                "carbs_g": 10.4,
-                "fat_g": 5.3,
-                "fiber_g": 1.1,
-                "sugar_g": 4.3,
-                "sodium_mg": 341.1,
-                "serving": "3.57 oz",
-                "sat_fat_g": 0.4,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 56.5,
-                "iron_mg": 2.7,
-                "potassium_mg": 45.0,
-                "vitamin_c_mg": 0.3,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.8
-              },
-              "allergens": [
-                "wheat",
-                "soy",
-                "gluten"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "high_protein",
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.2,
-              "source_id": "1217"
-            },
-            {
               "name": "Steak Fries",
               "station": "Center Plate",
               "station_type": "main",
@@ -5654,6 +5615,42 @@
               ],
               "carbon_kg": 0.1,
               "source_id": "1160"
+            },
+            {
+              "name": "Baked BBQ Tofu",
+              "station": "Center Plate",
+              "station_type": "main",
+              "dish_key": "berkeley:baked-bbq-tofu",
+              "nutrition": {
+                "kcal": 192.1,
+                "protein_g": 18.8,
+                "carbs_g": 16.1,
+                "fat_g": 5.8,
+                "fiber_g": 2.7,
+                "sugar_g": 12.2,
+                "sodium_mg": 300.6,
+                "serving": "4.94 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 260.1,
+                "iron_mg": 0.1,
+                "potassium_mg": 267.9,
+                "vitamin_c_mg": 1.1,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 2.8
+              },
+              "allergens": [
+                "soy"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "1247"
             },
             {
               "name": "Kosher Cacciatore Chicken Breast",
