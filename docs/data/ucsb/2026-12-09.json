@@ -1,7 +1,7 @@
 {
   "school": "ucsb",
   "date": "2026-12-09",
-  "scraped_at": "2026-12-09T07:44:51+00:00",
+  "scraped_at": "2026-12-10T04:20:36+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -2406,10 +2406,10 @@
               "source_id": ""
             },
             {
-              "name": "Philly Cheese Steak Sandwich",
+              "name": "Spinach & Feta Turnover",
               "station": "Blue Plate Special",
               "station_type": "main",
-              "dish_key": "ucsb:philly-cheese-steak-sandwich",
+              "dish_key": "ucsb:spinach-feta-turnover",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2429,8 +2429,12 @@
                 "vitamin_a_iu": null
               },
               "allergens": [],
-              "diets": [],
-              "tags": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
               "carbon_kg": null,
               "source_id": ""
             },

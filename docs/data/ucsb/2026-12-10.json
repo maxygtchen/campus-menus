@@ -1,7 +1,7 @@
 {
   "school": "ucsb",
   "date": "2026-12-10",
-  "scraped_at": "2026-12-09T07:45:04+00:00",
+  "scraped_at": "2026-12-10T04:20:51+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -440,10 +440,10 @@
               "source_id": ""
             },
             {
-              "name": "Sliced Swiss Cheese",
+              "name": "Sliced Pepper Jack Cheese",
               "station": "Deli",
               "station_type": "bar",
-              "dish_key": "ucsb:sliced-swiss-cheese",
+              "dish_key": "ucsb:sliced-pepper-jack-cheese",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2443,10 +2443,10 @@
           "end": "14:30",
           "items": [
             {
-              "name": "Turkey Rice Soup",
+              "name": "Lentil & Brown Rice Soup",
               "station": "Blue Plate Special",
               "station_type": "main",
-              "dish_key": "ucsb:turkey-rice-soup",
+              "dish_key": "ucsb:lentil-brown-rice-soup",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2466,8 +2466,12 @@
                 "vitamin_a_iu": null
               },
               "allergens": [],
-              "diets": [],
-              "tags": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
               "carbon_kg": null,
               "source_id": ""
             },
@@ -8238,10 +8242,10 @@
               "source_id": ""
             },
             {
-              "name": "Yellow Cake with Chocolate Icing",
+              "name": "Mexican Chocolate Cake",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:yellow-cake-with-chocolate-icing",
+              "dish_key": "ucsb:mexican-chocolate-cake",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
