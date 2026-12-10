@@ -1,7 +1,7 @@
 {
   "school": "ucsb",
-  "date": "2026-12-09",
-  "scraped_at": "2026-12-10T04:20:36+00:00",
+  "date": "2026-12-10",
+  "scraped_at": "2026-12-10T11:20:32+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -48,10 +48,10 @@
               "source_id": ""
             },
             {
-              "name": "Banana Walnut Pancake",
+              "name": "Whole Wheat French Toast",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:banana-walnut-pancake",
+              "dish_key": "ucsb:whole-wheat-french-toast",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -81,10 +81,10 @@
               "source_id": ""
             },
             {
-              "name": "Huevos Rancheros",
+              "name": "Egg Turkey Swiss English Muffin Sandwich",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:huevos-rancheros",
+              "dish_key": "ucsb:egg-turkey-swiss-english-muffin-sandwich",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -104,20 +104,16 @@
                 "vitamin_a_iu": null
               },
               "allergens": [],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
+              "diets": [],
+              "tags": [],
               "carbon_kg": null,
               "source_id": ""
             },
             {
-              "name": "Potatoes O'Brien",
+              "name": "Fried Potatoes with Onions",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:potatoes-o-brien",
+              "dish_key": "ucsb:fried-potatoes-with-onions",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -246,10 +242,10 @@
               "source_id": ""
             },
             {
-              "name": "Strawberry Bread",
+              "name": "Danish Pastry",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:strawberry-bread",
+              "dish_key": "ucsb:danish-pastry",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -279,10 +275,10 @@
               "source_id": ""
             },
             {
-              "name": "Lemon Bread",
+              "name": "Banana Walnut Bread",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:lemon-bread",
+              "dish_key": "ucsb:banana-walnut-bread",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -312,10 +308,10 @@
               "source_id": ""
             },
             {
-              "name": "Apple Banana & Carrot Muffin",
+              "name": "Banana Walnut Coffee Cake",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:apple-banana-carrot-muffin",
+              "dish_key": "ucsb:banana-walnut-coffee-cake",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -353,10 +349,10 @@
           "end": "14:30",
           "items": [
             {
-              "name": "Sliced Roast Beef",
+              "name": "Sliced Pastrami",
               "station": "Deli",
               "station_type": "bar",
-              "dish_key": "ucsb:sliced-roast-beef",
+              "dish_key": "ucsb:sliced-pastrami",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -382,10 +378,39 @@
               "source_id": ""
             },
             {
-              "name": "Roasted Vegetables",
+              "name": "Tuna Salad",
               "station": "Deli",
               "station_type": "bar",
-              "dish_key": "ucsb:roasted-vegetables",
+              "dish_key": "ucsb:tuna-salad",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Sliced Cheddar Cheese",
+              "station": "Deli",
+              "station_type": "bar",
+              "dish_key": "ucsb:sliced-cheddar-cheese",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -406,10 +431,10 @@
               },
               "allergens": [],
               "diets": [
-                "vegan"
+                "vegetarian"
               ],
               "tags": [
-                "vegan"
+                "vegetarian"
               ],
               "carbon_kg": null,
               "source_id": ""
@@ -448,10 +473,10 @@
               "source_id": ""
             },
             {
-              "name": "Sliced Smoked Mozzarella",
-              "station": "Deli",
-              "station_type": "bar",
-              "dish_key": "ucsb:sliced-smoked-mozzarella",
+              "name": "Sticky Rice",
+              "station": "Mongolian Grill",
+              "station_type": "main",
+              "dish_key": "ucsb:sticky-rice",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -472,19 +497,19 @@
               },
               "allergens": [],
               "diets": [
-                "vegetarian"
+                "vegan"
               ],
               "tags": [
-                "vegetarian"
+                "vegan"
               ],
               "carbon_kg": null,
               "source_id": ""
             },
             {
-              "name": "Bangers & Mash",
+              "name": "Chicken Stir Fry with Green Beans",
               "station": "Mongolian Grill",
               "station_type": "main",
-              "dish_key": "ucsb:bangers-mash",
+              "dish_key": "ucsb:chicken-stir-fry-with-green-beans",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -510,10 +535,10 @@
               "source_id": ""
             },
             {
-              "name": "Mixed Vegetables",
+              "name": "Spicy Tofu w/Vegetables & Noodles",
               "station": "Mongolian Grill",
               "station_type": "main",
-              "dish_key": "ucsb:mixed-vegetables",
+              "dish_key": "ucsb:spicy-tofu-w-vegetables-noodles",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -543,43 +568,10 @@
               "source_id": ""
             },
             {
-              "name": "Peas & Carrots",
-              "station": "Mongolian Grill",
-              "station_type": "main",
-              "dish_key": "ucsb:peas-carrots",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Smoked Turkey Club Sandwich",
+              "name": "Pork Sisig",
               "station": "Euro",
               "station_type": "main",
-              "dish_key": "ucsb:smoked-turkey-club-sandwich",
+              "dish_key": "ucsb:pork-sisig",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -605,43 +597,10 @@
               "source_id": ""
             },
             {
-              "name": "Vegetable Fried Rice",
+              "name": "Sinangag - Garlic Fried Rice",
               "station": "Euro",
               "station_type": "main",
-              "dish_key": "ucsb:vegetable-fried-rice",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Peas",
-              "station": "Euro",
-              "station_type": "main",
-              "dish_key": "ucsb:peas",
+              "dish_key": "ucsb:sinangag-garlic-fried-rice",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -671,10 +630,76 @@
               "source_id": ""
             },
             {
-              "name": "Chinese Broccoli Salad",
+              "name": "Pinakbet - Veggie Stew",
+              "station": "Euro",
+              "station_type": "main",
+              "dish_key": "ucsb:pinakbet-veggie-stew",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Sauteed Zucchini and Red Pepper",
+              "station": "Euro",
+              "station_type": "main",
+              "dish_key": "ucsb:sauteed-zucchini-and-red-pepper",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Three Bean Salad",
               "station": "Salads",
               "station_type": "bar",
-              "dish_key": "ucsb:chinese-broccoli-salad",
+              "dish_key": "ucsb:three-bean-salad",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -704,10 +729,10 @@
               "source_id": ""
             },
             {
-              "name": "Tossed Antipasta Salad",
+              "name": "Arugula Salad with Goat Cheese",
               "station": "Salads",
               "station_type": "bar",
-              "dish_key": "ucsb:tossed-antipasta-salad",
+              "dish_key": "ucsb:arugula-salad-with-goat-cheese",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -727,16 +752,20 @@
                 "vitamin_a_iu": null
               },
               "allergens": [],
-              "diets": [],
-              "tags": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
               "carbon_kg": null,
               "source_id": ""
             },
             {
-              "name": "Neapolitan Pepperoni Pizza",
+              "name": "Smoked Barbeque Chicken Pizza",
               "station": "Pizza",
               "station_type": "main",
-              "dish_key": "ucsb:neapolitan-pepperoni-pizza",
+              "dish_key": "ucsb:smoked-barbeque-chicken-pizza",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -795,10 +824,10 @@
               "source_id": ""
             },
             {
-              "name": "Roasted Garlic Onion & Pepper Pizza",
+              "name": "Pineapple & Jalapeno Pizza on White",
               "station": "Pizza",
               "station_type": "main",
-              "dish_key": "ucsb:roasted-garlic-onion-pepper-pizza",
+              "dish_key": "ucsb:pineapple-jalapeno-pizza-on-white",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -828,10 +857,43 @@
               "source_id": ""
             },
             {
-              "name": "Classic French Onion Soup with Croutons",
+              "name": "Carrot and Ginger Soup",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:classic-french-onion-soup-with-croutons",
+              "dish_key": "ucsb:carrot-and-ginger-soup",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Grass Fed Burger",
+              "station": "Grill (Cafe)",
+              "station_type": "main",
+              "dish_key": "ucsb:grass-fed-burger",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -857,10 +919,43 @@
               "source_id": ""
             },
             {
-              "name": "Charburger",
+              "name": "Sweet Potato Burger",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:charburger",
+              "dish_key": "ucsb:sweet-potato-burger",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Grilled Swiss/Bacon on Sourdough",
+              "station": "Grill (Cafe)",
+              "station_type": "main",
+              "dish_key": "ucsb:grilled-swiss-bacon-on-sourdough",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -886,76 +981,10 @@
               "source_id": ""
             },
             {
-              "name": "Gardenburger",
+              "name": "Krinkle Cut Fries",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:gardenburger",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Corn Quesadilla",
-              "station": "Grill (Cafe)",
-              "station_type": "main",
-              "dish_key": "ucsb:corn-quesadilla",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Steak Fries",
-              "station": "Grill (Cafe)",
-              "station_type": "main",
-              "dish_key": "ucsb:steak-fries",
+              "dish_key": "ucsb:krinkle-cut-fries",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1051,10 +1080,10 @@
               "source_id": ""
             },
             {
-              "name": "Black Beans",
+              "name": "Pinto Beans",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:black-beans",
+              "dish_key": "ucsb:pinto-beans",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1084,10 +1113,10 @@
               "source_id": ""
             },
             {
-              "name": "Quinoa",
+              "name": "Long Grain Rice",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:quinoa",
+              "dish_key": "ucsb:long-grain-rice",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1117,10 +1146,10 @@
               "source_id": ""
             },
             {
-              "name": "Cornbread with Honey Butter",
+              "name": "Whole Wheat Herb Roll",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:cornbread-with-honey-butter",
+              "dish_key": "ucsb:whole-wheat-herb-roll",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1150,10 +1179,10 @@
               "source_id": ""
             },
             {
-              "name": "Black and White Brownie",
+              "name": "Brownie with Chocolate Icing",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:black-and-white-brownie",
+              "dish_key": "ucsb:brownie-with-chocolate-icing",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1183,10 +1212,43 @@
               "source_id": ""
             },
             {
-              "name": "Pumpkin Chocolate Chip Cookie",
+              "name": "Toll House Bar",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:pumpkin-chocolate-chip-cookie",
+              "dish_key": "ucsb:toll-house-bar",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Baba au Rum",
+              "station": "Bakery",
+              "station_type": "dessert",
+              "dish_key": "ucsb:baba-au-rum",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1224,10 +1286,10 @@
           "end": "20:00",
           "items": [
             {
-              "name": "Tortilla Chips and Salsa",
+              "name": "Armenian Salad",
               "station": "Deli",
               "station_type": "bar",
-              "dish_key": "ucsb:tortilla-chips-and-salsa",
+              "dish_key": "ucsb:armenian-salad",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1257,10 +1319,10 @@
               "source_id": ""
             },
             {
-              "name": "Hummus",
+              "name": "Couscous Salad with Tomato & Herb",
               "station": "Deli",
               "station_type": "bar",
-              "dish_key": "ucsb:hummus",
+              "dish_key": "ucsb:couscous-salad-with-tomato-herb",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1281,52 +1343,52 @@
               },
               "allergens": [],
               "diets": [
-                "vegan"
+                "vegetarian"
               ],
               "tags": [
-                "vegan"
+                "vegetarian"
               ],
               "carbon_kg": null,
               "source_id": ""
             },
             {
-              "name": "Pita Chips",
-              "station": "Deli",
-              "station_type": "bar",
-              "dish_key": "ucsb:pita-chips",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Beef Fajita",
+              "name": "Sticky Rice",
               "station": "Mongolian Grill",
               "station_type": "main",
-              "dish_key": "ucsb:beef-fajita",
+              "dish_key": "ucsb:sticky-rice",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Teriyaki Chicken Stir Fry",
+              "station": "Mongolian Grill",
+              "station_type": "main",
+              "dish_key": "ucsb:teriyaki-chicken-stir-fry",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1352,10 +1414,43 @@
               "source_id": ""
             },
             {
-              "name": "Vegetable Fajita",
+              "name": "Tofu & Vegetable Stir Fry",
               "station": "Mongolian Grill",
               "station_type": "main",
-              "dish_key": "ucsb:vegetable-fajita",
+              "dish_key": "ucsb:tofu-vegetable-stir-fry",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Spicy Black Bean Soup",
+              "station": "Mongolian Grill",
+              "station_type": "main",
+              "dish_key": "ucsb:spicy-black-bean-soup",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1385,76 +1480,10 @@
               "source_id": ""
             },
             {
-              "name": "Refried Beans",
-              "station": "Mongolian Grill",
+              "name": "Turkey Pastitsio",
+              "station": "Euro",
               "station_type": "main",
-              "dish_key": "ucsb:refried-beans",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Mexican Rice",
-              "station": "Mongolian Grill",
-              "station_type": "main",
-              "dish_key": "ucsb:mexican-rice",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Turkey Rice Soup",
-              "station": "Mongolian Grill",
-              "station_type": "main",
-              "dish_key": "ucsb:turkey-rice-soup",
+              "dish_key": "ucsb:turkey-pastitsio",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1480,39 +1509,10 @@
               "source_id": ""
             },
             {
-              "name": "Memphis Style Pork Ribs",
+              "name": "Fresh Green Beans",
               "station": "Euro",
               "station_type": "main",
-              "dish_key": "ucsb:memphis-style-pork-ribs",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Steamed Carrots",
-              "station": "Euro",
-              "station_type": "main",
-              "dish_key": "ucsb:steamed-carrots",
+              "dish_key": "ucsb:fresh-green-beans",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1542,10 +1542,43 @@
               "source_id": ""
             },
             {
-              "name": "Corn on the Cob",
+              "name": "Stuffed Zucchini",
               "station": "Euro",
               "station_type": "main",
-              "dish_key": "ucsb:corn-on-the-cob",
+              "dish_key": "ucsb:stuffed-zucchini",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Vegetable Fried Rice",
+              "station": "Euro",
+              "station_type": "main",
+              "dish_key": "ucsb:vegetable-fried-rice",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1575,76 +1608,43 @@
               "source_id": ""
             },
             {
-              "name": "Chipotle Cream",
-              "station": "Euro",
-              "station_type": "main",
-              "dish_key": "ucsb:chipotle-cream",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Mashed Potatoes",
-              "station": "Euro",
-              "station_type": "main",
-              "dish_key": "ucsb:mashed-potatoes",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Chinese Broccoli Salad",
+              "name": "Arugula Salad with Goat Cheese",
               "station": "Salads",
               "station_type": "bar",
-              "dish_key": "ucsb:chinese-broccoli-salad",
+              "dish_key": "ucsb:arugula-salad-with-goat-cheese",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Bowtie Pasta",
+              "station": "Pasta",
+              "station_type": "main",
+              "dish_key": "ucsb:bowtie-pasta",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1674,43 +1674,10 @@
               "source_id": ""
             },
             {
-              "name": "Whole Wheat Spaghetti",
+              "name": "Roasted Pepper Tomato Sausage Sauce",
               "station": "Pasta",
               "station_type": "main",
-              "dish_key": "ucsb:whole-wheat-spaghetti",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Meat Sauce",
-              "station": "Pasta",
-              "station_type": "main",
-              "dish_key": "ucsb:meat-sauce",
+              "dish_key": "ucsb:roasted-pepper-tomato-sausage-sauce",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1736,10 +1703,43 @@
               "source_id": ""
             },
             {
-              "name": "Penne with Sun Dried Tomato",
+              "name": "Spaghetti Pasta",
               "station": "Pasta",
               "station_type": "main",
-              "dish_key": "ucsb:penne-with-sun-dried-tomato",
+              "dish_key": "ucsb:spaghetti-pasta",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Marinara Sauce",
+              "station": "Pasta",
+              "station_type": "main",
+              "dish_key": "ucsb:marinara-sauce",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1835,10 +1835,10 @@
               "source_id": ""
             },
             {
-              "name": "Jasmine Rice",
+              "name": "White Navy Beans",
               "station": "Pasta",
               "station_type": "main",
-              "dish_key": "ucsb:jasmine-rice",
+              "dish_key": "ucsb:white-navy-beans",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1868,10 +1868,43 @@
               "source_id": ""
             },
             {
-              "name": "Pepperoni Pizza",
+              "name": "Long Grain Rice",
+              "station": "Pasta",
+              "station_type": "main",
+              "dish_key": "ucsb:long-grain-rice",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Smoked Barbeque Chicken Pizza",
               "station": "Pizza",
               "station_type": "main",
-              "dish_key": "ucsb:pepperoni-pizza",
+              "dish_key": "ucsb:smoked-barbeque-chicken-pizza",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1930,10 +1963,10 @@
               "source_id": ""
             },
             {
-              "name": "Roasted Garlic Onion & Pepper Pizza",
+              "name": "Pineapple & Jalapeno Pizza on White",
               "station": "Pizza",
               "station_type": "main",
-              "dish_key": "ucsb:roasted-garlic-onion-pepper-pizza",
+              "dish_key": "ucsb:pineapple-jalapeno-pizza-on-white",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1963,10 +1996,10 @@
               "source_id": ""
             },
             {
-              "name": "Onion Bread",
+              "name": "Riccotta Cheesecake w/Berry Compote",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:onion-bread",
+              "dish_key": "ucsb:riccotta-cheesecake-w-berry-compote",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -1996,10 +2029,10 @@
               "source_id": ""
             },
             {
-              "name": "Chocolate Chip Kahlua Cake",
+              "name": "Pesto Bread",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:chocolate-chip-kahlua-cake",
+              "dish_key": "ucsb:pesto-bread",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2043,10 +2076,10 @@
           "end": "10:00",
           "items": [
             {
-              "name": "7 Grain Hot Cereal",
+              "name": "Oatmeal",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:7-grain-hot-cereal",
+              "dish_key": "ucsb:oatmeal",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2076,10 +2109,10 @@
               "source_id": ""
             },
             {
-              "name": "Strawberry Banana Pancake",
+              "name": "Scrambled Eggs w/Cheese & Mushroom",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:strawberry-banana-pancake",
+              "dish_key": "ucsb:scrambled-eggs-w-cheese-mushroom",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2175,10 +2208,10 @@
               "source_id": ""
             },
             {
-              "name": "Chicken Sausage Link",
+              "name": "Sausage Patty",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:chicken-sausage-link",
+              "dish_key": "ucsb:sausage-patty",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2204,10 +2237,10 @@
               "source_id": ""
             },
             {
-              "name": "Sliced Potato with Onions",
+              "name": "Diced Potatoes with Onions",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:sliced-potato-with-onions",
+              "dish_key": "ucsb:diced-potatoes-with-onions",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2303,10 +2336,43 @@
               "source_id": ""
             },
             {
-              "name": "Banana Chocolate Chip Muffin",
+              "name": "Chia Seed Pudding",
+              "station": "Salads/Deli (West Side)",
+              "station_type": "bar",
+              "dish_key": "ucsb:chia-seed-pudding",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Chocolate Cherry Bread",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:banana-chocolate-chip-muffin",
+              "dish_key": "ucsb:chocolate-cherry-bread",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2336,10 +2402,84 @@
               "source_id": ""
             },
             {
-              "name": "Bagels-Breads & Cereals- See for Choices",
+              "name": "Morning Glory Muffin",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:bagels-breads-cereals-see-for-choices",
+              "dish_key": "ucsb:morning-glory-muffin",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            }
+          ]
+        },
+        {
+          "period": "Lunch",
+          "raw_period": "Lunch",
+          "start": "11:00",
+          "end": "14:30",
+          "items": [
+            {
+              "name": "Lentil & Brown Rice Soup",
+              "station": "Blue Plate Special",
+              "station_type": "main",
+              "dish_key": "ucsb:lentil-brown-rice-soup",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Chicken Broccoli Bake",
+              "station": "Blue Plate Special",
+              "station_type": "main",
+              "dish_key": "ucsb:chicken-broccoli-bake",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2363,86 +2503,12 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": ""
-            }
-          ]
-        },
-        {
-          "period": "Lunch",
-          "raw_period": "Lunch",
-          "start": "11:00",
-          "end": "14:30",
-          "items": [
-            {
-              "name": "Spicy Navy Bean Soup",
-              "station": "Blue Plate Special",
-              "station_type": "main",
-              "dish_key": "ucsb:spicy-navy-bean-soup",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
             },
             {
-              "name": "Spinach & Feta Turnover",
+              "name": "Fresh Broccoli Spears",
               "station": "Blue Plate Special",
               "station_type": "main",
-              "dish_key": "ucsb:spinach-feta-turnover",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Steamed Zucchini",
-              "station": "Blue Plate Special",
-              "station_type": "main",
-              "dish_key": "ucsb:steamed-zucchini",
+              "dish_key": "ucsb:fresh-broccoli-spears",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2505,43 +2571,10 @@
               "source_id": ""
             },
             {
-              "name": "Baked Sweet Potato",
-              "station": "Blue Plate Special",
-              "station_type": "main",
-              "dish_key": "ucsb:baked-sweet-potato",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Carne Asada Taco",
+              "name": "Beef Birria",
               "station": "Taqueria (East Side)",
               "station_type": "side",
-              "dish_key": "ucsb:carne-asada-taco",
+              "dish_key": "ucsb:beef-birria",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2567,10 +2600,10 @@
               "source_id": ""
             },
             {
-              "name": "Bean & Rice Tostada",
+              "name": "Bean & Rice Wet Burrito",
               "station": "Taqueria (East Side)",
               "station_type": "side",
-              "dish_key": "ucsb:bean-rice-tostada",
+              "dish_key": "ucsb:bean-rice-wet-burrito",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2600,10 +2633,10 @@
               "source_id": ""
             },
             {
-              "name": "Green Rice",
+              "name": "Mexican Rice",
               "station": "Taqueria (East Side)",
               "station_type": "side",
-              "dish_key": "ucsb:green-rice",
+              "dish_key": "ucsb:mexican-rice",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2633,10 +2666,10 @@
               "source_id": ""
             },
             {
-              "name": "Refried Beans",
+              "name": "Black Beans",
               "station": "Taqueria (East Side)",
               "station_type": "side",
-              "dish_key": "ucsb:refried-beans",
+              "dish_key": "ucsb:black-beans",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2765,43 +2798,10 @@
               "source_id": ""
             },
             {
-              "name": "Fire Roasted Tomato Salsa",
-              "station": "Taqueria (East Side)",
-              "station_type": "side",
-              "dish_key": "ucsb:fire-roasted-tomato-salsa",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Pork Chile Verde Pizza",
+              "name": "Hawaiian Pizza",
               "station": "Pizza",
               "station_type": "main",
-              "dish_key": "ucsb:pork-chile-verde-pizza",
+              "dish_key": "ucsb:hawaiian-pizza",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2827,10 +2827,10 @@
               "source_id": ""
             },
             {
-              "name": "Veggie Pizza w/Cilantro Pesto",
+              "name": "Pesto Cheese Pizza on Wheat Crust",
               "station": "Pizza",
               "station_type": "main",
-              "dish_key": "ucsb:veggie-pizza-w-cilantro-pesto",
+              "dish_key": "ucsb:pesto-cheese-pizza-on-wheat-crust",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2851,10 +2851,10 @@
               },
               "allergens": [],
               "diets": [
-                "vegan"
+                "vegetarian"
               ],
               "tags": [
-                "vegan"
+                "vegetarian"
               ],
               "carbon_kg": null,
               "source_id": ""
@@ -2893,10 +2893,10 @@
               "source_id": ""
             },
             {
-              "name": "Chicken Fried Rice",
+              "name": "Spicy Basil Beef",
               "station": "To Order",
               "station_type": "main",
-              "dish_key": "ucsb:chicken-fried-rice",
+              "dish_key": "ucsb:spicy-basil-beef",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2922,10 +2922,10 @@
               "source_id": ""
             },
             {
-              "name": "Teriyaki Vegetable Stir Fry",
+              "name": "Spicy Tofu Noodle Stir Fry",
               "station": "To Order",
               "station_type": "main",
-              "dish_key": "ucsb:teriyaki-vegetable-stir-fry",
+              "dish_key": "ucsb:spicy-tofu-noodle-stir-fry",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3021,10 +3021,10 @@
               "source_id": ""
             },
             {
-              "name": "Cheeseburger",
+              "name": "Grass Fed Burger",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:cheeseburger",
+              "dish_key": "ucsb:grass-fed-burger",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3050,10 +3050,10 @@
               "source_id": ""
             },
             {
-              "name": "Sweet Potato Burger",
+              "name": "Veggie Burger on Whole Wheat Bun",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:sweet-potato-burger",
+              "dish_key": "ucsb:veggie-burger-on-whole-wheat-bun",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3083,10 +3083,10 @@
               "source_id": ""
             },
             {
-              "name": "Turkey Hot Dog",
+              "name": "Grilled Turkey & Swiss on White",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:turkey-hot-dog",
+              "dish_key": "ucsb:grilled-turkey-swiss-on-white",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3112,10 +3112,10 @@
               "source_id": ""
             },
             {
-              "name": "Shoestring French Fries",
+              "name": "Krinkle Cut French Fries",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:shoestring-french-fries",
+              "dish_key": "ucsb:krinkle-cut-french-fries",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3145,76 +3145,10 @@
               "source_id": ""
             },
             {
-              "name": "Red Potato Salad with Dill",
+              "name": "Cucumber & Onion Salad",
               "station": "Salads/Deli (West Side)",
               "station_type": "bar",
-              "dish_key": "ucsb:red-potato-salad-with-dill",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Egg Bread",
-              "station": "Bakery",
-              "station_type": "dessert",
-              "dish_key": "ucsb:egg-bread",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Mint Chocolate Chip Cookie",
-              "station": "Bakery",
-              "station_type": "dessert",
-              "dish_key": "ucsb:mint-chocolate-chip-cookie",
+              "dish_key": "ucsb:cucumber-onion-salad",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3239,6 +3173,39 @@
               ],
               "tags": [
                 "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Chocolate Chocolate Chip Bar",
+              "station": "Bakery",
+              "station_type": "dessert",
+              "dish_key": "ucsb:chocolate-chocolate-chip-bar",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
               ],
               "carbon_kg": null,
               "source_id": ""
@@ -3252,10 +3219,10 @@
           "end": "20:00",
           "items": [
             {
-              "name": "Vegetable Soup",
+              "name": "French Onion Soup",
               "station": "Blue Plate Special",
               "station_type": "main",
-              "dish_key": "ucsb:vegetable-soup",
+              "dish_key": "ucsb:french-onion-soup",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3285,10 +3252,10 @@
               "source_id": ""
             },
             {
-              "name": "Teriyaki Chicken",
+              "name": "BBQ Pork Spare Ribs",
               "station": "Blue Plate Special",
               "station_type": "main",
-              "dish_key": "ucsb:teriyaki-chicken",
+              "dish_key": "ucsb:bbq-pork-spare-ribs",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3314,43 +3281,10 @@
               "source_id": ""
             },
             {
-              "name": "Vegetable Cutlet",
+              "name": "Roasted Potato Wedges",
               "station": "Blue Plate Special",
               "station_type": "main",
-              "dish_key": "ucsb:vegetable-cutlet",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Bok Choy with Garlic & Ginger",
-              "station": "Blue Plate Special",
-              "station_type": "main",
-              "dish_key": "ucsb:bok-choy-with-garlic-ginger",
+              "dish_key": "ucsb:roasted-potato-wedges",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3380,10 +3314,10 @@
               "source_id": ""
             },
             {
-              "name": "Couscous",
+              "name": "Vegetable Medley",
               "station": "Blue Plate Special",
               "station_type": "main",
-              "dish_key": "ucsb:couscous",
+              "dish_key": "ucsb:vegetable-medley",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3446,43 +3380,10 @@
               "source_id": ""
             },
             {
-              "name": "Baked Sweet Potato",
-              "station": "Blue Plate Special",
-              "station_type": "main",
-              "dish_key": "ucsb:baked-sweet-potato",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Chicken Fajitas",
+              "name": "Chicken Nachos",
               "station": "Taqueria (East Side)",
               "station_type": "side",
-              "dish_key": "ucsb:chicken-fajitas",
+              "dish_key": "ucsb:chicken-nachos",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3508,10 +3409,43 @@
               "source_id": ""
             },
             {
-              "name": "Raja Taco",
+              "name": "Vegetable Empanada",
               "station": "Taqueria (East Side)",
               "station_type": "side",
-              "dish_key": "ucsb:raja-taco",
+              "dish_key": "ucsb:vegetable-empanada",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Mexican Rice",
+              "station": "Taqueria (East Side)",
+              "station_type": "side",
+              "dish_key": "ucsb:mexican-rice",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3541,43 +3475,10 @@
               "source_id": ""
             },
             {
-              "name": "Green Rice",
+              "name": "Black Beans",
               "station": "Taqueria (East Side)",
               "station_type": "side",
-              "dish_key": "ucsb:green-rice",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Refried Beans",
-              "station": "Taqueria (East Side)",
-              "station_type": "side",
-              "dish_key": "ucsb:refried-beans",
+              "dish_key": "ucsb:black-beans",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3706,43 +3607,10 @@
               "source_id": ""
             },
             {
-              "name": "Fire Roasted Tomato Salsa",
-              "station": "Taqueria (East Side)",
-              "station_type": "side",
-              "dish_key": "ucsb:fire-roasted-tomato-salsa",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Pork Chile Verde Pizza",
+              "name": "Hawaiian Pizza",
               "station": "Pizza",
               "station_type": "main",
-              "dish_key": "ucsb:pork-chile-verde-pizza",
+              "dish_key": "ucsb:hawaiian-pizza",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3768,10 +3636,10 @@
               "source_id": ""
             },
             {
-              "name": "Veggie Pizza w/Cilantro Pesto",
+              "name": "Pesto Cheese Pizza on Wheat Crust",
               "station": "Pizza",
               "station_type": "main",
-              "dish_key": "ucsb:veggie-pizza-w-cilantro-pesto",
+              "dish_key": "ucsb:pesto-cheese-pizza-on-wheat-crust",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3792,10 +3660,10 @@
               },
               "allergens": [],
               "diets": [
-                "vegan"
+                "vegetarian"
               ],
               "tags": [
-                "vegan"
+                "vegetarian"
               ],
               "carbon_kg": null,
               "source_id": ""
@@ -3834,43 +3702,10 @@
               "source_id": ""
             },
             {
-              "name": "Spaghetti Pasta",
+              "name": "Orange Chicken Stir Fry",
               "station": "To Order",
               "station_type": "main",
-              "dish_key": "ucsb:spaghetti-pasta",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Meat Sauce",
-              "station": "To Order",
-              "station_type": "main",
-              "dish_key": "ucsb:meat-sauce",
+              "dish_key": "ucsb:orange-chicken-stir-fry",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3896,43 +3731,10 @@
               "source_id": ""
             },
             {
-              "name": "Wheat Penne Pasta",
+              "name": "Tofu Chinese Stir Fry w/Brown Rice",
               "station": "To Order",
               "station_type": "main",
-              "dish_key": "ucsb:wheat-penne-pasta",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Marinara Sauce",
-              "station": "To Order",
-              "station_type": "main",
-              "dish_key": "ucsb:marinara-sauce",
+              "dish_key": "ucsb:tofu-chinese-stir-fry-w-brown-rice",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3995,10 +3797,10 @@
               "source_id": ""
             },
             {
-              "name": "Wild Rice Blend",
+              "name": "Brown Rice",
               "station": "To Order",
               "station_type": "main",
-              "dish_key": "ucsb:wild-rice-blend",
+              "dish_key": "ucsb:brown-rice",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -4028,10 +3830,10 @@
               "source_id": ""
             },
             {
-              "name": "Kale Caesar Salad",
+              "name": "Greek Salad",
               "station": "Salads/Deli (West Side)",
               "station_type": "bar",
-              "dish_key": "ucsb:kale-caesar-salad",
+              "dish_key": "ucsb:greek-salad",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -4061,10 +3863,10 @@
               "source_id": ""
             },
             {
-              "name": "Three Grain Bread",
+              "name": "Cornbread",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:three-grain-bread",
+              "dish_key": "ucsb:cornbread",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -4094,10 +3896,10 @@
               "source_id": ""
             },
             {
-              "name": "Carrot Walnut Cake",
+              "name": "Peach Cobbler",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:carrot-walnut-cake",
+              "dish_key": "ucsb:peach-cobbler",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -4118,10 +3920,10 @@
               },
               "allergens": [],
               "diets": [
-                "vegetarian"
+                "vegan"
               ],
               "tags": [
-                "vegetarian"
+                "vegan"
               ],
               "carbon_kg": null,
               "source_id": ""
@@ -6228,10 +6030,10 @@
               "source_id": ""
             },
             {
-              "name": "Peach Yogurt",
+              "name": "Blueberry Yogurt",
               "station": "Greens & Grains",
               "station_type": "main",
-              "dish_key": "ucsb:peach-yogurt",
+              "dish_key": "ucsb:blueberry-yogurt",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -6261,109 +6063,10 @@
               "source_id": ""
             },
             {
-              "name": "Sliced Honeydew",
+              "name": "Watermelon",
               "station": "Greens & Grains",
               "station_type": "main",
-              "dish_key": "ucsb:sliced-honeydew",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Sliced Pineapple",
-              "station": "Greens & Grains",
-              "station_type": "main",
-              "dish_key": "ucsb:sliced-pineapple",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Seedless Red Grape",
-              "station": "Greens & Grains",
-              "station_type": "main",
-              "dish_key": "ucsb:seedless-red-grape",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Cantaloupe",
-              "station": "Greens & Grains",
-              "station_type": "main",
-              "dish_key": "ucsb:cantaloupe",
+              "dish_key": "ucsb:watermelon",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -6426,10 +6129,10 @@
               "source_id": ""
             },
             {
-              "name": "Fresh Strawberry",
+              "name": "Papaya",
               "station": "Greens & Grains",
               "station_type": "main",
-              "dish_key": "ucsb:fresh-strawberry",
+              "dish_key": "ucsb:papaya",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -6459,43 +6162,10 @@
               "source_id": ""
             },
             {
-              "name": "Make Your Own Waffle",
+              "name": "Sliced Cantalope",
               "station": "Greens & Grains",
               "station_type": "main",
-              "dish_key": "ucsb:make-your-own-waffle",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Cinnamon Maple Granola",
-              "station": "Greens & Grains",
-              "station_type": "main",
-              "dish_key": "ucsb:cinnamon-maple-granola",
+              "dish_key": "ucsb:sliced-cantalope",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -6525,10 +6195,43 @@
               "source_id": ""
             },
             {
-              "name": "Quinoa Breakfast Bowl",
+              "name": "Pineapple",
               "station": "Greens & Grains",
               "station_type": "main",
-              "dish_key": "ucsb:quinoa-breakfast-bowl",
+              "dish_key": "ucsb:pineapple",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Peanut Butter & Banana Oats",
+              "station": "Greens & Grains",
+              "station_type": "main",
+              "dish_key": "ucsb:peanut-butter-banana-oats",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -6558,10 +6261,76 @@
               "source_id": ""
             },
             {
-              "name": "Bulgur Hot Cereal",
+              "name": "Maple Quinoa Granola",
               "station": "Greens & Grains",
               "station_type": "main",
-              "dish_key": "ucsb:bulgur-hot-cereal",
+              "dish_key": "ucsb:maple-quinoa-granola",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Fluffy Whole Wheat Waffles",
+              "station": "Greens & Grains",
+              "station_type": "main",
+              "dish_key": "ucsb:fluffy-whole-wheat-waffles",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "8 Grain Hot Cereal",
+              "station": "Greens & Grains",
+              "station_type": "main",
+              "dish_key": "ucsb:8-grain-hot-cereal",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -6657,10 +6426,10 @@
               "source_id": ""
             },
             {
-              "name": "Carrot Cake with Walnuts",
+              "name": "Banana Walnut Bread",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:carrot-cake-with-walnuts",
+              "dish_key": "ucsb:banana-walnut-bread",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -6690,10 +6459,39 @@
               "source_id": ""
             },
             {
-              "name": "Blueberry Coffee Cake",
+              "name": "Bagels-Breads & Cereals- See for Choices",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:blueberry-coffee-cake",
+              "dish_key": "ucsb:bagels-breads-cereals-see-for-choices",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Cream Cheese",
+              "station": "Bakery",
+              "station_type": "dessert",
+              "dish_key": "ucsb:cream-cheese",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -6789,10 +6587,10 @@
               "source_id": ""
             },
             {
-              "name": "Whole Wheat Pancake",
+              "name": "Mexican Scrambled Eggs",
               "station": "The Grill",
               "station_type": "main",
-              "dish_key": "ucsb:whole-wheat-pancake",
+              "dish_key": "ucsb:mexican-scrambled-eggs",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -6822,10 +6620,10 @@
               "source_id": ""
             },
             {
-              "name": "Chicken Sausage Link",
+              "name": "Sourdough French Toast",
               "station": "The Grill",
               "station_type": "main",
-              "dish_key": "ucsb:chicken-sausage-link",
+              "dish_key": "ucsb:sourdough-french-toast",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -6845,16 +6643,20 @@
                 "vitamin_a_iu": null
               },
               "allergens": [],
-              "diets": [],
-              "tags": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
               "carbon_kg": null,
               "source_id": ""
             },
             {
-              "name": "Roasted Breakfast Potatoes",
+              "name": "Cottage Fried Potatoes",
               "station": "The Grill",
               "station_type": "main",
-              "dish_key": "ucsb:roasted-breakfast-potatoes",
+              "dish_key": "ucsb:cottage-fried-potatoes",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -6884,10 +6686,10 @@
               "source_id": ""
             },
             {
-              "name": "Fresh Cauliflower",
+              "name": "Sauteed Kale",
               "station": "The Grill",
               "station_type": "main",
-              "dish_key": "ucsb:fresh-cauliflower",
+              "dish_key": "ucsb:sauteed-kale",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -6925,10 +6727,39 @@
           "end": "14:30",
           "items": [
             {
-              "name": "Spicy Kale Caesar",
+              "name": "Pork Fusion Salad",
               "station": "Greens & Grains",
               "station_type": "main",
-              "dish_key": "ucsb:spicy-kale-caesar",
+              "dish_key": "ucsb:pork-fusion-salad",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Asian Influenced Vegetable Wrap",
+              "station": "Greens & Grains",
+              "station_type": "main",
+              "dish_key": "ucsb:asian-influenced-vegetable-wrap",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -6949,69 +6780,11 @@
               },
               "allergens": [],
               "diets": [
-                "vegetarian"
+                "vegan"
               ],
               "tags": [
-                "vegetarian"
+                "vegan"
               ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Chicken & Bacon Cobb Wrap",
-              "station": "Greens & Grains",
-              "station_type": "main",
-              "dish_key": "ucsb:chicken-bacon-cobb-wrap",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Sliced Turkey Pastrami",
-              "station": "Greens & Grains",
-              "station_type": "main",
-              "dish_key": "ucsb:sliced-turkey-pastrami",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
               "carbon_kg": null,
               "source_id": ""
             },
@@ -7045,10 +6818,39 @@
               "source_id": ""
             },
             {
-              "name": "Sliced Swiss Cheese",
+              "name": "Sliced Genoa Salami",
               "station": "Greens & Grains",
               "station_type": "main",
-              "dish_key": "ucsb:sliced-swiss-cheese",
+              "dish_key": "ucsb:sliced-genoa-salami",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Sliced Provolone Cheese",
+              "station": "Greens & Grains",
+              "station_type": "main",
+              "dish_key": "ucsb:sliced-provolone-cheese",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7111,10 +6913,10 @@
               "source_id": ""
             },
             {
-              "name": "Baked Sweet Potato",
+              "name": "Baked Potato",
               "station": "Greens & Grains",
               "station_type": "main",
-              "dish_key": "ucsb:baked-sweet-potato",
+              "dish_key": "ucsb:baked-potato",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7144,10 +6946,10 @@
               "source_id": ""
             },
             {
-              "name": "Brown Rice",
+              "name": "Quinoa",
               "station": "Greens & Grains",
               "station_type": "main",
-              "dish_key": "ucsb:brown-rice",
+              "dish_key": "ucsb:quinoa",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7177,10 +6979,10 @@
               "source_id": ""
             },
             {
-              "name": "Turkey Vegetable Soup",
+              "name": "Vegetable Noodle Soup",
               "station": "Greens & Grains",
               "station_type": "main",
-              "dish_key": "ucsb:turkey-vegetable-soup",
+              "dish_key": "ucsb:vegetable-noodle-soup",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7200,16 +7002,20 @@
                 "vitamin_a_iu": null
               },
               "allergens": [],
-              "diets": [],
-              "tags": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
               "carbon_kg": null,
               "source_id": ""
             },
             {
-              "name": "Watermelon Salad",
+              "name": "Roasted Cauliflower w/Garlic",
               "station": "Salad Bar Featured Items",
               "station_type": "bar",
-              "dish_key": "ucsb:watermelon-salad",
+              "dish_key": "ucsb:roasted-cauliflower-w-garlic",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7239,10 +7045,10 @@
               "source_id": ""
             },
             {
-              "name": "Orange Pickled Carrot Coins",
+              "name": "Pickled Asian Mushroom",
               "station": "Salad Bar Featured Items",
               "station_type": "bar",
-              "dish_key": "ucsb:orange-pickled-carrot-coins",
+              "dish_key": "ucsb:pickled-asian-mushroom",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7305,10 +7111,10 @@
               "source_id": ""
             },
             {
-              "name": "Chicken Florentine Pizza w/White Sauce",
+              "name": "Pepperoni Pizza",
               "station": "The Brick",
               "station_type": "main",
-              "dish_key": "ucsb:chicken-florentine-pizza-w-white-sauce",
+              "dish_key": "ucsb:pepperoni-pizza",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7334,39 +7140,10 @@
               "source_id": ""
             },
             {
-              "name": "Sausage Marinara Sauce",
+              "name": "Tomato Basil Garlic Pasta",
               "station": "The Brick",
               "station_type": "main",
-              "dish_key": "ucsb:sausage-marinara-sauce",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Penne Pasta",
-              "station": "The Brick",
-              "station_type": "main",
-              "dish_key": "ucsb:penne-pasta",
+              "dish_key": "ucsb:tomato-basil-garlic-pasta",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7396,10 +7173,39 @@
               "source_id": ""
             },
             {
-              "name": "Pasta Primavera",
+              "name": "Chicken with White Wine Garlic Sauce",
               "station": "The Brick",
               "station_type": "main",
-              "dish_key": "ucsb:pasta-primavera",
+              "dish_key": "ucsb:chicken-with-white-wine-garlic-sauce",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Whole Wheat Penne Pasta",
+              "station": "The Brick",
+              "station_type": "main",
+              "dish_key": "ucsb:whole-wheat-penne-pasta",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7420,19 +7226,19 @@
               },
               "allergens": [],
               "diets": [
-                "vegetarian"
+                "vegan"
               ],
               "tags": [
-                "vegetarian"
+                "vegan"
               ],
               "carbon_kg": null,
               "source_id": ""
             },
             {
-              "name": "Herb Focaccia Bread",
+              "name": "Wheat Germ Bread",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:herb-focaccia-bread",
+              "dish_key": "ucsb:wheat-germ-bread",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7453,19 +7259,19 @@
               },
               "allergens": [],
               "diets": [
-                "vegan"
+                "vegetarian"
               ],
               "tags": [
-                "vegan"
+                "vegetarian"
               ],
               "carbon_kg": null,
               "source_id": ""
             },
             {
-              "name": "Toll House Bar",
+              "name": "Salted Caramel Cupcake",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:toll-house-bar",
+              "dish_key": "ucsb:salted-caramel-cupcake",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7486,19 +7292,19 @@
               },
               "allergens": [],
               "diets": [
-                "vegetarian"
+                "vegan"
               ],
               "tags": [
-                "vegetarian"
+                "vegan"
               ],
               "carbon_kg": null,
               "source_id": ""
             },
             {
-              "name": "Vanilla Cupcake w/Strawberry Icing",
+              "name": "Snickerdoodle Cookie",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:vanilla-cupcake-w-strawberry-icing",
+              "dish_key": "ucsb:snickerdoodle-cookie",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7528,10 +7334,10 @@
               "source_id": ""
             },
             {
-              "name": "Chicken Chile Verde Burrito",
+              "name": "Meatloaf Sandwich",
               "station": "Chef's Choice",
               "station_type": "main",
-              "dish_key": "ucsb:chicken-chile-verde-burrito",
+              "dish_key": "ucsb:meatloaf-sandwich",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7557,10 +7363,43 @@
               "source_id": ""
             },
             {
-              "name": "Roasted Tomato Salsa",
+              "name": "Grilled Cheddar Cheese On Wheat",
               "station": "Chef's Choice",
               "station_type": "main",
-              "dish_key": "ucsb:roasted-tomato-salsa",
+              "dish_key": "ucsb:grilled-cheddar-cheese-on-wheat",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "White Beans",
+              "station": "Chef's Choice",
+              "station_type": "main",
+              "dish_key": "ucsb:white-beans",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7590,10 +7429,10 @@
               "source_id": ""
             },
             {
-              "name": "Grilled Vegetable Taco",
+              "name": "Yogurt Potato Salad",
               "station": "Chef's Choice",
               "station_type": "main",
-              "dish_key": "ucsb:grilled-vegetable-taco",
+              "dish_key": "ucsb:yogurt-potato-salad",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7614,85 +7453,19 @@
               },
               "allergens": [],
               "diets": [
-                "vegan"
+                "vegetarian"
               ],
               "tags": [
-                "vegan"
+                "vegetarian"
               ],
               "carbon_kg": null,
               "source_id": ""
             },
             {
-              "name": "Roasted Peppers and Corn",
-              "station": "Chef's Choice",
-              "station_type": "main",
-              "dish_key": "ucsb:roasted-peppers-and-corn",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Pinto Beans",
-              "station": "Chef's Choice",
-              "station_type": "main",
-              "dish_key": "ucsb:pinto-beans",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Teriyaki Broccoli Beef Stir Fry",
+              "name": "Chicken Chilaquiles",
               "station": "International",
               "station_type": "main",
-              "dish_key": "ucsb:teriyaki-broccoli-beef-stir-fry",
+              "dish_key": "ucsb:chicken-chilaquiles",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7718,10 +7491,10 @@
               "source_id": ""
             },
             {
-              "name": "Vegetable Tofu Stir Fry",
+              "name": "Orange Infused Green Beans",
               "station": "International",
               "station_type": "main",
-              "dish_key": "ucsb:vegetable-tofu-stir-fry",
+              "dish_key": "ucsb:orange-infused-green-beans",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7751,10 +7524,10 @@
               "source_id": ""
             },
             {
-              "name": "Spinach with Garlic & Ginger",
+              "name": "Steamed Fresh Broccoli",
               "station": "International",
               "station_type": "main",
-              "dish_key": "ucsb:spinach-with-garlic-ginger",
+              "dish_key": "ucsb:steamed-fresh-broccoli",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7784,10 +7557,10 @@
               "source_id": ""
             },
             {
-              "name": "Spicy Scallop Sushi Plate w/Brown Rice",
+              "name": "California Roll",
               "station": "International",
               "station_type": "main",
-              "dish_key": "ucsb:spicy-scallop-sushi-plate-w-brown-rice",
+              "dish_key": "ucsb:california-roll",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7813,10 +7586,10 @@
               "source_id": ""
             },
             {
-              "name": "Vegetable Sushi Plate",
+              "name": "Asparagus & Egg Roll",
               "station": "International",
               "station_type": "main",
-              "dish_key": "ucsb:vegetable-sushi-plate",
+              "dish_key": "ucsb:asparagus-egg-roll",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7837,19 +7610,19 @@
               },
               "allergens": [],
               "diets": [
-                "vegan"
+                "vegetarian"
               ],
               "tags": [
-                "vegan"
+                "vegetarian"
               ],
               "carbon_kg": null,
               "source_id": ""
             },
             {
-              "name": "Cheeseburger",
+              "name": "Grass Fed Burger",
               "station": "The Grill",
               "station_type": "main",
-              "dish_key": "ucsb:cheeseburger",
+              "dish_key": "ucsb:grass-fed-burger",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7871,6 +7644,72 @@
               "allergens": [],
               "diets": [],
               "tags": [],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Shoestring Fries",
+              "station": "The Grill",
+              "station_type": "main",
+              "dish_key": "ucsb:shoestring-fries",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Sourdough French Toast",
+              "station": "The Grill",
+              "station_type": "main",
+              "dish_key": "ucsb:sourdough-french-toast",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
               "carbon_kg": null,
               "source_id": ""
             },
@@ -7879,105 +7718,6 @@
               "station": "The Grill",
               "station_type": "main",
               "dish_key": "ucsb:sweet-potato-burger",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Crinkle Cut French Fries",
-              "station": "The Grill",
-              "station_type": "main",
-              "dish_key": "ucsb:crinkle-cut-french-fries",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Whole Wheat Pancake",
-              "station": "The Grill",
-              "station_type": "main",
-              "dish_key": "ucsb:whole-wheat-pancake",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Tahini Sauce",
-              "station": "The Grill",
-              "station_type": "main",
-              "dish_key": "ucsb:tahini-sauce",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -8040,10 +7780,76 @@
               "source_id": ""
             },
             {
-              "name": "Sriracha Mayonnaise",
+              "name": "Chipotle Aioli",
               "station": "The Grill",
               "station_type": "main",
-              "dish_key": "ucsb:sriracha-mayonnaise",
+              "dish_key": "ucsb:chipotle-aioli",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Spicy Mustard Sauce",
+              "station": "The Grill",
+              "station_type": "main",
+              "dish_key": "ucsb:spicy-mustard-sauce",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Raita Sauce",
+              "station": "The Grill",
+              "station_type": "main",
+              "dish_key": "ucsb:raita-sauce",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -8081,10 +7887,10 @@
           "end": "20:00",
           "items": [
             {
-              "name": "Baked Sweet Potato",
+              "name": "Baked Potato",
               "station": "Greens & Grains",
               "station_type": "main",
-              "dish_key": "ucsb:baked-sweet-potato",
+              "dish_key": "ucsb:baked-potato",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -8114,10 +7920,10 @@
               "source_id": ""
             },
             {
-              "name": "Brown Rice",
+              "name": "Quinoa",
               "station": "Greens & Grains",
               "station_type": "main",
-              "dish_key": "ucsb:brown-rice",
+              "dish_key": "ucsb:quinoa",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -8147,10 +7953,43 @@
               "source_id": ""
             },
             {
-              "name": "Turkey Vegetable Soup",
+              "name": "Vegetable Noodle Soup",
               "station": "Greens & Grains",
               "station_type": "main",
-              "dish_key": "ucsb:turkey-vegetable-soup",
+              "dish_key": "ucsb:vegetable-noodle-soup",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Pepperoni Pizza",
+              "station": "The Brick",
+              "station_type": "main",
+              "dish_key": "ucsb:pepperoni-pizza",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -8176,10 +8015,10 @@
               "source_id": ""
             },
             {
-              "name": "Watermelon Salad",
-              "station": "Salad Bar Featured Items",
-              "station_type": "bar",
-              "dish_key": "ucsb:watermelon-salad",
+              "name": "Tomato Basil Garlic Pasta",
+              "station": "The Brick",
+              "station_type": "main",
+              "dish_key": "ucsb:tomato-basil-garlic-pasta",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -8209,10 +8048,105 @@
               "source_id": ""
             },
             {
-              "name": "Orange Pickled Carrot Coins",
+              "name": "Penne Pasta",
+              "station": "The Brick",
+              "station_type": "main",
+              "dish_key": "ucsb:penne-pasta",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Chicken with White Wine Garlic Sauce",
+              "station": "The Brick",
+              "station_type": "main",
+              "dish_key": "ucsb:chicken-with-white-wine-garlic-sauce",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Roasted Cauliflower w/Garlic",
               "station": "Salad Bar Featured Items",
               "station_type": "bar",
-              "dish_key": "ucsb:orange-pickled-carrot-coins",
+              "dish_key": "ucsb:roasted-cauliflower-w-garlic",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Pickled Asian Mushroom",
+              "station": "Salad Bar Featured Items",
+              "station_type": "bar",
+              "dish_key": "ucsb:pickled-asian-mushroom",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -8275,134 +8209,10 @@
               "source_id": ""
             },
             {
-              "name": "Chicken Florentine Pizza w/White Sauce",
-              "station": "The Brick",
-              "station_type": "main",
-              "dish_key": "ucsb:chicken-florentine-pizza-w-white-sauce",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Pasta Primavera",
-              "station": "The Brick",
-              "station_type": "main",
-              "dish_key": "ucsb:pasta-primavera",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Sausage Marinara Sauce",
-              "station": "The Brick",
-              "station_type": "main",
-              "dish_key": "ucsb:sausage-marinara-sauce",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Whole Wheat Penne Pasta",
-              "station": "The Brick",
-              "station_type": "main",
-              "dish_key": "ucsb:whole-wheat-penne-pasta",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Tres Leches Cake",
+              "name": "Wheat Germ Bread",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:tres-leches-cake",
+              "dish_key": "ucsb:wheat-germ-bread",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -8432,10 +8242,10 @@
               "source_id": ""
             },
             {
-              "name": "Herb Focaccia Bread",
+              "name": "Mexican Chocolate Cake",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:herb-focaccia-bread",
+              "dish_key": "ucsb:mexican-chocolate-cake",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -8456,19 +8266,19 @@
               },
               "allergens": [],
               "diets": [
-                "vegan"
+                "vegetarian"
               ],
               "tags": [
-                "vegan"
+                "vegetarian"
               ],
               "carbon_kg": null,
               "source_id": ""
             },
             {
-              "name": "Chicken Marsala",
+              "name": "Chile Colorado Burrito",
               "station": "Chef's Choice",
               "station_type": "main",
-              "dish_key": "ucsb:chicken-marsala",
+              "dish_key": "ucsb:chile-colorado-burrito",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -8494,10 +8304,10 @@
               "source_id": ""
             },
             {
-              "name": "Pasta with Olive Oil",
+              "name": "Fresh Tortilla Chips",
               "station": "Chef's Choice",
               "station_type": "main",
-              "dish_key": "ucsb:pasta-with-olive-oil",
+              "dish_key": "ucsb:fresh-tortilla-chips",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -8560,10 +8370,72 @@
               "source_id": ""
             },
             {
-              "name": "Brown Rice & Legumes Salad",
+              "name": "Calabaza con Queso",
               "station": "Chef's Choice",
               "station_type": "main",
-              "dish_key": "ucsb:brown-rice-legumes-salad",
+              "dish_key": "ucsb:calabaza-con-queso",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Thai Chicken Taco",
+              "station": "International",
+              "station_type": "main",
+              "dish_key": "ucsb:thai-chicken-taco",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Grilled Pineapple & Mango Salsa",
+              "station": "International",
+              "station_type": "main",
+              "dish_key": "ucsb:grilled-pineapple-mango-salsa",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -8593,10 +8465,10 @@
               "source_id": ""
             },
             {
-              "name": "Risotto with Fresh Vegetables",
-              "station": "Chef's Choice",
+              "name": "Ten Spice Fried Rice",
+              "station": "International",
               "station_type": "main",
-              "dish_key": "ucsb:risotto-with-fresh-vegetables",
+              "dish_key": "ucsb:ten-spice-fried-rice",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -8627,7 +8499,7 @@
             },
             {
               "name": "Sauteed Zucchini with Garlic",
-              "station": "Chef's Choice",
+              "station": "International",
               "station_type": "main",
               "dish_key": "ucsb:sauteed-zucchini-with-garlic",
               "nutrition": {
@@ -8659,10 +8531,10 @@
               "source_id": ""
             },
             {
-              "name": "Grilled Hoki Fish",
+              "name": "California Sushi Plate",
               "station": "International",
               "station_type": "main",
-              "dish_key": "ucsb:grilled-hoki-fish",
+              "dish_key": "ucsb:california-sushi-plate",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -8688,72 +8560,10 @@
               "source_id": ""
             },
             {
-              "name": "Red Curry Sauce",
+              "name": "Asparagus & Egg Roll",
               "station": "International",
               "station_type": "main",
-              "dish_key": "ucsb:red-curry-sauce",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Basmati Rice",
-              "station": "International",
-              "station_type": "main",
-              "dish_key": "ucsb:basmati-rice",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Spicy Noodles w/Tofu & Cucumber",
-              "station": "International",
-              "station_type": "main",
-              "dish_key": "ucsb:spicy-noodles-w-tofu-cucumber",
+              "dish_key": "ucsb:asparagus-egg-roll",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -8778,101 +8588,6 @@
               ],
               "tags": [
                 "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Steamed Broccoli & Cauliflower",
-              "station": "International",
-              "station_type": "main",
-              "dish_key": "ucsb:steamed-broccoli-cauliflower",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Spicy Scallop Sushi Roll",
-              "station": "International",
-              "station_type": "main",
-              "dish_key": "ucsb:spicy-scallop-sushi-roll",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Vegetable Roll",
-              "station": "International",
-              "station_type": "main",
-              "dish_key": "ucsb:vegetable-roll",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
               ],
               "carbon_kg": null,
               "source_id": ""
