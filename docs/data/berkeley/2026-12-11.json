@@ -1,7 +1,7 @@
 {
   "school": "berkeley",
   "date": "2026-12-11",
-  "scraped_at": "2026-12-10T11:17:37+00:00",
+  "scraped_at": "2026-12-11T06:40:38+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -8214,40 +8214,6 @@
               "source_id": "509"
             },
             {
-              "name": "Roasted Red Pepper and Carrots",
-              "station": "Breakfast",
-              "station_type": "main",
-              "dish_key": "berkeley:roasted-red-pepper-and-carrots",
-              "nutrition": {
-                "kcal": 41.1,
-                "protein_g": 0.8,
-                "carbs_g": 7.0,
-                "fat_g": 1.4,
-                "fiber_g": 2.4,
-                "sugar_g": 3.9,
-                "sodium_mg": 142.3,
-                "serving": "3.74 oz",
-                "sat_fat_g": 0.2,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 23.0,
-                "iron_mg": 0.7,
-                "potassium_mg": 215.3,
-                "vitamin_c_mg": 38.2,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 384.0
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.0,
-              "source_id": "577"
-            },
-            {
               "name": "Himalayan Red Rice",
               "station": "Breakfast",
               "station_type": "main",
@@ -8282,43 +8248,38 @@
               "source_id": "1062"
             },
             {
-              "name": "Blueberry Pancakes",
-              "station": "Griddle/Grill",
+              "name": "Bell Pepper Brussels Sprout and Zucchini",
+              "station": "Breakfast",
               "station_type": "main",
-              "dish_key": "berkeley:blueberry-pancakes",
+              "dish_key": "berkeley:bell-pepper-brussels-sprout-and-zucchini",
               "nutrition": {
-                "kcal": 235.1,
-                "protein_g": 0.1,
-                "carbs_g": 44.8,
-                "fat_g": 3.6,
-                "fiber_g": 1.7,
-                "sugar_g": 0.7,
-                "sodium_mg": 626.4,
-                "serving": "4.16 oz",
-                "sat_fat_g": 0.1,
+                "kcal": 82.4,
+                "protein_g": 2.0,
+                "carbs_g": 7.8,
+                "fat_g": 5.2,
+                "fiber_g": 2.0,
+                "sugar_g": 2.3,
+                "sodium_mg": 501.3,
+                "serving": "3.28 oz",
+                "sat_fat_g": 0.6,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 15.2,
-                "iron_mg": 2.3,
-                "potassium_mg": 63.5,
-                "vitamin_c_mg": 0.0,
+                "calcium_mg": 33.5,
+                "iron_mg": 0.7,
+                "potassium_mg": 261.4,
+                "vitamin_c_mg": 29.6,
                 "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
+                "vitamin_a_iu": 12.8
               },
-              "allergens": [
-                "milk",
-                "wheat",
-                "gluten"
-              ],
+              "allergens": [],
               "diets": [
-                "vegetarian",
-                "halal"
+                "vegan"
               ],
               "tags": [
                 "lighter",
-                "vegetarian"
+                "vegan"
               ],
               "carbon_kg": 0.0,
-              "source_id": "753"
+              "source_id": "1249"
             },
             {
               "name": "Syrup",
@@ -8354,6 +8315,44 @@
               ],
               "carbon_kg": 0.0,
               "source_id": "3177"
+            },
+            {
+              "name": "Berry Granola Plantains",
+              "station": "Griddle/Grill",
+              "station_type": "main",
+              "dish_key": "berkeley:berry-granola-plantains",
+              "nutrition": {
+                "kcal": 149.2,
+                "protein_g": 2.4,
+                "carbs_g": 36.1,
+                "fat_g": 0.8,
+                "fiber_g": 2.7,
+                "sugar_g": 23.7,
+                "sodium_mg": 29.6,
+                "serving": "3.42 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 4.7,
+                "iron_mg": 0.9,
+                "potassium_mg": 365.1,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "wheat",
+                "soy",
+                "gluten"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "867"
             },
             {
               "name": "Sliced Buttermilk Bread",

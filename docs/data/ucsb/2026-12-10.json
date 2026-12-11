@@ -1,7 +1,7 @@
 {
   "school": "ucsb",
   "date": "2026-12-10",
-  "scraped_at": "2026-12-10T11:20:32+00:00",
+  "scraped_at": "2026-12-11T06:43:32+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -791,6 +791,35 @@
               "source_id": ""
             },
             {
+              "name": "Pepperoni Pizza",
+              "station": "Pizza",
+              "station_type": "main",
+              "dish_key": "ucsb:pepperoni-pizza",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
               "name": "Cheese Pizza",
               "station": "Pizza",
               "station_type": "main",
@@ -886,6 +915,64 @@
               "tags": [
                 "vegan"
               ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Grilled Turkey Burger",
+              "station": "Grill (Cafe)",
+              "station_type": "main",
+              "dish_key": "ucsb:grilled-turkey-burger",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Brioche Bun",
+              "station": "Grill (Cafe)",
+              "station_type": "main",
+              "dish_key": "ucsb:brioche-bun",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
               "carbon_kg": null,
               "source_id": ""
             },
@@ -2443,10 +2530,10 @@
           "end": "14:30",
           "items": [
             {
-              "name": "Lentil & Brown Rice Soup",
+              "name": "Turkey Rice Soup",
               "station": "Blue Plate Special",
               "station_type": "main",
-              "dish_key": "ucsb:lentil-brown-rice-soup",
+              "dish_key": "ucsb:turkey-rice-soup",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2466,20 +2553,16 @@
                 "vitamin_a_iu": null
               },
               "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
+              "diets": [],
+              "tags": [],
               "carbon_kg": null,
               "source_id": ""
             },
             {
-              "name": "Chicken Broccoli Bake",
+              "name": "Macaroni & Cheese w/Bacon & Jalapeno",
               "station": "Blue Plate Special",
               "station_type": "main",
-              "dish_key": "ucsb:chicken-broccoli-bake",
+              "dish_key": "ucsb:macaroni-cheese-w-bacon-jalapeno",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -2571,10 +2654,10 @@
               "source_id": ""
             },
             {
-              "name": "Beef Birria",
+              "name": "Carnitas Taco",
               "station": "Taqueria (East Side)",
               "station_type": "side",
-              "dish_key": "ucsb:beef-birria",
+              "dish_key": "ucsb:carnitas-taco",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3083,10 +3166,10 @@
               "source_id": ""
             },
             {
-              "name": "Grilled Turkey & Swiss on White",
+              "name": "Grilled Roast Beef & Jack Sandwich",
               "station": "Grill (Cafe)",
               "station_type": "main",
-              "dish_key": "ucsb:grilled-turkey-swiss-on-white",
+              "dish_key": "ucsb:grilled-roast-beef-jack-sandwich",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3380,10 +3463,10 @@
               "source_id": ""
             },
             {
-              "name": "Chicken Nachos",
+              "name": "Chicken Hard Shell Taco",
               "station": "Taqueria (East Side)",
               "station_type": "side",
-              "dish_key": "ucsb:chicken-nachos",
+              "dish_key": "ucsb:chicken-hard-shell-taco",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3896,10 +3979,10 @@
               "source_id": ""
             },
             {
-              "name": "Peach Cobbler",
+              "name": "Brownie Pie",
               "station": "Bakery",
               "station_type": "dessert",
-              "dish_key": "ucsb:peach-cobbler",
+              "dish_key": "ucsb:brownie-pie",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -3920,10 +4003,10 @@
               },
               "allergens": [],
               "diets": [
-                "vegan"
+                "vegetarian"
               ],
               "tags": [
-                "vegan"
+                "vegetarian"
               ],
               "carbon_kg": null,
               "source_id": ""
@@ -7524,43 +7607,10 @@
               "source_id": ""
             },
             {
-              "name": "Steamed Fresh Broccoli",
+              "name": "Spicy Scallop Sushi Plate",
               "station": "International",
               "station_type": "main",
-              "dish_key": "ucsb:steamed-fresh-broccoli",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "California Roll",
-              "station": "International",
-              "station_type": "main",
-              "dish_key": "ucsb:california-roll",
+              "dish_key": "ucsb:spicy-scallop-sushi-plate",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7582,39 +7632,6 @@
               "allergens": [],
               "diets": [],
               "tags": [],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Asparagus & Egg Roll",
-              "station": "International",
-              "station_type": "main",
-              "dish_key": "ucsb:asparagus-egg-roll",
-              "nutrition": {
-                "kcal": null,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
               "carbon_kg": null,
               "source_id": ""
             },

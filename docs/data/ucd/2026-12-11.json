@@ -1,7 +1,7 @@
 {
   "school": "ucd",
   "date": "2026-12-11",
-  "scraped_at": "2026-12-10T11:18:05+00:00",
+  "scraped_at": "2026-12-11T06:41:07+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -5670,43 +5670,6 @@
               "source_id": ""
             },
             {
-              "name": "Scrambled Egg",
-              "station": "Yellow Zone",
-              "station_type": "main",
-              "dish_key": "ucd:scrambled-egg",
-              "nutrition": {
-                "kcal": 138.8,
-                "protein_g": 10.9,
-                "carbs_g": 1.8,
-                "fat_g": 9.5,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "3.05 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "egg"
-              ],
-              "diets": [
-                "vegetarian",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
               "name": "Pork Chorizo Sausage Patties",
               "station": "Yellow Zone",
               "station_type": "main",
@@ -5775,10 +5738,10 @@
               "source_id": ""
             },
             {
-              "name": "Build Your Own Omelette",
+              "name": "It's Friday Scramble Time!!",
               "station": "Yellow Zone",
               "station_type": "main",
-              "dish_key": "ucd:build-your-own-omelette",
+              "dish_key": "ucd:it-s-friday-scramble-time",
               "nutrition": {
                 "kcal": 97.7,
                 "protein_g": 6.6,
@@ -6814,43 +6777,6 @@
               "source_id": ""
             },
             {
-              "name": "Sausage and Onion Pizza",
-              "station": "Blue Zone",
-              "station_type": "main",
-              "dish_key": "ucd:sausage-and-onion-pizza",
-              "nutrition": {
-                "kcal": 227.0,
-                "protein_g": 9.2,
-                "carbs_g": 28.8,
-                "fat_g": 8.5,
-                "fiber_g": null,
-                "sugar_g": 1.8,
-                "sodium_mg": null,
-                "serving": "3.68 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "soy",
-                "wheat",
-                "gluten",
-                "alcohol"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
               "name": "Salad Bar",
               "station": "Green Zone",
               "station_type": "main",
@@ -7280,19 +7206,19 @@
           "end": "20:00",
           "items": [
             {
-              "name": "Friday Fry-Day!!!",
+              "name": "Grass-Fed Cheeseburger",
               "station": "Red Zone",
               "station_type": "main",
-              "dish_key": "ucd:friday-fry-day",
+              "dish_key": "ucd:grass-fed-cheeseburger",
               "nutrition": {
-                "kcal": 161.7,
-                "protein_g": 9.5,
-                "carbs_g": 8.4,
-                "fat_g": 9.5,
+                "kcal": 487.8,
+                "protein_g": 27.1,
+                "carbs_g": 25.3,
+                "fat_g": 30.5,
                 "fiber_g": null,
-                "sugar_g": 1.6,
+                "sugar_g": 3.8,
                 "sodium_mg": null,
-                "serving": "100 g",
+                "serving": "6.41 oz",
                 "sat_fat_g": null,
                 "cholesterol_mg": null,
                 "calcium_mg": null,
@@ -7304,20 +7230,65 @@
               },
               "allergens": [
                 "milk",
-                "soy"
+                "soy",
+                "wheat",
+                "gluten",
+                "sesame"
               ],
-              "diets": [],
+              "diets": [
+                "halal"
+              ],
               "tags": [
-                "lighter"
+                "high_protein"
               ],
               "carbon_kg": null,
               "source_id": ""
             },
             {
-              "name": "Fish & Chips (need to add allergens)",
-              "station": "Yellow Zone",
+              "name": "Beyond  Burger",
+              "station": "Red Zone",
               "station_type": "main",
-              "dish_key": "ucd:fish-chips-need-to-add-allergens",
+              "dish_key": "ucd:beyond-burger",
+              "nutrition": {
+                "kcal": 533.5,
+                "protein_g": 24.8,
+                "carbs_g": 30.6,
+                "fat_g": 35.3,
+                "fiber_g": null,
+                "sugar_g": 2.9,
+                "sodium_mg": null,
+                "serving": "6.51 oz",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "wheat",
+                "gluten",
+                "sesame"
+              ],
+              "diets": [
+                "vegan",
+                "halal"
+              ],
+              "tags": [
+                "high_protein",
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Fish & Chips!!!",
+              "station": "Red Zone",
+              "station_type": "main",
+              "dish_key": "ucd:fish-chips",
               "nutrition": {
                 "kcal": null,
                 "protein_g": null,
@@ -7339,23 +7310,48 @@
               "allergens": [
                 "milk",
                 "egg",
-                "peanuts",
-                "tree_nuts",
                 "soy",
                 "wheat",
                 "gluten",
                 "fish",
-                "shellfish",
-                "sesame",
                 "alcohol"
               ],
-              "diets": [
-                "vegan",
-                "halal"
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": ""
+            },
+            {
+              "name": "Chicken Tendies!!!",
+              "station": "Red Zone",
+              "station_type": "main",
+              "dish_key": "ucd:chicken-tendies",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "egg",
+                "soy",
+                "wheat",
+                "gluten"
               ],
-              "tags": [
-                "vegan"
-              ],
+              "diets": [],
+              "tags": [],
               "carbon_kg": null,
               "source_id": ""
             },
@@ -7435,43 +7431,6 @@
               "source_id": ""
             },
             {
-              "name": "Sausage and Onion Pizza",
-              "station": "Blue Zone",
-              "station_type": "main",
-              "dish_key": "ucd:sausage-and-onion-pizza",
-              "nutrition": {
-                "kcal": 227.0,
-                "protein_g": 9.2,
-                "carbs_g": 28.8,
-                "fat_g": 8.5,
-                "fiber_g": null,
-                "sugar_g": 1.8,
-                "sodium_mg": null,
-                "serving": "3.68 oz",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "soy",
-                "wheat",
-                "gluten",
-                "alcohol"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
               "name": "Salad Bar",
               "station": "Green Zone",
               "station_type": "main",
@@ -7542,43 +7501,6 @@
               "diets": [],
               "tags": [
                 "high_protein",
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": ""
-            },
-            {
-              "name": "Jalapeño Popper Pasta Salad",
-              "station": "Green Zone",
-              "station_type": "main",
-              "dish_key": "ucd:jalape-o-popper-pasta-salad",
-              "nutrition": {
-                "kcal": 386.0,
-                "protein_g": 5.0,
-                "carbs_g": 17.9,
-                "fat_g": 32.9,
-                "fiber_g": null,
-                "sugar_g": 0.7,
-                "sodium_mg": null,
-                "serving": "100 g",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "egg",
-                "soy",
-                "wheat",
-                "gluten"
-              ],
-              "diets": [],
-              "tags": [
                 "lighter"
               ],
               "carbon_kg": null,

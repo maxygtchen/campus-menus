@@ -1,7 +1,7 @@
 {
   "school": "uci",
   "date": "2026-12-11",
-  "scraped_at": "2026-12-10T11:18:25+00:00",
+  "scraped_at": "2026-12-11T06:41:26+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -536,6 +536,40 @@
               ],
               "carbon_kg": null,
               "source_id": "1923_101628_M10583_1_48526"
+            },
+            {
+              "name": "French Toast Sticks",
+              "station": "Home",
+              "station_type": "main",
+              "dish_key": "uci:french-toast-sticks",
+              "nutrition": {
+                "kcal": 304.4,
+                "protein_g": 5.4,
+                "carbs_g": 38.8,
+                "fat_g": 14.2,
+                "fiber_g": 1.4,
+                "sugar_g": 7.7,
+                "sodium_mg": 391.0,
+                "serving": "1 serving",
+                "sat_fat_g": 2.4,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 84.6,
+                "iron_mg": 2.4,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M40042_1_25724"
             },
             {
               "name": "Tofu-Potato Hash",
@@ -2058,35 +2092,33 @@
               "source_id": "1923_101628_L248459_1_482650"
             },
             {
-              "name": "Roasted Cauliflower",
+              "name": "Green Beans Stir Fry",
               "station": "Home",
               "station_type": "main",
-              "dish_key": "uci:roasted-cauliflower",
+              "dish_key": "uci:green-beans-stir-fry",
               "nutrition": {
-                "kcal": 70.6,
-                "protein_g": 2.3,
-                "carbs_g": 6.0,
-                "fat_g": 4.8,
-                "fiber_g": 2.4,
-                "sugar_g": 2.3,
-                "sodium_mg": 173.3,
-                "serving": "N/A cup",
-                "sat_fat_g": 0.7,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 26.9,
-                "iron_mg": 0.5,
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "3 ozw",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
                 "potassium_mg": null,
-                "vitamin_c_mg": 57.5,
+                "vitamin_c_mg": null,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 0.0
+                "vitamin_a_iu": null
               },
               "allergens": [],
               "diets": [],
-              "tags": [
-                "lighter"
-              ],
+              "tags": [],
               "carbon_kg": null,
-              "source_id": "1923_101628_M33009_1_28765"
+              "source_id": "1923_101628_A16205_1_524517"
             },
             {
               "name": "Classic Cheese Pizza",
@@ -2155,6 +2187,37 @@
               ],
               "carbon_kg": null,
               "source_id": "1923_101628_M40482_1_33322"
+            },
+            {
+              "name": "Roasted Cauliflower",
+              "station": "Farmer's Market",
+              "station_type": "main",
+              "dish_key": "uci:roasted-cauliflower",
+              "nutrition": {
+                "kcal": 70.6,
+                "protein_g": 2.3,
+                "carbs_g": 6.0,
+                "fat_g": 4.8,
+                "fiber_g": 2.4,
+                "sugar_g": 2.3,
+                "sodium_mg": 173.3,
+                "serving": "N/A cup",
+                "sat_fat_g": 0.7,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 26.9,
+                "iron_mg": 0.5,
+                "potassium_mg": null,
+                "vitamin_c_mg": 57.5,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1923_101628_M34418_1_30296"
             },
             {
               "name": "Hard-Cooked Egg",
@@ -4497,27 +4560,58 @@
           "end": "20:30",
           "items": [
             {
-              "name": "BBQ Spiced Shredded Chicken",
+              "name": "Green Beans Gremolada",
               "station": "Compass",
               "station_type": "main",
-              "dish_key": "uci:bbq-spiced-shredded-chicken",
+              "dish_key": "uci:green-beans-gremolada",
               "nutrition": {
-                "kcal": 110.7,
-                "protein_g": 16.0,
-                "carbs_g": 0.5,
-                "fat_g": 4.5,
-                "fiber_g": 0.1,
-                "sugar_g": 0.4,
-                "sodium_mg": 405.9,
+                "kcal": 69.7,
+                "protein_g": 1.7,
+                "carbs_g": 6.4,
+                "fat_g": 4.8,
+                "fiber_g": 2.5,
+                "sugar_g": 2.9,
+                "sodium_mg": 28.7,
                 "serving": "3 ozw",
-                "sat_fat_g": 1.0,
-                "cholesterol_mg": 76.2,
-                "calcium_mg": 7.4,
-                "iron_mg": 0.7,
+                "sat_fat_g": 0.4,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 34.9,
+                "iron_mg": 1.0,
+                "potassium_mg": null,
+                "vitamin_c_mg": 12.0,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": 33.8
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1821_122168_M40855_1_8727"
+            },
+            {
+              "name": "Basmati Rice",
+              "station": "Compass",
+              "station_type": "main",
+              "dish_key": "uci:basmati-rice",
+              "nutrition": {
+                "kcal": 134.4,
+                "protein_g": 3.4,
+                "carbs_g": 30.2,
+                "fat_g": 0.0,
+                "fiber_g": 0.8,
+                "sugar_g": 0.0,
+                "sodium_mg": 2.4,
+                "serving": "N/A cup",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 4.0,
+                "iron_mg": 0.0,
                 "potassium_mg": null,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 10.4
+                "vitamin_a_iu": 0.0
               },
               "allergens": [],
               "diets": [],
@@ -4525,69 +4619,7 @@
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1821_122168_M40947_1_12440"
-            },
-            {
-              "name": "Steamed Corn",
-              "station": "Compass",
-              "station_type": "main",
-              "dish_key": "uci:steamed-corn",
-              "nutrition": {
-                "kcal": 78.2,
-                "protein_g": 2.7,
-                "carbs_g": 18.4,
-                "fat_g": 0.7,
-                "fiber_g": 1.9,
-                "sugar_g": 2.2,
-                "sodium_mg": 2.7,
-                "serving": "N/A cup",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 3.6,
-                "iron_mg": 0.4,
-                "potassium_mg": null,
-                "vitamin_c_mg": 5.7,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 8.9
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M39035_1_41780"
-            },
-            {
-              "name": "Spanish Rice",
-              "station": "Compass",
-              "station_type": "main",
-              "dish_key": "uci:spanish-rice",
-              "nutrition": {
-                "kcal": 102.4,
-                "protein_g": 2.3,
-                "carbs_g": 19.3,
-                "fat_g": 2.1,
-                "fiber_g": 1.3,
-                "sugar_g": 0.8,
-                "sodium_mg": 68.5,
-                "serving": "N/A cup",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 11.3,
-                "iron_mg": 0.6,
-                "potassium_mg": null,
-                "vitamin_c_mg": 5.5,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": 2.8
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1821_122168_M10274_1_1832"
+              "source_id": "1821_122168_M9619_1_32609"
             },
             {
               "name": "Chicken Fried Beef Steak & Gravy",
@@ -4657,37 +4689,35 @@
               "source_id": "1821_122168_M39032_1_16250"
             },
             {
-              "name": "Plant-Based Shepherd’s Pie",
+              "name": "Baked Penne Casserole",
               "station": "The Twisted Root",
               "station_type": "main",
-              "dish_key": "uci:plant-based-shepherd-s-pie",
+              "dish_key": "uci:baked-penne-casserole",
               "nutrition": {
-                "kcal": 243.5,
-                "protein_g": 11.5,
-                "carbs_g": 17.1,
-                "fat_g": 15.1,
-                "fiber_g": 5.8,
-                "sugar_g": 6.3,
-                "sodium_mg": 445.6,
-                "serving": "1 serving",
-                "sat_fat_g": 1.7,
+                "kcal": 146.4,
+                "protein_g": 3.4,
+                "carbs_g": 29.7,
+                "fat_g": 2.3,
+                "fiber_g": 2.5,
+                "sugar_g": 4.7,
+                "sodium_mg": 342.5,
+                "serving": "4 fl oz",
+                "sat_fat_g": 1.1,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 87.3,
-                "iron_mg": 2.1,
+                "calcium_mg": 129.3,
+                "iron_mg": 1.4,
                 "potassium_mg": null,
-                "vitamin_c_mg": 42.2,
+                "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": null,
-                "vitamin_a_iu": 13.5
+                "vitamin_a_iu": 0.0
               },
-              "allergens": [
-                "soy"
-              ],
+              "allergens": [],
               "diets": [],
               "tags": [
                 "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1821_122168_M35569_1_33311"
+              "source_id": "1821_122168_M35730_1_68"
             },
             {
               "name": "Classic Cheese Pizza",
