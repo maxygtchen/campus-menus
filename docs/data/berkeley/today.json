@@ -1,7 +1,7 @@
 {
   "school": "berkeley",
   "date": "2026-12-12",
-  "scraped_at": "2026-12-12T12:19:30+00:00",
+  "scraped_at": "2026-12-13T05:16:51+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -409,43 +409,6 @@
               "source_id": "2000"
             },
             {
-              "name": "Vegan Mac and Cheese Bake",
-              "station": "Pasta",
-              "station_type": "main",
-              "dish_key": "berkeley:vegan-mac-and-cheese-bake",
-              "nutrition": {
-                "kcal": 478.8,
-                "protein_g": 8.3,
-                "carbs_g": 65.9,
-                "fat_g": 21.1,
-                "fiber_g": 3.6,
-                "sugar_g": 3.5,
-                "sodium_mg": 940.9,
-                "serving": "6 oz",
-                "sat_fat_g": 6.8,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 95.7,
-                "iron_mg": 2.4,
-                "potassium_mg": 22.8,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "wheat",
-                "soy",
-                "gluten"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": 0.2,
-              "source_id": "2130"
-            },
-            {
               "name": "Sauteed Green Beans",
               "station": "Pasta",
               "station_type": "main",
@@ -517,6 +480,77 @@
               "source_id": "1861"
             },
             {
+              "name": "Spaghetti",
+              "station": "Pasta",
+              "station_type": "main",
+              "dish_key": "berkeley:spaghetti",
+              "nutrition": {
+                "kcal": 178.7,
+                "protein_g": 5.6,
+                "carbs_g": 33.5,
+                "fat_g": 2.9,
+                "fiber_g": 1.6,
+                "sugar_g": 1.6,
+                "sodium_mg": 393.3,
+                "serving": "4.07 oz",
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 1.4,
+                "potassium_mg": 0.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "wheat",
+                "gluten"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "452"
+            },
+            {
+              "name": "Housemade Marinara Sauce",
+              "station": "Pasta",
+              "station_type": "main",
+              "dish_key": "berkeley:housemade-marinara-sauce",
+              "nutrition": {
+                "kcal": 70.4,
+                "protein_g": 1.2,
+                "carbs_g": 6.4,
+                "fat_g": 4.3,
+                "fiber_g": 1.3,
+                "sugar_g": 1.4,
+                "sodium_mg": 250.8,
+                "serving": "2.33 oz",
+                "sat_fat_g": 0.6,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 8.2,
+                "iron_mg": 0.3,
+                "potassium_mg": 298.0,
+                "vitamin_c_mg": 0.5,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 7.5
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1337"
+            },
+            {
               "name": "Halal Chicken Breast",
               "station": "Allergen Friendly",
               "station_type": "main",
@@ -551,27 +585,27 @@
               "source_id": "848"
             },
             {
-              "name": "Plant Based Cheese Sauce",
+              "name": "Housemade Marinara Sauce",
               "station": "Allergen Friendly",
               "station_type": "main",
-              "dish_key": "berkeley:plant-based-cheese-sauce",
+              "dish_key": "berkeley:housemade-marinara-sauce",
               "nutrition": {
-                "kcal": 88.5,
-                "protein_g": 0.0,
-                "carbs_g": 7.1,
-                "fat_g": 7.1,
-                "fiber_g": 0.0,
-                "sugar_g": 0.9,
-                "sodium_mg": 203.8,
-                "serving": "2 oz",
-                "sat_fat_g": 2.2,
+                "kcal": 70.4,
+                "protein_g": 1.2,
+                "carbs_g": 6.4,
+                "fat_g": 4.3,
+                "fiber_g": 1.3,
+                "sugar_g": 1.4,
+                "sodium_mg": 250.8,
+                "serving": "2.33 oz",
+                "sat_fat_g": 0.6,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 79.7,
-                "iron_mg": 0.1,
-                "potassium_mg": 8.9,
-                "vitamin_c_mg": 0.0,
+                "calcium_mg": 8.2,
+                "iron_mg": 0.3,
+                "potassium_mg": 298.0,
+                "vitamin_c_mg": 0.5,
                 "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
+                "vitamin_a_iu": 7.5
               },
               "allergens": [],
               "diets": [
@@ -581,8 +615,8 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.0,
-              "source_id": "1765"
+              "carbon_kg": 0.1,
+              "source_id": "1337"
             },
             {
               "name": "Gluten Free Penne Pasta",
@@ -721,39 +755,6 @@
               "source_id": "1139"
             },
             {
-              "name": "Fiery Veggie Chili",
-              "station": "Soup",
-              "station_type": "side",
-              "dish_key": "berkeley:fiery-veggie-chili",
-              "nutrition": {
-                "kcal": 129.3,
-                "protein_g": 5.0,
-                "carbs_g": 23.0,
-                "fat_g": 0.3,
-                "fiber_g": 5.0,
-                "sugar_g": 8.0,
-                "sodium_mg": 659.4,
-                "serving": "8 oz",
-                "sat_fat_g": 0.0,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 55.0,
-                "iron_mg": 2.0,
-                "potassium_mg": 1188.9,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": 0.2,
-              "source_id": "1466"
-            },
-            {
               "name": "Southwestern Corn Chowder",
               "station": "Soup",
               "station_type": "side",
@@ -785,6 +786,39 @@
               ],
               "carbon_kg": 0.1,
               "source_id": "519"
+            },
+            {
+              "name": "Split Pea Soup",
+              "station": "Soup",
+              "station_type": "side",
+              "dish_key": "berkeley:split-pea-soup",
+              "nutrition": {
+                "kcal": 231.6,
+                "protein_g": 16.7,
+                "carbs_g": 36.1,
+                "fat_g": 1.9,
+                "fiber_g": 6.5,
+                "sugar_g": 2.8,
+                "sodium_mg": 777.6,
+                "serving": "8 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 55.5,
+                "iron_mg": 4.0,
+                "potassium_mg": 481.4,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "520"
             },
             {
               "name": "Non Fat Plain Greek Yogurt",
@@ -3141,43 +3175,6 @@
               "source_id": "2000"
             },
             {
-              "name": "Vegan Mac and Cheese Bake",
-              "station": "Pasta",
-              "station_type": "main",
-              "dish_key": "berkeley:vegan-mac-and-cheese-bake",
-              "nutrition": {
-                "kcal": 478.8,
-                "protein_g": 8.3,
-                "carbs_g": 65.9,
-                "fat_g": 21.1,
-                "fiber_g": 3.6,
-                "sugar_g": 3.5,
-                "sodium_mg": 940.9,
-                "serving": "6 oz",
-                "sat_fat_g": 6.8,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 95.7,
-                "iron_mg": 2.4,
-                "potassium_mg": 22.8,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "wheat",
-                "soy",
-                "gluten"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": 0.2,
-              "source_id": "2130"
-            },
-            {
               "name": "Sauteed Green Beans",
               "station": "Pasta",
               "station_type": "main",
@@ -3247,6 +3244,77 @@
               ],
               "carbon_kg": 0.0,
               "source_id": "1861"
+            },
+            {
+              "name": "Marinara Sauce",
+              "station": "Pasta",
+              "station_type": "main",
+              "dish_key": "berkeley:marinara-sauce",
+              "nutrition": {
+                "kcal": 33.1,
+                "protein_g": 1.3,
+                "carbs_g": 5.5,
+                "fat_g": 0.8,
+                "fiber_g": 1.3,
+                "sugar_g": 0.2,
+                "sodium_mg": 217.2,
+                "serving": "2.84 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 11.5,
+                "iron_mg": 0.6,
+                "potassium_mg": 238.2,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1066"
+            },
+            {
+              "name": "Penne Pasta",
+              "station": "Pasta",
+              "station_type": "main",
+              "dish_key": "berkeley:penne-pasta",
+              "nutrition": {
+                "kcal": 168.9,
+                "protein_g": 5.6,
+                "carbs_g": 33.4,
+                "fat_g": 1.9,
+                "fiber_g": 1.6,
+                "sugar_g": 1.6,
+                "sodium_mg": 393.1,
+                "serving": "4.03 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 1.4,
+                "potassium_mg": 0.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "wheat",
+                "gluten"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "445"
             },
             {
               "name": "Halal Ground Beef",
@@ -3420,27 +3488,27 @@
               "source_id": "1055"
             },
             {
-              "name": "Root Vegetables",
+              "name": "Roasted Vegetables",
               "station": "Allergen Friendly",
               "station_type": "main",
-              "dish_key": "berkeley:root-vegetables",
+              "dish_key": "berkeley:roasted-vegetables",
               "nutrition": {
-                "kcal": 116.9,
-                "protein_g": 1.2,
-                "carbs_g": 13.8,
-                "fat_g": 6.6,
-                "fiber_g": 3.1,
-                "sugar_g": 3.5,
-                "sodium_mg": 280.7,
-                "serving": "3.77 oz",
-                "sat_fat_g": 0.9,
+                "kcal": 35.8,
+                "protein_g": 1.7,
+                "carbs_g": 5.2,
+                "fat_g": 1.4,
+                "fiber_g": 1.9,
+                "sugar_g": 2.8,
+                "sodium_mg": 101.1,
+                "serving": "3 oz",
+                "sat_fat_g": 0.2,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 34.0,
+                "calcium_mg": 19.8,
                 "iron_mg": 0.6,
-                "potassium_mg": 313.1,
-                "vitamin_c_mg": 11.2,
+                "potassium_mg": 299.0,
+                "vitamin_c_mg": 50.9,
                 "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 262.1
+                "vitamin_a_iu": 42.6
               },
               "allergens": [],
               "diets": [
@@ -3450,8 +3518,8 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.1,
-              "source_id": "1146"
+              "carbon_kg": 0.0,
+              "source_id": "1381"
             },
             {
               "name": "Southwestern Corn Chowder",
@@ -3487,24 +3555,24 @@
               "source_id": "519"
             },
             {
-              "name": "Fiery Veggie Chili",
+              "name": "Split Pea Soup",
               "station": "Soup",
               "station_type": "side",
-              "dish_key": "berkeley:fiery-veggie-chili",
+              "dish_key": "berkeley:split-pea-soup",
               "nutrition": {
-                "kcal": 129.3,
-                "protein_g": 5.0,
-                "carbs_g": 23.0,
-                "fat_g": 0.3,
-                "fiber_g": 5.0,
-                "sugar_g": 8.0,
-                "sodium_mg": 659.4,
+                "kcal": 231.6,
+                "protein_g": 16.7,
+                "carbs_g": 36.1,
+                "fat_g": 1.9,
+                "fiber_g": 6.5,
+                "sugar_g": 2.8,
+                "sodium_mg": 777.6,
                 "serving": "8 oz",
                 "sat_fat_g": 0.0,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 55.0,
-                "iron_mg": 2.0,
-                "potassium_mg": 1188.9,
+                "calcium_mg": 55.5,
+                "iron_mg": 4.0,
+                "potassium_mg": 481.4,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
@@ -3516,8 +3584,8 @@
               "tags": [
                 "vegan"
               ],
-              "carbon_kg": 0.2,
-              "source_id": "1466"
+              "carbon_kg": 0.1,
+              "source_id": "520"
             },
             {
               "name": "Romaine Lettuce",
@@ -6633,23 +6701,23 @@
               "source_id": "1505"
             },
             {
-              "name": "Vegan Midnight Cookie",
+              "name": "Vegan Oatmeal Raisin Cookie",
               "station": "Dessert",
               "station_type": "dessert",
-              "dish_key": "berkeley:vegan-midnight-cookie",
+              "dish_key": "berkeley:vegan-oatmeal-raisin-cookie",
               "nutrition": {
-                "kcal": 65.8,
-                "protein_g": 1.0,
-                "carbs_g": 15.2,
-                "fat_g": 4.0,
-                "fiber_g": 1.0,
-                "sugar_g": 0.0,
-                "sodium_mg": 58.7,
+                "kcal": 84.2,
+                "protein_g": 1.4,
+                "carbs_g": 18.9,
+                "fat_g": 2.8,
+                "fiber_g": 0.9,
+                "sugar_g": 12.3,
+                "sodium_mg": 49.1,
                 "serving": "1 oz",
-                "sat_fat_g": 2.0,
+                "sat_fat_g": 1.4,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 4.0,
-                "iron_mg": 1.0,
+                "calcium_mg": 6.6,
+                "iron_mg": 0.2,
                 "potassium_mg": 0.0,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
@@ -6657,7 +6725,6 @@
               },
               "allergens": [
                 "wheat",
-                "soy",
                 "gluten"
               ],
               "diets": [
@@ -6667,8 +6734,8 @@
               "tags": [
                 "vegan"
               ],
-              "carbon_kg": 0.0,
-              "source_id": "1484"
+              "carbon_kg": 0.1,
+              "source_id": "430"
             },
             {
               "name": "Coffee (black)",
@@ -7093,35 +7160,38 @@
               "source_id": "738"
             },
             {
-              "name": "Sauteed Spinach and Tomato",
+              "name": "Braised Collard Greens",
               "station": "Center Plate",
               "station_type": "main",
-              "dish_key": "berkeley:sauteed-spinach-and-tomato",
+              "dish_key": "berkeley:braised-collard-greens",
               "nutrition": {
-                "kcal": 73.7,
-                "protein_g": 2.7,
-                "carbs_g": 4.4,
-                "fat_g": 5.6,
-                "fiber_g": 2.2,
-                "sugar_g": 0.9,
-                "sodium_mg": 208.4,
+                "kcal": 45.8,
+                "protein_g": 2.5,
+                "carbs_g": 5.9,
+                "fat_g": 0.0,
+                "fiber_g": 2.5,
+                "sugar_g": 3.0,
+                "sodium_mg": 301.4,
                 "serving": "4 oz",
-                "sat_fat_g": 0.7,
+                "sat_fat_g": 0.0,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 90.2,
-                "iron_mg": 2.4,
-                "potassium_mg": 534.8,
-                "vitamin_c_mg": 27.6,
+                "calcium_mg": 87.9,
+                "iron_mg": 0.8,
+                "potassium_mg": 177.7,
+                "vitamin_c_mg": 0.9,
                 "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 413.8
+                "vitamin_a_iu": 0.0
               },
               "allergens": [],
-              "diets": [],
+              "diets": [
+                "vegan"
+              ],
               "tags": [
-                "lighter"
+                "lighter",
+                "vegan"
               ],
               "carbon_kg": 0.1,
-              "source_id": "396"
+              "source_id": "589"
             },
             {
               "name": "Gluten Free Penne Pasta",
@@ -8500,23 +8570,23 @@
               "source_id": "1505"
             },
             {
-              "name": "Vegan Midnight Cookie",
+              "name": "Vegan Oatmeal Raisin Cookie",
               "station": "Dessert",
               "station_type": "dessert",
-              "dish_key": "berkeley:vegan-midnight-cookie",
+              "dish_key": "berkeley:vegan-oatmeal-raisin-cookie",
               "nutrition": {
-                "kcal": 65.8,
-                "protein_g": 1.0,
-                "carbs_g": 15.2,
-                "fat_g": 4.0,
-                "fiber_g": 1.0,
-                "sugar_g": 0.0,
-                "sodium_mg": 58.7,
+                "kcal": 84.2,
+                "protein_g": 1.4,
+                "carbs_g": 18.9,
+                "fat_g": 2.8,
+                "fiber_g": 0.9,
+                "sugar_g": 12.3,
+                "sodium_mg": 49.1,
                 "serving": "1 oz",
-                "sat_fat_g": 2.0,
+                "sat_fat_g": 1.4,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 4.0,
-                "iron_mg": 1.0,
+                "calcium_mg": 6.6,
+                "iron_mg": 0.2,
                 "potassium_mg": 0.0,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
@@ -8524,7 +8594,6 @@
               },
               "allergens": [
                 "wheat",
-                "soy",
                 "gluten"
               ],
               "diets": [
@@ -8534,8 +8603,8 @@
               "tags": [
                 "vegan"
               ],
-              "carbon_kg": 0.0,
-              "source_id": "1484"
+              "carbon_kg": 0.1,
+              "source_id": "430"
             },
             {
               "name": "Non Fat Plain Greek Yogurt",
@@ -9105,55 +9174,57 @@
               "source_id": "501"
             },
             {
-              "name": "Turkey Sausage Link",
+              "name": "Pork Sausage Patty",
               "station": "Center Plate",
               "station_type": "main",
-              "dish_key": "berkeley:turkey-sausage-link",
+              "dish_key": "berkeley:pork-sausage-patty",
               "nutrition": {
-                "kcal": 111.5,
-                "protein_g": 9.1,
-                "carbs_g": 1.0,
-                "fat_g": 8.1,
+                "kcal": 217.7,
+                "protein_g": 6.9,
+                "carbs_g": 0.0,
+                "fat_g": 20.7,
                 "fiber_g": 0.0,
                 "sugar_g": 0.0,
-                "sodium_mg": 394.9,
-                "serving": "2 oz",
-                "sat_fat_g": 2.0,
-                "cholesterol_mg": 40.5,
-                "calcium_mg": 13.2,
-                "iron_mg": 1.0,
-                "potassium_mg": 141.8,
+                "sodium_mg": 323.3,
+                "serving": "1.79 oz",
+                "sat_fat_g": 7.0,
+                "cholesterol_mg": 34.6,
+                "calcium_mg": 0.0,
+                "iron_mg": 0.5,
+                "potassium_mg": 0.0,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
               },
-              "allergens": [],
+              "allergens": [
+                "pork"
+              ],
               "diets": [],
               "tags": [
                 "lighter"
               ],
-              "carbon_kg": 0.2,
-              "source_id": "507"
+              "carbon_kg": 0.5,
+              "source_id": "506"
             },
             {
-              "name": "Fried Tater Tots",
+              "name": "Fried Potato Cubes",
               "station": "Center Plate",
               "station_type": "main",
-              "dish_key": "berkeley:fried-tater-tots",
+              "dish_key": "berkeley:fried-potato-cubes",
               "nutrition": {
-                "kcal": 234.7,
-                "protein_g": 2.7,
-                "carbs_g": 25.6,
-                "fat_g": 14.2,
-                "fiber_g": 1.4,
-                "sugar_g": 1.3,
-                "sodium_mg": 310.4,
-                "serving": "4.07 oz",
-                "sat_fat_g": 2.2,
+                "kcal": 136.3,
+                "protein_g": 1.8,
+                "carbs_g": 18.1,
+                "fat_g": 6.1,
+                "fiber_g": 0.9,
+                "sugar_g": 0.0,
+                "sodium_mg": 343.8,
+                "serving": "3 oz",
+                "sat_fat_g": 0.6,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 0.0,
-                "iron_mg": 0.7,
-                "potassium_mg": 350.9,
+                "calcium_mg": 9.1,
+                "iron_mg": 0.0,
+                "potassium_mg": 253.3,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
@@ -9166,8 +9237,8 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.1,
-              "source_id": "966"
+              "carbon_kg": 0.0,
+              "source_id": "964"
             },
             {
               "name": "Roma Pesto Pizza",
@@ -9415,6 +9486,79 @@
               ],
               "carbon_kg": 0.0,
               "source_id": "482"
+            },
+            {
+              "name": "Beef Meatball Marinara",
+              "station": "While It Last Center Plate",
+              "station_type": "main",
+              "dish_key": "berkeley:beef-meatball-marinara",
+              "nutrition": {
+                "kcal": 215.6,
+                "protein_g": 10.9,
+                "carbs_g": 10.4,
+                "fat_g": 6.5,
+                "fiber_g": 2.6,
+                "sugar_g": 0.0,
+                "sodium_mg": 616.5,
+                "serving": "4 oz",
+                "sat_fat_g": 5.8,
+                "cholesterol_mg": 45.9,
+                "calcium_mg": 160.2,
+                "iron_mg": 2.0,
+                "potassium_mg": 160.7,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk",
+                "wheat",
+                "soy",
+                "gluten"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "735"
+            },
+            {
+              "name": "Farfalle Pasta",
+              "station": "While It Last Center Plate",
+              "station_type": "main",
+              "dish_key": "berkeley:farfalle-pasta",
+              "nutrition": {
+                "kcal": 169.0,
+                "protein_g": 5.6,
+                "carbs_g": 33.4,
+                "fat_g": 1.9,
+                "fiber_g": 1.6,
+                "sugar_g": 1.6,
+                "sodium_mg": 196.7,
+                "serving": "4.02 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 1.4,
+                "potassium_mg": 0.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "wheat",
+                "gluten"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "437"
             },
             {
               "name": "Belgian Waffle",
@@ -11987,43 +12131,6 @@
               "source_id": "2876"
             },
             {
-              "name": "Rigatoni Pasta",
-              "station": "Pasta",
-              "station_type": "main",
-              "dish_key": "berkeley:rigatoni-pasta",
-              "nutrition": {
-                "kcal": 152.9,
-                "protein_g": 6.4,
-                "carbs_g": 31.0,
-                "fat_g": 2.3,
-                "fiber_g": 4.8,
-                "sugar_g": 1.6,
-                "sodium_mg": 98.2,
-                "serving": "4.01 oz",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 0.0,
-                "iron_mg": 2.9,
-                "potassium_mg": 0.0,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "wheat",
-                "gluten"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.1,
-              "source_id": "451"
-            },
-            {
               "name": "Marinara Sauce",
               "station": "Pasta",
               "station_type": "main",
@@ -12128,24 +12235,24 @@
               "source_id": "550"
             },
             {
-              "name": "Assorted Dinner Rolls",
+              "name": "Bread Stick Focaccia",
               "station": "Pasta",
               "station_type": "main",
-              "dish_key": "berkeley:assorted-dinner-rolls",
+              "dish_key": "berkeley:bread-stick-focaccia",
               "nutrition": {
-                "kcal": 107.8,
-                "protein_g": 3.4,
-                "carbs_g": 20.4,
-                "fat_g": 1.1,
-                "fiber_g": 1.1,
+                "kcal": 141.2,
+                "protein_g": 5.0,
+                "carbs_g": 20.3,
+                "fat_g": 4.5,
+                "fiber_g": 1.0,
                 "sugar_g": 0.0,
-                "sodium_mg": 249.5,
-                "serving": "1.2 oz",
+                "sodium_mg": 317.5,
+                "serving": "2 oz",
                 "sat_fat_g": 0.0,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 11.3,
-                "iron_mg": 1.4,
-                "potassium_mg": 39.7,
+                "calcium_mg": 0.0,
+                "iron_mg": 0.0,
+                "potassium_mg": 0.0,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
@@ -12162,7 +12269,44 @@
                 "vegan"
               ],
               "carbon_kg": 0.0,
-              "source_id": "1861"
+              "source_id": "3298"
+            },
+            {
+              "name": "Farfalle Pasta",
+              "station": "Pasta",
+              "station_type": "main",
+              "dish_key": "berkeley:farfalle-pasta",
+              "nutrition": {
+                "kcal": 169.0,
+                "protein_g": 5.6,
+                "carbs_g": 33.4,
+                "fat_g": 1.9,
+                "fiber_g": 1.6,
+                "sugar_g": 1.6,
+                "sodium_mg": 196.7,
+                "serving": "4.02 oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 1.4,
+                "potassium_mg": 0.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "wheat",
+                "gluten"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "437"
             },
             {
               "name": "Halal Broccoli Beef",
@@ -12367,42 +12511,37 @@
               "source_id": "520"
             },
             {
-              "name": "Lobster Bisque",
+              "name": "Grandma Mary's Chicken Soup",
               "station": "Soup",
               "station_type": "side",
-              "dish_key": "berkeley:lobster-bisque",
+              "dish_key": "berkeley:grandma-mary-s-chicken-soup",
               "nutrition": {
-                "kcal": 338.5,
-                "protein_g": 10.5,
-                "carbs_g": 15.0,
-                "fat_g": 25.9,
-                "fiber_g": 0.0,
-                "sugar_g": 1.1,
-                "sodium_mg": 1110.3,
+                "kcal": 120.4,
+                "protein_g": 12.0,
+                "carbs_g": 15.7,
+                "fat_g": 1.4,
+                "fiber_g": 1.9,
+                "sugar_g": 2.8,
+                "sodium_mg": 786.9,
                 "serving": "8 oz",
-                "sat_fat_g": 8.1,
-                "cholesterol_mg": 24.0,
-                "calcium_mg": 119.1,
-                "iron_mg": 0.4,
-                "potassium_mg": 198.5,
+                "sat_fat_g": 0.9,
+                "cholesterol_mg": 32.4,
+                "calcium_mg": 37.0,
+                "iron_mg": 0.5,
+                "potassium_mg": 536.9,
                 "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.3,
+                "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
               },
               "allergens": [
-                "milk",
                 "egg",
-                "fish",
-                "shellfish",
                 "wheat",
-                "soy",
-                "gluten",
-                "alcohol"
+                "gluten"
               ],
               "diets": [],
               "tags": [],
-              "carbon_kg": 1.2,
-              "source_id": "1892"
+              "carbon_kg": 0.5,
+              "source_id": "511"
             },
             {
               "name": "Romaine Lettuce",
@@ -14892,23 +15031,23 @@
               "source_id": "507"
             },
             {
-              "name": "Mung Bean Patty",
+              "name": "Vegan Breakfast \"Sausage\" Patty",
               "station": "Chef's Table",
               "station_type": "main",
-              "dish_key": "berkeley:mung-bean-patty",
+              "dish_key": "berkeley:vegan-breakfast-sausage-patty",
               "nutrition": {
-                "kcal": 169.2,
-                "protein_g": 11.8,
-                "carbs_g": 1.7,
-                "fat_g": 11.8,
-                "fiber_g": 0.0,
+                "kcal": 280.5,
+                "protein_g": 20.0,
+                "carbs_g": 6.0,
+                "fat_g": 20.0,
+                "fiber_g": 2.0,
                 "sugar_g": 0.0,
-                "sodium_mg": 439.7,
-                "serving": "3.4 oz",
-                "sat_fat_g": 0.8,
+                "sodium_mg": 390.4,
+                "serving": "4.03 oz",
+                "sat_fat_g": 6.0,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 16.9,
-                "iron_mg": 0.0,
+                "calcium_mg": 20.2,
+                "iron_mg": 4.5,
                 "potassium_mg": 0.0,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
@@ -14919,37 +15058,39 @@
                 "vegan"
               ],
               "tags": [
+                "high_protein",
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.2,
-              "source_id": "489"
+              "carbon_kg": 0.3,
+              "source_id": "1331"
             },
             {
-              "name": "Pancakes",
+              "name": "Halal French Toast",
               "station": "Chef's Table",
               "station_type": "main",
-              "dish_key": "berkeley:pancakes",
+              "dish_key": "berkeley:halal-french-toast",
               "nutrition": {
-                "kcal": 245.0,
-                "protein_g": 0.0,
-                "carbs_g": 46.4,
-                "fat_g": 3.8,
-                "fiber_g": 1.6,
-                "sugar_g": 0.0,
-                "sodium_mg": 665.5,
-                "serving": "4.08 oz",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 15.5,
-                "iron_mg": 2.5,
-                "potassium_mg": 61.9,
+                "kcal": 279.5,
+                "protein_g": 7.1,
+                "carbs_g": 21.3,
+                "fat_g": 18.2,
+                "fiber_g": 0.7,
+                "sugar_g": 3.9,
+                "sodium_mg": 290.6,
+                "serving": "3.12 oz",
+                "sat_fat_g": 4.8,
+                "cholesterol_mg": 145.4,
+                "calcium_mg": 77.9,
+                "iron_mg": 1.6,
+                "potassium_mg": 48.1,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
               },
               "allergens": [
                 "milk",
+                "egg",
                 "wheat",
                 "gluten"
               ],
@@ -14961,8 +15102,8 @@
                 "lighter",
                 "vegetarian"
               ],
-              "carbon_kg": 0.0,
-              "source_id": "750"
+              "carbon_kg": 0.3,
+              "source_id": "534"
             },
             {
               "name": "Basmati Rice",
@@ -15106,24 +15247,24 @@
               "source_id": "813"
             },
             {
-              "name": "Pepperoni Pizza",
+              "name": "Sausage Pizza",
               "station": "Fire & Flour",
               "station_type": "main",
-              "dish_key": "berkeley:pepperoni-pizza",
+              "dish_key": "berkeley:sausage-pizza",
               "nutrition": {
-                "kcal": 303.5,
-                "protein_g": 12.3,
-                "carbs_g": 29.9,
-                "fat_g": 14.9,
+                "kcal": 283.3,
+                "protein_g": 12.0,
+                "carbs_g": 30.1,
+                "fat_g": 12.9,
                 "fiber_g": 1.1,
                 "sugar_g": 0.6,
-                "sodium_mg": 629.9,
+                "sodium_mg": 486.8,
                 "serving": "3.78 oz",
-                "sat_fat_g": 6.8,
-                "cholesterol_mg": 33.5,
-                "calcium_mg": 166.1,
-                "iron_mg": 2.0,
-                "potassium_mg": 265.7,
+                "sat_fat_g": 6.0,
+                "cholesterol_mg": 29.5,
+                "calcium_mg": 173.6,
+                "iron_mg": 1.9,
+                "potassium_mg": 301.1,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
@@ -15140,41 +15281,38 @@
                 "lighter"
               ],
               "carbon_kg": 0.6,
-              "source_id": "853"
+              "source_id": "859"
             },
             {
-              "name": "Halal Chicken Thigh",
+              "name": "Seasoned Grilled Chicken Breast",
               "station": "Pure Plates",
               "station_type": "main",
-              "dish_key": "berkeley:halal-chicken-thigh",
+              "dish_key": "berkeley:seasoned-grilled-chicken-breast",
               "nutrition": {
-                "kcal": 158.5,
-                "protein_g": 22.3,
+                "kcal": 3.8,
+                "protein_g": 0.0,
                 "carbs_g": 0.0,
-                "fat_g": 6.9,
+                "fat_g": 0.4,
                 "fiber_g": 0.0,
                 "sugar_g": 0.0,
-                "sodium_mg": 304.6,
+                "sodium_mg": 163.8,
                 "serving": "4 oz",
-                "sat_fat_g": 1.5,
-                "cholesterol_mg": 106.6,
-                "calcium_mg": 8.7,
-                "iron_mg": 0.9,
-                "potassium_mg": 277.4,
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 0.0,
+                "potassium_mg": 0.0,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 7.9
+                "vitamin_a_iu": 0.0
               },
               "allergens": [],
-              "diets": [
-                "halal"
-              ],
+              "diets": [],
               "tags": [
-                "high_protein",
                 "lighter"
               ],
-              "carbon_kg": 0.5,
-              "source_id": "1571"
+              "carbon_kg": 0.0,
+              "source_id": "906"
             },
             {
               "name": "Braised Mung Bean",

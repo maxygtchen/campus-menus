@@ -1,7 +1,7 @@
 {
   "school": "berkeley",
   "date": "2026-12-13",
-  "scraped_at": "2026-12-12T12:19:38+00:00",
+  "scraped_at": "2026-12-13T05:17:00+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -7151,112 +7151,6 @@
           "end": "21:00",
           "items": [
             {
-              "name": "Rockfish with Pineapple Habanero Salsa",
-              "station": "Center Plate",
-              "station_type": "main",
-              "dish_key": "berkeley:rockfish-with-pineapple-habanero-salsa",
-              "nutrition": {
-                "kcal": 144.8,
-                "protein_g": 23.2,
-                "carbs_g": 1.5,
-                "fat_g": 4.5,
-                "fiber_g": 0.2,
-                "sugar_g": 0.7,
-                "sodium_mg": 360.6,
-                "serving": "4.62 oz",
-                "sat_fat_g": 0.8,
-                "cholesterol_mg": 62.9,
-                "calcium_mg": 20.7,
-                "iron_mg": 0.4,
-                "potassium_mg": 506.2,
-                "vitamin_c_mg": 3.7,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 1.6
-              },
-              "allergens": [
-                "fish"
-              ],
-              "diets": [
-                "halal"
-              ],
-              "tags": [
-                "high_protein",
-                "lighter"
-              ],
-              "carbon_kg": 0.7,
-              "source_id": "1227"
-            },
-            {
-              "name": "Grilled Paprika Tofu",
-              "station": "Center Plate",
-              "station_type": "main",
-              "dish_key": "berkeley:grilled-paprika-tofu",
-              "nutrition": {
-                "kcal": 163.9,
-                "protein_g": 17.9,
-                "carbs_g": 7.7,
-                "fat_g": 6.8,
-                "fiber_g": 2.9,
-                "sugar_g": 0.0,
-                "sodium_mg": 122.9,
-                "serving": "3.96 oz",
-                "sat_fat_g": 0.1,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 256.3,
-                "iron_mg": 0.0,
-                "potassium_mg": 179.4,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "soy"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.2,
-              "source_id": "1244"
-            },
-            {
-              "name": "Coconut Rice",
-              "station": "Center Plate",
-              "station_type": "main",
-              "dish_key": "berkeley:coconut-rice",
-              "nutrition": {
-                "kcal": 280.0,
-                "protein_g": 5.2,
-                "carbs_g": 47.4,
-                "fat_g": 7.8,
-                "fiber_g": 2.2,
-                "sugar_g": 1.3,
-                "sodium_mg": 300.1,
-                "serving": "4.05 oz",
-                "sat_fat_g": 7.0,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 43.1,
-                "iron_mg": 2.8,
-                "potassium_mg": 183.1,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.2,
-              "source_id": "1069"
-            },
-            {
               "name": "Caribbean Vegetable Blend",
               "station": "Center Plate",
               "station_type": "main",
@@ -7291,57 +7185,61 @@
               "source_id": "1159"
             },
             {
-              "name": "Pineapple Habanero Salsa",
+              "name": "Halal Ginger Steamed Rockfish",
               "station": "Center Plate",
               "station_type": "main",
-              "dish_key": "berkeley:pineapple-habanero-salsa",
+              "dish_key": "berkeley:halal-ginger-steamed-rockfish",
               "nutrition": {
-                "kcal": 16.0,
-                "protein_g": 0.2,
-                "carbs_g": 4.0,
-                "fat_g": 0.1,
+                "kcal": 185.6,
+                "protein_g": 22.3,
+                "carbs_g": 2.8,
+                "fat_g": 9.4,
                 "fiber_g": 0.5,
-                "sugar_g": 2.9,
-                "sodium_mg": 196.8,
-                "serving": "1.26 oz",
-                "sat_fat_g": 0.0,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 5.0,
-                "iron_mg": 0.1,
-                "potassium_mg": 20.9,
-                "vitamin_c_mg": 7.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 7.3
+                "sugar_g": 1.1,
+                "sodium_mg": 254.1,
+                "serving": "6.1 oz",
+                "sat_fat_g": 1.0,
+                "cholesterol_mg": 56.7,
+                "calcium_mg": 29.0,
+                "iron_mg": 0.6,
+                "potassium_mg": 643.9,
+                "vitamin_c_mg": 1.5,
+                "vitamin_d_iu": 12.5,
+                "vitamin_a_iu": 4.0
               },
-              "allergens": [],
+              "allergens": [
+                "fish",
+                "soy",
+                "sesame"
+              ],
               "diets": [
-                "vegan"
+                "halal"
               ],
               "tags": [
-                "lighter",
-                "vegan"
+                "high_protein",
+                "lighter"
               ],
-              "carbon_kg": 0.0,
-              "source_id": "1228"
+              "carbon_kg": 0.6,
+              "source_id": "1226"
             },
             {
-              "name": "Yucca Fries",
-              "station": "Appetizers/Condiments",
-              "station_type": "bar",
-              "dish_key": "berkeley:yucca-fries",
+              "name": "Basmati Rice",
+              "station": "Center Plate",
+              "station_type": "main",
+              "dish_key": "berkeley:basmati-rice",
               "nutrition": {
-                "kcal": 124.4,
-                "protein_g": 0.0,
-                "carbs_g": 21.8,
-                "fat_g": 4.5,
-                "fiber_g": 1.6,
+                "kcal": 90.8,
+                "protein_g": 1.8,
+                "carbs_g": 21.2,
+                "fat_g": 0.0,
+                "fiber_g": 0.0,
                 "sugar_g": 0.0,
-                "sodium_mg": 357.0,
-                "serving": "3.19 oz",
-                "sat_fat_g": 0.3,
+                "sodium_mg": 0.0,
+                "serving": "2.96 oz",
+                "sat_fat_g": 0.0,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 26.1,
-                "iron_mg": 1.6,
+                "calcium_mg": 0.0,
+                "iron_mg": 0.7,
                 "potassium_mg": 0.0,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
@@ -7352,45 +7250,115 @@
                 "vegan"
               ],
               "tags": [
+                "lighter",
                 "vegan"
               ],
               "carbon_kg": 0.1,
-              "source_id": "947"
+              "source_id": "1063"
             },
             {
-              "name": "Mojo Aioli Sauce",
-              "station": "Appetizers/Condiments",
-              "station_type": "bar",
-              "dish_key": "berkeley:mojo-aioli-sauce",
+              "name": "Tarka Dal",
+              "station": "Center Plate",
+              "station_type": "main",
+              "dish_key": "berkeley:tarka-dal",
               "nutrition": {
-                "kcal": 133.5,
-                "protein_g": 0.1,
-                "carbs_g": 0.4,
-                "fat_g": 14.5,
-                "fiber_g": 0.0,
-                "sugar_g": 0.1,
-                "sodium_mg": 187.0,
-                "serving": "0.75 oz",
-                "sat_fat_g": 2.0,
-                "cholesterol_mg": 12.8,
-                "calcium_mg": 1.2,
-                "iron_mg": 0.0,
-                "potassium_mg": 5.9,
-                "vitamin_c_mg": 1.1,
+                "kcal": 76.8,
+                "protein_g": 4.3,
+                "carbs_g": 11.5,
+                "fat_g": 2.2,
+                "fiber_g": 5.3,
+                "sugar_g": 0.0,
+                "sodium_mg": 244.7,
+                "serving": "2.73 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 19.3,
+                "iron_mg": 1.2,
+                "potassium_mg": 73.0,
+                "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.2
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1254"
+            },
+            {
+              "name": "Palak Paneer",
+              "station": "Center Plate",
+              "station_type": "main",
+              "dish_key": "berkeley:palak-paneer",
+              "nutrition": {
+                "kcal": 85.8,
+                "protein_g": 4.9,
+                "carbs_g": 5.6,
+                "fat_g": 5.5,
+                "fiber_g": 1.9,
+                "sugar_g": 0.0,
+                "sodium_mg": 323.2,
+                "serving": "3 oz",
+                "sat_fat_g": 2.1,
+                "cholesterol_mg": 9.1,
+                "calcium_mg": 123.7,
+                "iron_mg": 1.2,
+                "potassium_mg": 230.2,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
               },
               "allergens": [
-                "egg"
+                "milk"
               ],
               "diets": [
                 "vegetarian"
               ],
               "tags": [
+                "lighter",
                 "vegetarian"
               ],
               "carbon_kg": 0.1,
-              "source_id": "1138"
+              "source_id": "749"
+            },
+            {
+              "name": "Aloo Chole",
+              "station": "Center Plate",
+              "station_type": "main",
+              "dish_key": "berkeley:aloo-chole",
+              "nutrition": {
+                "kcal": 85.1,
+                "protein_g": 3.6,
+                "carbs_g": 12.2,
+                "fat_g": 3.0,
+                "fiber_g": 3.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 267.2,
+                "serving": "3.05 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 30.5,
+                "iron_mg": 1.4,
+                "potassium_mg": 207.8,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "535"
             },
             {
               "name": "Rotisserie Chicken",
