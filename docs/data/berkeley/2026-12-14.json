@@ -1,7 +1,7 @@
 {
   "school": "berkeley",
   "date": "2026-12-14",
-  "scraped_at": "2026-12-13T10:00:08+00:00",
+  "scraped_at": "2026-12-14T04:27:43+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -10727,40 +10727,6 @@
               "source_id": "1569"
             },
             {
-              "name": "Chicken Tenders",
-              "station": "Griddle/Grill",
-              "station_type": "main",
-              "dish_key": "berkeley:chicken-tenders",
-              "nutrition": {
-                "kcal": 292.9,
-                "protein_g": 7.4,
-                "carbs_g": 10.7,
-                "fat_g": 9.1,
-                "fiber_g": 0.8,
-                "sugar_g": 0.0,
-                "sodium_mg": 0.0,
-                "serving": "4.22 oz",
-                "sat_fat_g": 1.2,
-                "cholesterol_mg": 20.5,
-                "calcium_mg": 24.7,
-                "iron_mg": 1.8,
-                "potassium_mg": 282.2,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "wheat",
-                "gluten"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": 0.1,
-              "source_id": "638"
-            },
-            {
               "name": "Vegan Chicken Tenders",
               "station": "Griddle/Grill",
               "station_type": "main",
@@ -10830,6 +10796,40 @@
               ],
               "carbon_kg": 0.0,
               "source_id": "1376"
+            },
+            {
+              "name": "Chicken Nuggets",
+              "station": "Griddle/Grill",
+              "station_type": "main",
+              "dish_key": "berkeley:chicken-nuggets",
+              "nutrition": {
+                "kcal": 312.2,
+                "protein_g": 17.3,
+                "carbs_g": 17.3,
+                "fat_g": 19.4,
+                "fiber_g": 0.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 0.0,
+                "serving": "4 oz",
+                "sat_fat_g": 3.0,
+                "cholesterol_mg": 43.3,
+                "calcium_mg": 32.2,
+                "iron_mg": 0.9,
+                "potassium_mg": 0.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "wheat",
+                "gluten"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": 0.3,
+              "source_id": "174"
             },
             {
               "name": "Quinoa",
@@ -15193,24 +15193,24 @@
               "source_id": "556"
             },
             {
-              "name": "Pork Sausage Patty",
+              "name": "Pork Sausage Link",
               "station": "Center Plate",
               "station_type": "main",
-              "dish_key": "berkeley:pork-sausage-patty",
+              "dish_key": "berkeley:pork-sausage-link",
               "nutrition": {
-                "kcal": 217.7,
-                "protein_g": 6.9,
+                "kcal": 253.3,
+                "protein_g": 7.1,
                 "carbs_g": 0.0,
-                "fat_g": 20.7,
+                "fat_g": 24.3,
                 "fiber_g": 0.0,
                 "sugar_g": 0.0,
-                "sodium_mg": 323.3,
-                "serving": "1.79 oz",
-                "sat_fat_g": 7.0,
-                "cholesterol_mg": 34.6,
-                "calcium_mg": 0.0,
-                "iron_mg": 0.5,
-                "potassium_mg": 0.0,
+                "sodium_mg": 577.1,
+                "serving": "2 oz",
+                "sat_fat_g": 9.1,
+                "cholesterol_mg": 30.4,
+                "calcium_mg": 10.1,
+                "iron_mg": 0.4,
+                "potassium_mg": 151.9,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
@@ -15222,8 +15222,8 @@
               "tags": [
                 "lighter"
               ],
-              "carbon_kg": 0.5,
-              "source_id": "506"
+              "carbon_kg": 0.6,
+              "source_id": "505"
             },
             {
               "name": "Vegan Scrambled Egg",
@@ -17477,97 +17477,100 @@
           "end": "16:00",
           "items": [
             {
-              "name": "Baked Salmon with Pineapple Salsa",
+              "name": "Halal Baked Pineapple Teriyaki Salmon",
               "station": "Centerplate",
               "station_type": "main",
-              "dish_key": "berkeley:baked-salmon-with-pineapple-salsa",
+              "dish_key": "berkeley:halal-baked-pineapple-teriyaki-salmon",
               "nutrition": {
-                "kcal": 258.2,
-                "protein_g": 22.0,
-                "carbs_g": 3.3,
-                "fat_g": 15.7,
-                "fiber_g": 0.5,
-                "sugar_g": 2.3,
-                "sodium_mg": 199.4,
-                "serving": "4.94 oz",
-                "sat_fat_g": 3.4,
-                "cholesterol_mg": 57.7,
-                "calcium_mg": 15.1,
+                "kcal": 267.2,
+                "protein_g": 23.2,
+                "carbs_g": 3.5,
+                "fat_g": 15.9,
+                "fiber_g": 0.2,
+                "sugar_g": 2.1,
+                "sodium_mg": 485.0,
+                "serving": "4 oz",
+                "sat_fat_g": 3.5,
+                "cholesterol_mg": 60.0,
+                "calcium_mg": 12.7,
                 "iron_mg": 0.5,
-                "potassium_mg": 415.3,
-                "vitamin_c_mg": 2.9,
-                "vitamin_d_iu": 12.1,
-                "vitamin_a_iu": 2.3
+                "potassium_mg": 430.4,
+                "vitamin_c_mg": 0.5,
+                "vitamin_d_iu": 12.5,
+                "vitamin_a_iu": 1.0
               },
               "allergens": [
-                "fish"
+                "fish",
+                "soy"
               ],
-              "diets": [],
+              "diets": [
+                "halal"
+              ],
               "tags": [
                 "high_protein",
                 "lighter"
               ],
               "carbon_kg": 0.6,
-              "source_id": "1241"
+              "source_id": "1243"
             },
             {
-              "name": "Baked Jerk Tofu",
+              "name": "Mandarin-style Orange Chicken",
               "station": "Centerplate",
               "station_type": "main",
-              "dish_key": "berkeley:baked-jerk-tofu",
+              "dish_key": "berkeley:mandarin-style-orange-chicken",
               "nutrition": {
-                "kcal": 223.3,
-                "protein_g": 18.7,
-                "carbs_g": 8.1,
-                "fat_g": 12.8,
-                "fiber_g": 2.7,
-                "sugar_g": 0.0,
-                "sodium_mg": 755.8,
-                "serving": "3 oz",
-                "sat_fat_g": 0.8,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 267.7,
-                "iron_mg": 0.0,
-                "potassium_mg": 193.4,
-                "vitamin_c_mg": 0.0,
+                "kcal": 304.5,
+                "protein_g": 18.9,
+                "carbs_g": 32.9,
+                "fat_g": 10.1,
+                "fiber_g": 0.2,
+                "sugar_g": 26.0,
+                "sodium_mg": 477.8,
+                "serving": "6.46 oz",
+                "sat_fat_g": 1.2,
+                "cholesterol_mg": 68.1,
+                "calcium_mg": 5.7,
+                "iron_mg": 1.3,
+                "potassium_mg": 21.9,
+                "vitamin_c_mg": 1.5,
                 "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
+                "vitamin_a_iu": 4.0
               },
               "allergens": [
-                "soy"
+                "egg",
+                "wheat",
+                "soy",
+                "gluten"
               ],
-              "diets": [
-                "vegan"
-              ],
+              "diets": [],
               "tags": [
-                "lighter",
-                "vegan"
+                "lighter"
               ],
-              "carbon_kg": 0.2,
-              "source_id": "1267"
+              "carbon_kg": 0.8,
+              "source_id": "603"
             },
             {
-              "name": "White Bean Ragu Polenta Cakes",
+              "name": "Fried Orange Tofu",
               "station": "Centerplate",
               "station_type": "main",
-              "dish_key": "berkeley:white-bean-ragu-polenta-cakes",
+              "dish_key": "berkeley:fried-orange-tofu",
               "nutrition": {
-                "kcal": 299.1,
-                "protein_g": 8.8,
-                "carbs_g": 32.2,
-                "fat_g": 15.1,
-                "fiber_g": 6.0,
-                "sugar_g": 3.1,
-                "sodium_mg": 200.3,
-                "serving": "5.4 oz",
-                "sat_fat_g": 2.2,
+                "kcal": 183.9,
+                "protein_g": 10.7,
+                "carbs_g": 21.5,
+                "fat_g": 6.3,
+                "fiber_g": 2.2,
+                "sugar_g": 11.0,
+                "sodium_mg": 161.2,
+                "serving": "5.58 oz",
+                "sat_fat_g": 0.2,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 91.5,
-                "iron_mg": 3.7,
-                "potassium_mg": 719.3,
-                "vitamin_c_mg": 2.0,
+                "calcium_mg": 158.8,
+                "iron_mg": 0.3,
+                "potassium_mg": 241.6,
+                "vitamin_c_mg": 23.9,
                 "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 8.5
+                "vitamin_a_iu": 13.0
               },
               "allergens": [
                 "soy"
@@ -17580,66 +17583,35 @@
                 "vegan"
               ],
               "carbon_kg": 0.1,
-              "source_id": "869"
+              "source_id": "1264"
             },
             {
-              "name": "Citrus Basmati Rice",
+              "name": "Sesame Garlic and Green Onion Brown Rice",
               "station": "Centerplate",
               "station_type": "main",
-              "dish_key": "berkeley:citrus-basmati-rice",
+              "dish_key": "berkeley:sesame-garlic-and-green-onion-brown-rice",
               "nutrition": {
-                "kcal": 114.1,
-                "protein_g": 1.8,
-                "carbs_g": 21.4,
-                "fat_g": 2.5,
-                "fiber_g": 0.0,
-                "sugar_g": 0.0,
-                "sodium_mg": 33.0,
-                "serving": "3.71 oz",
-                "sat_fat_g": 0.3,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 0.6,
-                "iron_mg": 0.7,
-                "potassium_mg": 5.0,
-                "vitamin_c_mg": 0.7,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.1
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.1,
-              "source_id": "1030"
-            },
-            {
-              "name": "Bell Pepper Brussels Sprout and Zucchini",
-              "station": "Centerplate",
-              "station_type": "main",
-              "dish_key": "berkeley:bell-pepper-brussels-sprout-and-zucchini",
-              "nutrition": {
-                "kcal": 82.4,
-                "protein_g": 2.0,
-                "carbs_g": 7.8,
-                "fat_g": 5.2,
+                "kcal": 272.5,
+                "protein_g": 3.6,
+                "carbs_g": 31.9,
+                "fat_g": 14.4,
                 "fiber_g": 2.0,
-                "sugar_g": 2.3,
-                "sodium_mg": 501.3,
-                "serving": "3.28 oz",
-                "sat_fat_g": 0.6,
+                "sugar_g": 4.0,
+                "sodium_mg": 248.0,
+                "serving": "4.63 oz",
+                "sat_fat_g": 2.0,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 33.5,
-                "iron_mg": 0.7,
-                "potassium_mg": 261.4,
-                "vitamin_c_mg": 29.6,
+                "calcium_mg": 56.4,
+                "iron_mg": 1.2,
+                "potassium_mg": 136.4,
+                "vitamin_c_mg": 2.1,
                 "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 12.8
+                "vitamin_a_iu": 4.0
               },
-              "allergens": [],
+              "allergens": [
+                "soy",
+                "sesame"
+              ],
               "diets": [
                 "vegan"
               ],
@@ -17647,8 +17619,8 @@
                 "lighter",
                 "vegan"
               ],
-              "carbon_kg": 0.0,
-              "source_id": "1249"
+              "carbon_kg": 0.1,
+              "source_id": "1036"
             },
             {
               "name": "Sauteed Green Beans",
@@ -17683,6 +17655,81 @@
               ],
               "carbon_kg": 0.1,
               "source_id": "549"
+            },
+            {
+              "name": "Spicy Garlic Eggplant Stir Fry",
+              "station": "Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:spicy-garlic-eggplant-stir-fry",
+              "nutrition": {
+                "kcal": 68.8,
+                "protein_g": 2.4,
+                "carbs_g": 10.3,
+                "fat_g": 1.8,
+                "fiber_g": 2.3,
+                "sugar_g": 6.9,
+                "sodium_mg": 945.5,
+                "serving": "4.26 oz",
+                "sat_fat_g": 0.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 14.1,
+                "iron_mg": 0.3,
+                "potassium_mg": 190.0,
+                "vitamin_c_mg": 1.3,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 2.3
+              },
+              "allergens": [
+                "soy",
+                "alcohol"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "665"
+            },
+            {
+              "name": "Vegetable Eggroll",
+              "station": "Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:vegetable-eggroll",
+              "nutrition": {
+                "kcal": 147.6,
+                "protein_g": 2.0,
+                "carbs_g": 13.5,
+                "fat_g": 10.0,
+                "fiber_g": 1.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 280.8,
+                "serving": "2.14 oz",
+                "sat_fat_g": 0.8,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 20.1,
+                "iron_mg": 0.6,
+                "potassium_mg": 95.3,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "wheat",
+                "soy",
+                "gluten"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "677"
             },
             {
               "name": "Chicken Pho",
@@ -17756,148 +17803,80 @@
               "source_id": "1457"
             },
             {
-              "name": "Medium Grain Rice",
+              "name": "Pork Char Siu Bao",
               "station": "Lemongrass",
               "station_type": "main",
-              "dish_key": "berkeley:medium-grain-rice",
+              "dish_key": "berkeley:pork-char-siu-bao",
               "nutrition": {
-                "kcal": 133.9,
-                "protein_g": 2.5,
-                "carbs_g": 29.3,
-                "fat_g": 0.0,
+                "kcal": 250.3,
+                "protein_g": 9.0,
+                "carbs_g": 38.0,
+                "fat_g": 8.0,
                 "fiber_g": 0.0,
                 "sugar_g": 0.0,
                 "sodium_mg": 0.0,
-                "serving": "4.5 oz",
-                "sat_fat_g": 0.0,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 0.0,
-                "iron_mg": 1.2,
-                "potassium_mg": 33.5,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.1,
-              "source_id": "331"
-            },
-            {
-              "name": "Chicken Potsticker",
-              "station": "Lemongrass",
-              "station_type": "main",
-              "dish_key": "berkeley:chicken-potsticker",
-              "nutrition": {
-                "kcal": 88.9,
-                "protein_g": 4.4,
-                "carbs_g": 13.6,
-                "fat_g": 1.5,
-                "fiber_g": 0.8,
-                "sugar_g": 0.0,
-                "sodium_mg": 287.8,
-                "serving": "2 oz",
-                "sat_fat_g": 0.0,
-                "cholesterol_mg": 10.0,
-                "calcium_mg": 12.0,
-                "iron_mg": 0.6,
-                "potassium_mg": 84.0,
+                "serving": "3.49 oz",
+                "sat_fat_g": 3.5,
+                "cholesterol_mg": 20.0,
+                "calcium_mg": 9.0,
+                "iron_mg": 2.0,
+                "potassium_mg": 118.9,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
               },
               "allergens": [
+                "shellfish",
                 "wheat",
                 "soy",
                 "gluten",
-                "sesame"
+                "sesame",
+                "pork"
               ],
               "diets": [],
               "tags": [
                 "lighter"
               ],
               "carbon_kg": 0.0,
-              "source_id": "2401"
+              "source_id": "657"
             },
             {
-              "name": "Eggplant Mushroom and Hummus Sandwich",
+              "name": "Vegan Meatball Sub",
               "station": "Grill",
               "station_type": "main",
-              "dish_key": "berkeley:eggplant-mushroom-and-hummus-sandwich",
+              "dish_key": "berkeley:vegan-meatball-sub",
               "nutrition": {
-                "kcal": 278.4,
-                "protein_g": 9.5,
-                "carbs_g": 41.6,
-                "fat_g": 8.9,
-                "fiber_g": 5.2,
-                "sugar_g": 6.0,
-                "sodium_mg": 603.5,
-                "serving": "7.32 oz",
-                "sat_fat_g": 1.2,
+                "kcal": 425.7,
+                "protein_g": 20.9,
+                "carbs_g": 54.1,
+                "fat_g": 13.2,
+                "fiber_g": 5.9,
+                "sugar_g": 1.7,
+                "sodium_mg": 1018.8,
+                "serving": "7.55 oz",
+                "sat_fat_g": 1.9,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 64.3,
-                "iron_mg": 2.7,
-                "potassium_mg": 439.6,
-                "vitamin_c_mg": 18.2,
-                "vitamin_d_iu": 0.1,
-                "vitamin_a_iu": 72.7
+                "calcium_mg": 118.3,
+                "iron_mg": 4.9,
+                "potassium_mg": 547.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
               },
               "allergens": [
                 "wheat",
-                "gluten",
-                "sesame"
+                "soy",
+                "gluten"
               ],
               "diets": [
                 "vegan"
               ],
               "tags": [
-                "lighter",
+                "high_protein",
                 "vegan"
               ],
               "carbon_kg": 0.1,
-              "source_id": "1151"
-            },
-            {
-              "name": "Chicken Pesto Sandwich",
-              "station": "Grill",
-              "station_type": "main",
-              "dish_key": "berkeley:chicken-pesto-sandwich",
-              "nutrition": {
-                "kcal": 408.3,
-                "protein_g": 8.1,
-                "carbs_g": 45.3,
-                "fat_g": 20.2,
-                "fiber_g": 2.5,
-                "sugar_g": 6.2,
-                "sodium_mg": 731.0,
-                "serving": "10.72 oz",
-                "sat_fat_g": 2.8,
-                "cholesterol_mg": 17.7,
-                "calcium_mg": 113.7,
-                "iron_mg": 2.9,
-                "potassium_mg": 170.6,
-                "vitamin_c_mg": 6.5,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 116.8
-              },
-              "allergens": [
-                "milk",
-                "egg",
-                "wheat",
-                "soy",
-                "gluten",
-                "sesame"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": 0.2,
-              "source_id": "1071"
+              "source_id": "3313"
             },
             {
               "name": "Housemade Lemon Pepper Potato Chips",
@@ -17932,6 +17911,42 @@
               ],
               "carbon_kg": 0.1,
               "source_id": "424"
+            },
+            {
+              "name": "Chicken Meatball Sub",
+              "station": "Grill",
+              "station_type": "main",
+              "dish_key": "berkeley:chicken-meatball-sub",
+              "nutrition": {
+                "kcal": 486.9,
+                "protein_g": 29.8,
+                "carbs_g": 46.0,
+                "fat_g": 20.1,
+                "fiber_g": 3.0,
+                "sugar_g": 1.7,
+                "sodium_mg": 889.9,
+                "serving": "7.15 oz",
+                "sat_fat_g": 7.5,
+                "cholesterol_mg": 84.6,
+                "calcium_mg": 279.1,
+                "iron_mg": 3.7,
+                "potassium_mg": 557.9,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk",
+                "wheat",
+                "soy",
+                "gluten"
+              ],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": 0.7,
+              "source_id": "2115"
             },
             {
               "name": "Penne Pasta",
@@ -18074,77 +18089,6 @@
               ],
               "carbon_kg": 0.0,
               "source_id": "420"
-            },
-            {
-              "name": "Assorted Dinner Rolls",
-              "station": "Pasta",
-              "station_type": "main",
-              "dish_key": "berkeley:assorted-dinner-rolls",
-              "nutrition": {
-                "kcal": 107.8,
-                "protein_g": 3.4,
-                "carbs_g": 20.4,
-                "fat_g": 1.1,
-                "fiber_g": 1.1,
-                "sugar_g": 0.0,
-                "sodium_mg": 249.5,
-                "serving": "1.2 oz",
-                "sat_fat_g": 0.0,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 11.3,
-                "iron_mg": 1.4,
-                "potassium_mg": 39.7,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "wheat",
-                "gluten"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.0,
-              "source_id": "1861"
-            },
-            {
-              "name": "Halal Roasted Tri Tip",
-              "station": "Allergen Friendly",
-              "station_type": "main",
-              "dish_key": "berkeley:halal-roasted-tri-tip",
-              "nutrition": {
-                "kcal": 268.9,
-                "protein_g": 28.0,
-                "carbs_g": 0.0,
-                "fat_g": 17.4,
-                "fiber_g": 0.0,
-                "sugar_g": 0.0,
-                "sodium_mg": 631.3,
-                "serving": "4 oz",
-                "sat_fat_g": 6.5,
-                "cholesterol_mg": 95.6,
-                "calcium_mg": 8.4,
-                "iron_mg": 3.4,
-                "potassium_mg": 458.4,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.1,
-                "vitamin_a_iu": 5.6
-              },
-              "allergens": [],
-              "diets": [
-                "halal"
-              ],
-              "tags": [
-                "high_protein",
-                "lighter"
-              ],
-              "carbon_kg": 0.0,
-              "source_id": "440"
             },
             {
               "name": "Vegan Italian \"Sausage\"",
@@ -18315,6 +18259,40 @@
               ],
               "carbon_kg": 0.1,
               "source_id": "1757"
+            },
+            {
+              "name": "Herb Roasted Chicken",
+              "station": "Allergen Friendly",
+              "station_type": "main",
+              "dish_key": "berkeley:herb-roasted-chicken",
+              "nutrition": {
+                "kcal": 345.8,
+                "protein_g": 20.2,
+                "carbs_g": 1.8,
+                "fat_g": 28.0,
+                "fiber_g": 0.4,
+                "sugar_g": 0.3,
+                "sodium_mg": 474.7,
+                "serving": "4 oz",
+                "sat_fat_g": 7.1,
+                "cholesterol_mg": 80.5,
+                "calcium_mg": 22.7,
+                "iron_mg": 1.4,
+                "potassium_mg": 262.5,
+                "vitamin_c_mg": 2.3,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 61.7
+              },
+              "allergens": [],
+              "diets": [
+                "halal"
+              ],
+              "tags": [
+                "high_protein",
+                "lighter"
+              ],
+              "carbon_kg": 0.5,
+              "source_id": "972"
             },
             {
               "name": "Chicken Tortilla Soup",
@@ -20039,219 +20017,167 @@
           "end": "21:00",
           "items": [
             {
-              "name": "Kosher Ginger Steamed Tilapia",
+              "name": "Flour Tortilla",
               "station": "Centerplate",
               "station_type": "main",
-              "dish_key": "berkeley:kosher-ginger-steamed-tilapia",
+              "dish_key": "berkeley:flour-tortilla",
               "nutrition": {
-                "kcal": 176.5,
-                "protein_g": 30.1,
-                "carbs_g": 3.7,
-                "fat_g": 5.1,
-                "fiber_g": 0.6,
-                "sugar_g": 1.5,
-                "sodium_mg": 484.4,
-                "serving": "6.12 oz",
-                "sat_fat_g": 1.0,
-                "cholesterol_mg": 69.4,
-                "calcium_mg": 29.9,
-                "iron_mg": 1.1,
-                "potassium_mg": 671.9,
-                "vitamin_c_mg": 1.8,
-                "vitamin_d_iu": 19.6,
-                "vitamin_a_iu": 4.9
-              },
-              "allergens": [
-                "fish",
-                "soy"
-              ],
-              "diets": [
-                "kosher"
-              ],
-              "tags": [
-                "high_protein",
-                "lighter"
-              ],
-              "carbon_kg": 0.1,
-              "source_id": "1597"
-            },
-            {
-              "name": "Roasted Pork Char Siu",
-              "station": "Centerplate",
-              "station_type": "main",
-              "dish_key": "berkeley:roasted-pork-char-siu",
-              "nutrition": {
-                "kcal": 157.3,
-                "protein_g": 22.4,
-                "carbs_g": 4.0,
-                "fat_g": 5.1,
+                "kcal": 88.3,
+                "protein_g": 2.2,
+                "carbs_g": 13.2,
+                "fat_g": 2.2,
                 "fiber_g": 0.0,
-                "sugar_g": 4.0,
-                "sodium_mg": 494.8,
-                "serving": "3 oz",
-                "sat_fat_g": 1.7,
-                "cholesterol_mg": 67.0,
-                "calcium_mg": 13.8,
-                "iron_mg": 0.9,
-                "potassium_mg": 382.1,
-                "vitamin_c_mg": 0.2,
-                "vitamin_d_iu": 0.5,
-                "vitamin_a_iu": 1.1
-              },
-              "allergens": [
-                "wheat",
-                "soy",
-                "gluten",
-                "alcohol",
-                "sesame",
-                "pork"
-              ],
-              "diets": [],
-              "tags": [
-                "high_protein",
-                "lighter"
-              ],
-              "carbon_kg": 1.1,
-              "source_id": "887"
-            },
-            {
-              "name": "Roasted Char Siu Tofu",
-              "station": "Centerplate",
-              "station_type": "main",
-              "dish_key": "berkeley:roasted-char-siu-tofu",
-              "nutrition": {
-                "kcal": 227.5,
-                "protein_g": 19.2,
-                "carbs_g": 18.6,
-                "fat_g": 8.6,
-                "fiber_g": 3.0,
-                "sugar_g": 10.0,
-                "sodium_mg": 309.8,
-                "serving": "4.88 oz",
-                "sat_fat_g": 0.7,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 276.2,
-                "iron_mg": 0.2,
-                "potassium_mg": 198.8,
-                "vitamin_c_mg": 0.5,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 1.2
-              },
-              "allergens": [
-                "wheat",
-                "soy",
-                "gluten",
-                "alcohol",
-                "sesame"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.2,
-              "source_id": "1288"
-            },
-            {
-              "name": "Sauteed Bok Choy",
-              "station": "Centerplate",
-              "station_type": "main",
-              "dish_key": "berkeley:sauteed-bok-choy",
-              "nutrition": {
-                "kcal": 48.0,
-                "protein_g": 2.0,
-                "carbs_g": 3.0,
-                "fat_g": 3.5,
-                "fiber_g": 1.0,
-                "sugar_g": 1.5,
-                "sodium_mg": 309.3,
-                "serving": "3.62 oz",
-                "sat_fat_g": 0.4,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 99.0,
-                "iron_mg": 0.8,
-                "potassium_mg": 239.6,
-                "vitamin_c_mg": 0.4,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "soy",
-                "sesame"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.1,
-              "source_id": "497"
-            },
-            {
-              "name": "Stir Fried Cabbage and Mushrooms",
-              "station": "Centerplate",
-              "station_type": "main",
-              "dish_key": "berkeley:stir-fried-cabbage-and-mushrooms",
-              "nutrition": {
-                "kcal": 62.4,
-                "protein_g": 2.3,
-                "carbs_g": 7.3,
-                "fat_g": 3.2,
-                "fiber_g": 2.1,
-                "sugar_g": 4.2,
-                "sodium_mg": 176.4,
-                "serving": "4.21 oz",
-                "sat_fat_g": 0.4,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 29.4,
-                "iron_mg": 0.6,
-                "potassium_mg": 265.4,
-                "vitamin_c_mg": 20.9,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 4.7
-              },
-              "allergens": [
-                "wheat",
-                "soy",
-                "gluten",
-                "sesame"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.0,
-              "source_id": "564"
-            },
-            {
-              "name": "Vegetable Eggroll",
-              "station": "Centerplate",
-              "station_type": "main",
-              "dish_key": "berkeley:vegetable-eggroll",
-              "nutrition": {
-                "kcal": 147.6,
-                "protein_g": 2.0,
-                "carbs_g": 13.5,
-                "fat_g": 10.0,
-                "fiber_g": 1.0,
                 "sugar_g": 0.0,
-                "sodium_mg": 280.8,
-                "serving": "2.14 oz",
-                "sat_fat_g": 0.8,
+                "sodium_mg": 198.7,
+                "serving": "1.09 oz",
+                "sat_fat_g": 0.6,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 20.1,
+                "calcium_mg": 22.1,
                 "iron_mg": 0.6,
-                "potassium_mg": 95.3,
+                "potassium_mg": 0.0,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "wheat",
+                "gluten"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1178"
+            },
+            {
+              "name": "Refried Beans",
+              "station": "Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:refried-beans",
+              "nutrition": {
+                "kcal": 133.8,
+                "protein_g": 6.7,
+                "carbs_g": 22.9,
+                "fat_g": 2.4,
+                "fiber_g": 6.7,
+                "sugar_g": 1.0,
+                "sodium_mg": 305.6,
+                "serving": "3.84 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 6.7,
+                "iron_mg": 1.1,
+                "potassium_mg": 0.4,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "553"
+            },
+            {
+              "name": "Kosher Baked Rockfish with Pineapple Salsa",
+              "station": "Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:kosher-baked-rockfish-with-pineapple-salsa",
+              "nutrition": {
+                "kcal": 113.1,
+                "protein_g": 21.0,
+                "carbs_g": 2.3,
+                "fat_g": 1.6,
+                "fiber_g": 0.5,
+                "sugar_g": 1.4,
+                "sodium_mg": 255.4,
+                "serving": "4 oz",
+                "sat_fat_g": 0.4,
+                "cholesterol_mg": 56.7,
+                "calcium_mg": 19.6,
+                "iron_mg": 0.5,
+                "potassium_mg": 473.9,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 10.1
+              },
+              "allergens": [
+                "fish"
+              ],
+              "diets": [
+                "halal"
+              ],
+              "tags": [
+                "high_protein",
+                "lighter"
+              ],
+              "carbon_kg": 0.6,
+              "source_id": "1210"
+            },
+            {
+              "name": "Halal Chicken Thigh Fajitas",
+              "station": "Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:halal-chicken-thigh-fajitas",
+              "nutrition": {
+                "kcal": 132.5,
+                "protein_g": 18.2,
+                "carbs_g": 2.6,
+                "fat_g": 5.0,
+                "fiber_g": 0.7,
+                "sugar_g": 1.3,
+                "sodium_mg": 169.4,
+                "serving": "4.57 oz",
+                "sat_fat_g": 1.1,
+                "cholesterol_mg": 85.2,
+                "calcium_mg": 11.8,
+                "iron_mg": 0.9,
+                "potassium_mg": 284.9,
+                "vitamin_c_mg": 23.2,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 25.4
+              },
+              "allergens": [],
+              "diets": [
+                "halal"
+              ],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": 0.4,
+              "source_id": "934"
+            },
+            {
+              "name": "Gardein Strip Fajitas",
+              "station": "Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:gardein-strip-fajitas",
+              "nutrition": {
+                "kcal": 141.2,
+                "protein_g": 10.2,
+                "carbs_g": 4.2,
+                "fat_g": 9.3,
+                "fiber_g": 1.8,
+                "sugar_g": 1.4,
+                "sodium_mg": 260.8,
+                "serving": "3.03 oz",
+                "sat_fat_g": 0.5,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 16.7,
+                "iron_mg": 1.3,
+                "potassium_mg": 220.2,
+                "vitamin_c_mg": 12.6,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 10.4
               },
               "allergens": [
                 "wheat",
@@ -20266,72 +20192,205 @@
                 "vegan"
               ],
               "carbon_kg": 0.1,
-              "source_id": "677"
+              "source_id": "1118"
             },
             {
-              "name": "Vegetable Chow Mein",
+              "name": "Cilantro and Lime Rice",
               "station": "Centerplate",
               "station_type": "main",
-              "dish_key": "berkeley:vegetable-chow-mein",
+              "dish_key": "berkeley:cilantro-and-lime-rice",
               "nutrition": {
-                "kcal": 404.6,
-                "protein_g": 8.9,
-                "carbs_g": 54.4,
-                "fat_g": 16.5,
-                "fiber_g": 3.2,
-                "sugar_g": 2.8,
-                "sodium_mg": 1008.8,
-                "serving": "4.09 oz",
-                "sat_fat_g": 3.2,
+                "kcal": 118.4,
+                "protein_g": 2.1,
+                "carbs_g": 23.4,
+                "fat_g": 1.7,
+                "fiber_g": 0.9,
+                "sugar_g": 0.3,
+                "sodium_mg": 102.8,
+                "serving": "5.78 oz",
+                "sat_fat_g": 0.2,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 40.2,
-                "iron_mg": 1.7,
-                "potassium_mg": 75.6,
-                "vitamin_c_mg": 11.8,
+                "calcium_mg": 17.2,
+                "iron_mg": 1.4,
+                "potassium_mg": 94.2,
+                "vitamin_c_mg": 3.2,
                 "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 43.4
+                "vitamin_a_iu": 0.2
               },
-              "allergens": [
-                "wheat",
-                "soy",
-                "gluten",
-                "sesame"
-              ],
+              "allergens": [],
               "diets": [
                 "vegan"
               ],
               "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1064"
+            },
+            {
+              "name": "Sauteed Corn Pepper Mexicali",
+              "station": "Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:sauteed-corn-pepper-mexicali",
+              "nutrition": {
+                "kcal": 118.1,
+                "protein_g": 2.9,
+                "carbs_g": 20.4,
+                "fat_g": 2.7,
+                "fiber_g": 2.2,
+                "sugar_g": 2.9,
+                "sodium_mg": 126.3,
+                "serving": "3.11 oz",
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 4.6,
+                "iron_mg": 0.3,
+                "potassium_mg": 230.4,
+                "vitamin_c_mg": 9.4,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 17.2
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
                 "vegan"
               ],
               "carbon_kg": 0.0,
-              "source_id": "714"
+              "source_id": "627"
             },
             {
-              "name": "Vegetable Fried Rice",
+              "name": "Yellow Tortilla Chip",
               "station": "Centerplate",
               "station_type": "main",
-              "dish_key": "berkeley:vegetable-fried-rice",
+              "dish_key": "berkeley:yellow-tortilla-chip",
               "nutrition": {
-                "kcal": 232.4,
-                "protein_g": 10.5,
-                "carbs_g": 20.2,
-                "fat_g": 11.4,
-                "fiber_g": 1.2,
-                "sugar_g": 1.2,
-                "sodium_mg": 602.9,
-                "serving": "5.18 oz",
-                "sat_fat_g": 1.0,
+                "kcal": 141.8,
+                "protein_g": 2.2,
+                "carbs_g": 20.1,
+                "fat_g": 5.2,
+                "fiber_g": 0.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 104.5,
+                "serving": "1 oz",
+                "sat_fat_g": 1.1,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 19.5,
-                "iron_mg": 0.3,
-                "potassium_mg": 66.8,
-                "vitamin_c_mg": 0.5,
+                "calcium_mg": 59.7,
+                "iron_mg": 0.0,
+                "potassium_mg": 0.0,
+                "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 1.9
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1557"
+            },
+            {
+              "name": "Monterey Jack Cheese",
+              "station": "Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:monterey-jack-cheese",
+              "nutrition": {
+                "kcal": 50.7,
+                "protein_g": 3.5,
+                "carbs_g": 0.0,
+                "fat_g": 2.5,
+                "fiber_g": 0.1,
+                "sugar_g": 0.0,
+                "sodium_mg": 86.1,
+                "serving": "0.5 oz",
+                "sat_fat_g": 2.5,
+                "cholesterol_mg": 12.7,
+                "calcium_mg": 106.3,
+                "iron_mg": 0.1,
+                "potassium_mg": 10.1,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
               },
               "allergens": [
-                "soy",
-                "sesame"
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "lighter",
+                "vegetarian"
+              ],
+              "carbon_kg": 0.1,
+              "source_id": "1656"
+            },
+            {
+              "name": "Shredded Vegan Cheese",
+              "station": "Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:shredded-vegan-cheese",
+              "nutrition": {
+                "kcal": 35.5,
+                "protein_g": 0.0,
+                "carbs_g": 3.0,
+                "fat_g": 2.5,
+                "fiber_g": 0.5,
+                "sugar_g": 0.0,
+                "sodium_mg": 111.4,
+                "serving": "0.5 oz",
+                "sat_fat_g": 1.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 0.1,
+                "potassium_mg": 5.1,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1652"
+            },
+            {
+              "name": "Vegan Sour Cream",
+              "station": "Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:vegan-sour-cream",
+              "nutrition": {
+                "kcal": 86.2,
+                "protein_g": 1.0,
+                "carbs_g": 9.1,
+                "fat_g": 5.1,
+                "fiber_g": 0.0,
+                "sugar_g": 0.0,
+                "sodium_mg": 162.0,
+                "serving": "1 oz",
+                "sat_fat_g": 2.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 0.0,
+                "potassium_mg": 0.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "soy"
               ],
               "diets": [
                 "vegan"
@@ -20340,8 +20399,146 @@
                 "lighter",
                 "vegan"
               ],
+              "carbon_kg": 0.0,
+              "source_id": "1805"
+            },
+            {
+              "name": "Sour Cream",
+              "station": "Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:sour-cream",
+              "nutrition": {
+                "kcal": 55.4,
+                "protein_g": 2.2,
+                "carbs_g": 2.3,
+                "fat_g": 4.2,
+                "fiber_g": 0.0,
+                "sugar_g": 0.4,
+                "sodium_mg": 22.7,
+                "serving": "1.23 oz",
+                "sat_fat_g": 2.6,
+                "cholesterol_mg": 10.6,
+                "calcium_mg": 48.7,
+                "iron_mg": 0.0,
+                "potassium_mg": 11.5,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.1,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "lighter",
+                "vegetarian"
+              ],
               "carbon_kg": 0.2,
-              "source_id": "771"
+              "source_id": "910"
+            },
+            {
+              "name": "Salsa Pico De Gallo",
+              "station": "Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:salsa-pico-de-gallo",
+              "nutrition": {
+                "kcal": 12.8,
+                "protein_g": 0.0,
+                "carbs_g": 2.8,
+                "fat_g": 2.8,
+                "fiber_g": 0.0,
+                "sugar_g": 1.4,
+                "sodium_mg": 0.0,
+                "serving": "2 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 0.0,
+                "potassium_mg": 0.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1550"
+            },
+            {
+              "name": "Salsa Verde",
+              "station": "Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:salsa-verde",
+              "nutrition": {
+                "kcal": 18.3,
+                "protein_g": 0.0,
+                "carbs_g": 3.7,
+                "fat_g": 0.0,
+                "fiber_g": 0.0,
+                "sugar_g": 2.0,
+                "sodium_mg": 420.7,
+                "serving": "2 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 0.0,
+                "iron_mg": 0.0,
+                "potassium_mg": 0.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1552"
+            },
+            {
+              "name": "Salsa Roja",
+              "station": "Centerplate",
+              "station_type": "main",
+              "dish_key": "berkeley:salsa-roja",
+              "nutrition": {
+                "kcal": 16.2,
+                "protein_g": 0.0,
+                "carbs_g": 3.2,
+                "fat_g": 0.0,
+                "fiber_g": 1.6,
+                "sugar_g": 2.2,
+                "sodium_mg": 356.4,
+                "serving": "2 oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 6.5,
+                "iron_mg": 0.0,
+                "potassium_mg": 113.4,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "1551"
             },
             {
               "name": "Chicken Pho",
@@ -20415,40 +20612,6 @@
               "source_id": "1457"
             },
             {
-              "name": "Medium Grain Rice",
-              "station": "Lemongrass",
-              "station_type": "main",
-              "dish_key": "berkeley:medium-grain-rice",
-              "nutrition": {
-                "kcal": 133.9,
-                "protein_g": 2.5,
-                "carbs_g": 29.3,
-                "fat_g": 0.0,
-                "fiber_g": 0.0,
-                "sugar_g": 0.0,
-                "sodium_mg": 0.0,
-                "serving": "4.5 oz",
-                "sat_fat_g": 0.0,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 0.0,
-                "iron_mg": 1.2,
-                "potassium_mg": 33.5,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.1,
-              "source_id": "331"
-            },
-            {
               "name": "Chicken Potsticker",
               "station": "Lemongrass",
               "station_type": "main",
@@ -20485,78 +20648,78 @@
               "source_id": "2401"
             },
             {
-              "name": "Eggplant Mushroom and Hummus Sandwich",
+              "name": "Chicken Meatball Sub",
               "station": "Grill",
               "station_type": "main",
-              "dish_key": "berkeley:eggplant-mushroom-and-hummus-sandwich",
+              "dish_key": "berkeley:chicken-meatball-sub",
               "nutrition": {
-                "kcal": 278.4,
-                "protein_g": 9.5,
-                "carbs_g": 41.6,
-                "fat_g": 8.9,
-                "fiber_g": 5.2,
-                "sugar_g": 6.0,
-                "sodium_mg": 603.5,
-                "serving": "7.32 oz",
-                "sat_fat_g": 1.2,
+                "kcal": 486.9,
+                "protein_g": 29.8,
+                "carbs_g": 46.0,
+                "fat_g": 20.1,
+                "fiber_g": 3.0,
+                "sugar_g": 1.7,
+                "sodium_mg": 889.9,
+                "serving": "7.15 oz",
+                "sat_fat_g": 7.5,
+                "cholesterol_mg": 84.6,
+                "calcium_mg": 279.1,
+                "iron_mg": 3.7,
+                "potassium_mg": 557.9,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk",
+                "wheat",
+                "soy",
+                "gluten"
+              ],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": 0.7,
+              "source_id": "2115"
+            },
+            {
+              "name": "Vegan Meatball Sub",
+              "station": "Grill",
+              "station_type": "main",
+              "dish_key": "berkeley:vegan-meatball-sub",
+              "nutrition": {
+                "kcal": 425.7,
+                "protein_g": 20.9,
+                "carbs_g": 54.1,
+                "fat_g": 13.2,
+                "fiber_g": 5.9,
+                "sugar_g": 1.7,
+                "sodium_mg": 1018.8,
+                "serving": "7.55 oz",
+                "sat_fat_g": 1.9,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 64.3,
-                "iron_mg": 2.7,
-                "potassium_mg": 439.6,
-                "vitamin_c_mg": 18.2,
-                "vitamin_d_iu": 0.1,
-                "vitamin_a_iu": 72.7
+                "calcium_mg": 118.3,
+                "iron_mg": 4.9,
+                "potassium_mg": 547.0,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
               },
               "allergens": [
                 "wheat",
-                "gluten",
-                "sesame"
+                "soy",
+                "gluten"
               ],
               "diets": [
                 "vegan"
               ],
               "tags": [
-                "lighter",
+                "high_protein",
                 "vegan"
               ],
               "carbon_kg": 0.1,
-              "source_id": "1151"
-            },
-            {
-              "name": "Chicken Pesto Sandwich",
-              "station": "Grill",
-              "station_type": "main",
-              "dish_key": "berkeley:chicken-pesto-sandwich",
-              "nutrition": {
-                "kcal": 408.3,
-                "protein_g": 8.1,
-                "carbs_g": 45.3,
-                "fat_g": 20.2,
-                "fiber_g": 2.5,
-                "sugar_g": 6.2,
-                "sodium_mg": 731.0,
-                "serving": "10.72 oz",
-                "sat_fat_g": 2.8,
-                "cholesterol_mg": 17.7,
-                "calcium_mg": 113.7,
-                "iron_mg": 2.9,
-                "potassium_mg": 170.6,
-                "vitamin_c_mg": 6.5,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 116.8
-              },
-              "allergens": [
-                "milk",
-                "egg",
-                "wheat",
-                "soy",
-                "gluten",
-                "sesame"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": 0.2,
-              "source_id": "1071"
+              "source_id": "3313"
             },
             {
               "name": "Housemade Lemon Pepper Potato Chips",
@@ -20772,27 +20935,27 @@
               "source_id": "1861"
             },
             {
-              "name": "Halal Roasted Tri Tip",
+              "name": "Herb Roasted Chicken",
               "station": "Allergen Friendly",
               "station_type": "main",
-              "dish_key": "berkeley:halal-roasted-tri-tip",
+              "dish_key": "berkeley:herb-roasted-chicken",
               "nutrition": {
-                "kcal": 268.9,
-                "protein_g": 28.0,
-                "carbs_g": 0.0,
-                "fat_g": 17.4,
-                "fiber_g": 0.0,
-                "sugar_g": 0.0,
-                "sodium_mg": 631.3,
+                "kcal": 345.8,
+                "protein_g": 20.2,
+                "carbs_g": 1.8,
+                "fat_g": 28.0,
+                "fiber_g": 0.4,
+                "sugar_g": 0.3,
+                "sodium_mg": 474.7,
                 "serving": "4 oz",
-                "sat_fat_g": 6.5,
-                "cholesterol_mg": 95.6,
-                "calcium_mg": 8.4,
-                "iron_mg": 3.4,
-                "potassium_mg": 458.4,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.1,
-                "vitamin_a_iu": 5.6
+                "sat_fat_g": 7.1,
+                "cholesterol_mg": 80.5,
+                "calcium_mg": 22.7,
+                "iron_mg": 1.4,
+                "potassium_mg": 262.5,
+                "vitamin_c_mg": 2.3,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 61.7
               },
               "allergens": [],
               "diets": [
@@ -20802,8 +20965,8 @@
                 "high_protein",
                 "lighter"
               ],
-              "carbon_kg": 0.0,
-              "source_id": "440"
+              "carbon_kg": 0.5,
+              "source_id": "972"
             },
             {
               "name": "Vegan Italian \"Sausage\"",
@@ -20908,58 +21071,58 @@
               "source_id": "238"
             },
             {
-              "name": "Asparagus",
+              "name": "Honey Glazed Carrots",
               "station": "Allergen Friendly",
               "station_type": "main",
-              "dish_key": "berkeley:asparagus",
+              "dish_key": "berkeley:honey-glazed-carrots",
               "nutrition": {
-                "kcal": 19.1,
-                "protein_g": 2.0,
-                "carbs_g": 3.7,
-                "fat_g": 0.1,
-                "fiber_g": 2.0,
-                "sugar_g": 1.8,
-                "sodium_mg": 67.5,
-                "serving": "3.29 oz",
-                "sat_fat_g": 0.0,
+                "kcal": 67.4,
+                "protein_g": 0.7,
+                "carbs_g": 11.9,
+                "fat_g": 2.3,
+                "fiber_g": 3.3,
+                "sugar_g": 8.0,
+                "sodium_mg": 183.3,
+                "serving": "4 oz",
+                "sat_fat_g": 0.2,
                 "cholesterol_mg": 0.0,
-                "calcium_mg": 22.4,
-                "iron_mg": 2.0,
-                "potassium_mg": 183.5,
-                "vitamin_c_mg": 5.1,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 34.5
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": 0.1,
-              "source_id": "371"
-            },
-            {
-              "name": "Chimichurri Sauce",
-              "station": "Allergen Friendly",
-              "station_type": "main",
-              "dish_key": "berkeley:chimichurri-sauce",
-              "nutrition": {
-                "kcal": 209.0,
-                "protein_g": 1.0,
-                "carbs_g": 4.0,
-                "fat_g": 21.9,
-                "fiber_g": 0.0,
-                "sugar_g": 0.0,
-                "sodium_mg": 348.1,
-                "serving": "2 oz",
-                "sat_fat_g": 1.5,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 33.8,
+                "calcium_mg": 37.9,
                 "iron_mg": 1.0,
-                "potassium_mg": 134.3,
+                "potassium_mg": 259.8,
+                "vitamin_c_mg": 2.8,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 751.1
+              },
+              "allergens": [],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "lighter",
+                "vegetarian"
+              ],
+              "carbon_kg": 0.0,
+              "source_id": "572"
+            },
+            {
+              "name": "Roasted Eggplant",
+              "station": "Allergen Friendly",
+              "station_type": "main",
+              "dish_key": "berkeley:roasted-eggplant",
+              "nutrition": {
+                "kcal": 44.5,
+                "protein_g": 1.3,
+                "carbs_g": 8.0,
+                "fat_g": 1.4,
+                "fiber_g": 4.1,
+                "sugar_g": 4.8,
+                "sodium_mg": 285.9,
+                "serving": "4 oz",
+                "sat_fat_g": 0.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 12.2,
+                "iron_mg": 0.3,
+                "potassium_mg": 311.6,
                 "vitamin_c_mg": 0.0,
                 "vitamin_d_iu": 0.0,
                 "vitamin_a_iu": 0.0
@@ -20973,36 +21136,7 @@
                 "vegan"
               ],
               "carbon_kg": 0.1,
-              "source_id": "1757"
-            },
-            {
-              "name": "Chicken Tortilla Soup",
-              "station": "Soup",
-              "station_type": "side",
-              "dish_key": "berkeley:chicken-tortilla-soup",
-              "nutrition": {
-                "kcal": 111.2,
-                "protein_g": 8.3,
-                "carbs_g": 13.9,
-                "fat_g": 2.8,
-                "fiber_g": 1.9,
-                "sugar_g": 2.8,
-                "sodium_mg": 703.5,
-                "serving": "8 oz",
-                "sat_fat_g": 0.0,
-                "cholesterol_mg": 13.9,
-                "calcium_mg": 18.5,
-                "iron_mg": 0.7,
-                "potassium_mg": 0.0,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": 0.5,
-              "source_id": "515"
+              "source_id": "2722"
             },
             {
               "name": "Native Three Sisters Bean Soup",
@@ -21036,6 +21170,40 @@
               ],
               "carbon_kg": 0.2,
               "source_id": "1468"
+            },
+            {
+              "name": "New England Clam Chowder",
+              "station": "Soup",
+              "station_type": "side",
+              "dish_key": "berkeley:new-england-clam-chowder",
+              "nutrition": {
+                "kcal": 315.2,
+                "protein_g": 5.6,
+                "carbs_g": 23.1,
+                "fat_g": 22.2,
+                "fiber_g": 1.9,
+                "sugar_g": 3.7,
+                "sodium_mg": 1064.6,
+                "serving": "8 oz",
+                "sat_fat_g": 11.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": 74.0,
+                "iron_mg": 1.1,
+                "potassium_mg": 388.8,
+                "vitamin_c_mg": 0.0,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 0.0
+              },
+              "allergens": [
+                "milk",
+                "shellfish"
+              ],
+              "diets": [
+                "halal"
+              ],
+              "tags": [],
+              "carbon_kg": 0.1,
+              "source_id": "518"
             },
             {
               "name": "Base - Mixed Greens",
@@ -22432,125 +22600,6 @@
               ],
               "carbon_kg": 0.0,
               "source_id": "1632"
-            },
-            {
-              "name": "German Chocolate Cake",
-              "station": "Dessert",
-              "station_type": "dessert",
-              "dish_key": "berkeley:german-chocolate-cake",
-              "nutrition": {
-                "kcal": 173.0,
-                "protein_g": 2.1,
-                "carbs_g": 23.5,
-                "fat_g": 7.6,
-                "fiber_g": 0.7,
-                "sugar_g": 15.1,
-                "sodium_mg": 248.9,
-                "serving": "2 oz",
-                "sat_fat_g": 2.8,
-                "cholesterol_mg": 20.8,
-                "calcium_mg": 27.7,
-                "iron_mg": 1.0,
-                "potassium_mg": 89.9,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "milk",
-                "egg",
-                "tree_nuts",
-                "wheat",
-                "soy",
-                "gluten"
-              ],
-              "diets": [
-                "vegetarian",
-                "halal"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": 0.1,
-              "source_id": "1501"
-            },
-            {
-              "name": "Luscious Lemon Bar",
-              "station": "Dessert",
-              "station_type": "dessert",
-              "dish_key": "berkeley:luscious-lemon-bar",
-              "nutrition": {
-                "kcal": 207.6,
-                "protein_g": 2.1,
-                "carbs_g": 24.9,
-                "fat_g": 11.1,
-                "fiber_g": 0.0,
-                "sugar_g": 23.9,
-                "sodium_mg": 65.7,
-                "serving": "2 oz",
-                "sat_fat_g": 6.2,
-                "cholesterol_mg": 65.2,
-                "calcium_mg": 13.1,
-                "iron_mg": 0.0,
-                "potassium_mg": 65.7,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "milk",
-                "egg",
-                "wheat",
-                "soy",
-                "gluten"
-              ],
-              "diets": [
-                "vegetarian",
-                "halal"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": 0.1,
-              "source_id": "1502"
-            },
-            {
-              "name": "Vegan Chocolate Chip Cookie",
-              "station": "Dessert",
-              "station_type": "dessert",
-              "dish_key": "berkeley:vegan-chocolate-chip-cookie",
-              "nutrition": {
-                "kcal": 96.2,
-                "protein_g": 1.0,
-                "carbs_g": 19.2,
-                "fat_g": 5.6,
-                "fiber_g": 0.5,
-                "sugar_g": 12.7,
-                "sodium_mg": 68.3,
-                "serving": "1 oz",
-                "sat_fat_g": 3.0,
-                "cholesterol_mg": 0.0,
-                "calcium_mg": 2.0,
-                "iron_mg": 0.5,
-                "potassium_mg": 0.0,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "wheat",
-                "soy",
-                "gluten"
-              ],
-              "diets": [
-                "vegan",
-                "halal"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": 0.2,
-              "source_id": "428"
             },
             {
               "name": "Coffee (black)",
