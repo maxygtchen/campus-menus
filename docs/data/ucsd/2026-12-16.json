@@ -1,7 +1,7 @@
 {
   "school": "ucsd",
   "date": "2026-12-16",
-  "scraped_at": "2026-12-15T10:55:00+00:00",
+  "scraped_at": "2026-12-15T16:50:56+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -6115,7 +6115,7 @@
               "station_type": "main",
               "dish_key": "ucsd:manchurian-tofu-bowl-with-rice",
               "nutrition": {
-                "kcal": 538.0,
+                "kcal": 523.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -6147,7 +6147,7 @@
               "station_type": "main",
               "dish_key": "ucsd:orange-chicken-bowl-with-rice",
               "nutrition": {
-                "kcal": 485.0,
+                "kcal": 470.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -6168,8 +6168,7 @@
                 "soy",
                 "wheat",
                 "egg",
-                "gluten",
-                "sesame"
+                "gluten"
               ],
               "diets": [],
               "tags": [],
@@ -6182,7 +6181,7 @@
               "station_type": "main",
               "dish_key": "ucsd:peppered-beef-bowl-with-rice",
               "nutrition": {
-                "kcal": 470.0,
+                "kcal": 455.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -6548,7 +6547,7 @@
               "station_type": "main",
               "dish_key": "ucsd:manchurian-tofu-bowl-with-noodles",
               "nutrition": {
-                "kcal": 720.0,
+                "kcal": 705.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -6582,7 +6581,7 @@
               "station_type": "main",
               "dish_key": "ucsd:orange-chicken-bowl-with-noodles",
               "nutrition": {
-                "kcal": 667.0,
+                "kcal": 651.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -6617,7 +6616,7 @@
               "station_type": "main",
               "dish_key": "ucsd:peppered-beef-bowl-with-noodles",
               "nutrition": {
-                "kcal": 652.0,
+                "kcal": 636.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -11134,7 +11133,7 @@
               "station_type": "main",
               "dish_key": "ucsd:manchurian-tofu-bowl-with-rice",
               "nutrition": {
-                "kcal": 538.0,
+                "kcal": 523.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -11166,7 +11165,7 @@
               "station_type": "main",
               "dish_key": "ucsd:orange-chicken-bowl-with-rice",
               "nutrition": {
-                "kcal": 485.0,
+                "kcal": 470.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -11187,8 +11186,7 @@
                 "soy",
                 "wheat",
                 "egg",
-                "gluten",
-                "sesame"
+                "gluten"
               ],
               "diets": [],
               "tags": [],
@@ -11201,7 +11199,7 @@
               "station_type": "main",
               "dish_key": "ucsd:peppered-beef-bowl-with-rice",
               "nutrition": {
-                "kcal": 470.0,
+                "kcal": 455.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -11566,7 +11564,7 @@
               "station_type": "main",
               "dish_key": "ucsd:manchurian-tofu-bowl-with-noodles",
               "nutrition": {
-                "kcal": 720.0,
+                "kcal": 705.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -11600,7 +11598,7 @@
               "station_type": "main",
               "dish_key": "ucsd:orange-chicken-bowl-with-noodles",
               "nutrition": {
-                "kcal": 667.0,
+                "kcal": 651.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -11635,7 +11633,7 @@
               "station_type": "main",
               "dish_key": "ucsd:peppered-beef-bowl-with-noodles",
               "nutrition": {
-                "kcal": 652.0,
+                "kcal": 636.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -19239,10 +19237,42 @@
               "source_id": "483:770700"
             },
             {
-              "name": "Bowl, Bulgogi Vegan Halal",
+              "name": "Bowl, Szechuan Beef Halal",
               "station": "Quick Service",
               "station_type": "main",
-              "dish_key": "ucsd:bowl-bulgogi-vegan-halal",
+              "dish_key": "ucsd:bowl-szechuan-beef-halal",
+              "nutrition": {
+                "kcal": 563.0,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "sesame"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "5543:272041"
+            },
+            {
+              "name": "Halal Plant Based Bulgogi Bowl",
+              "station": "Quick Service",
+              "station_type": "main",
+              "dish_key": "ucsd:halal-plant-based-bulgogi-bowl",
               "nutrition": {
                 "kcal": 602.0,
                 "protein_g": null,
@@ -19275,38 +19305,6 @@
               ],
               "carbon_kg": null,
               "source_id": "5559:813012"
-            },
-            {
-              "name": "Bowl, Szechuan Beef Halal",
-              "station": "Quick Service",
-              "station_type": "main",
-              "dish_key": "ucsd:bowl-szechuan-beef-halal",
-              "nutrition": {
-                "kcal": 563.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "sesame"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "5543:272041"
             },
             {
               "name": "Sauce, Sweet Chili Orange",
@@ -22859,10 +22857,42 @@
               "source_id": "483:770700"
             },
             {
-              "name": "Bowl, Bulgogi Vegan Halal",
+              "name": "Bowl, Szechuan Beef Halal",
               "station": "Quick Service",
               "station_type": "main",
-              "dish_key": "ucsd:bowl-bulgogi-vegan-halal",
+              "dish_key": "ucsd:bowl-szechuan-beef-halal",
+              "nutrition": {
+                "kcal": 563.0,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "sesame"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "5543:272041"
+            },
+            {
+              "name": "Halal Plant Based Bulgogi Bowl",
+              "station": "Quick Service",
+              "station_type": "main",
+              "dish_key": "ucsd:halal-plant-based-bulgogi-bowl",
               "nutrition": {
                 "kcal": 602.0,
                 "protein_g": null,
@@ -22895,38 +22925,6 @@
               ],
               "carbon_kg": null,
               "source_id": "5559:813012"
-            },
-            {
-              "name": "Bowl, Szechuan Beef Halal",
-              "station": "Quick Service",
-              "station_type": "main",
-              "dish_key": "ucsd:bowl-szechuan-beef-halal",
-              "nutrition": {
-                "kcal": 563.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "sesame"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "5543:272041"
             },
             {
               "name": "Sauce, Sweet Chili Orange",
@@ -32172,7 +32170,7 @@
               "station_type": "main",
               "dish_key": "ucsd:beef-kofta-greek-salad",
               "nutrition": {
-                "kcal": 1064.0,
+                "kcal": 1072.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -32203,7 +32201,7 @@
               "station_type": "main",
               "dish_key": "ucsd:chicken-shawarma-greek-salad",
               "nutrition": {
-                "kcal": 657.0,
+                "kcal": 658.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -32234,7 +32232,7 @@
               "station_type": "main",
               "dish_key": "ucsd:crispy-curry-tofu-greek-salad",
               "nutrition": {
-                "kcal": 770.0,
+                "kcal": 775.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -32269,7 +32267,7 @@
               "station_type": "main",
               "dish_key": "ucsd:falafel-greek-salad",
               "nutrition": {
-                "kcal": 1098.0,
+                "kcal": 1104.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -32305,7 +32303,7 @@
               "station_type": "main",
               "dish_key": "ucsd:mediterranean-salmon-greek-salad",
               "nutrition": {
-                "kcal": 647.0,
+                "kcal": 652.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -36430,7 +36428,7 @@
               "station_type": "main",
               "dish_key": "ucsd:beef-kofta-greek-salad",
               "nutrition": {
-                "kcal": 1064.0,
+                "kcal": 1072.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -36461,7 +36459,7 @@
               "station_type": "main",
               "dish_key": "ucsd:chicken-shawarma-greek-salad",
               "nutrition": {
-                "kcal": 657.0,
+                "kcal": 658.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -36492,7 +36490,7 @@
               "station_type": "main",
               "dish_key": "ucsd:crispy-curry-tofu-greek-salad",
               "nutrition": {
-                "kcal": 770.0,
+                "kcal": 775.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -36527,7 +36525,7 @@
               "station_type": "main",
               "dish_key": "ucsd:falafel-greek-salad",
               "nutrition": {
-                "kcal": 1098.0,
+                "kcal": 1104.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -36563,7 +36561,7 @@
               "station_type": "main",
               "dish_key": "ucsd:mediterranean-salmon-greek-salad",
               "nutrition": {
-                "kcal": 647.0,
+                "kcal": 652.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
