@@ -1,7 +1,7 @@
 {
   "school": "ucsd",
-  "date": "2026-12-14",
-  "scraped_at": "2026-12-14T10:46:34+00:00",
+  "date": "2026-12-15",
+  "scraped_at": "2026-12-15T10:54:53+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -2563,12 +2563,12 @@
               "source_id": "378:440037"
             },
             {
-              "name": "House Chicken Noodle Soup",
+              "name": "Beef Chili Bowl",
               "station": "Garden Bar",
               "station_type": "main",
-              "dish_key": "ucsd:house-chicken-noodle-soup",
+              "dish_key": "ucsd:beef-chili-bowl",
               "nutrition": {
-                "kcal": 153.0,
+                "kcal": 565.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -2586,16 +2586,13 @@
                 "vitamin_a_iu": null
               },
               "allergens": [
-                "wheat",
-                "egg",
-                "gluten"
+                "milk",
+                "soy"
               ],
               "diets": [],
-              "tags": [
-                "lighter"
-              ],
+              "tags": [],
               "carbon_kg": null,
-              "source_id": "1180:023008"
+              "source_id": "1175:026001"
             },
             {
               "name": "Carne Asada Bowl",
@@ -7485,12 +7482,12 @@
               "source_id": "378:440037"
             },
             {
-              "name": "House Chicken Noodle Soup",
+              "name": "Beef Chili Bowl",
               "station": "Garden Bar",
               "station_type": "main",
-              "dish_key": "ucsd:house-chicken-noodle-soup",
+              "dish_key": "ucsd:beef-chili-bowl",
               "nutrition": {
-                "kcal": 153.0,
+                "kcal": 565.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -7508,16 +7505,13 @@
                 "vitamin_a_iu": null
               },
               "allergens": [
-                "wheat",
-                "egg",
-                "gluten"
+                "milk",
+                "soy"
               ],
               "diets": [],
-              "tags": [
-                "lighter"
-              ],
+              "tags": [],
               "carbon_kg": null,
-              "source_id": "1180:023008"
+              "source_id": "1175:026001"
             },
             {
               "name": "Carne Asada Bowl",
@@ -17935,12 +17929,12 @@
               "source_id": "894:141153"
             },
             {
-              "name": "Tomato and Red Pepper Bisque",
+              "name": "Chicken Pozole Verde Soup",
               "station": "Fresh",
               "station_type": "main",
-              "dish_key": "ucsd:tomato-and-red-pepper-bisque",
+              "dish_key": "ucsd:chicken-pozole-verde-soup",
               "nutrition": {
-                "kcal": 350.0,
+                "kcal": 168.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -17957,18 +17951,13 @@
                 "vitamin_d_iu": null,
                 "vitamin_a_iu": null
               },
-              "allergens": [
-                "milk"
-              ],
-              "diets": [
-                "vegetarian"
-              ],
+              "allergens": [],
+              "diets": [],
               "tags": [
-                "lighter",
-                "vegetarian"
+                "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1773:021002"
+              "source_id": "2174:811211"
             },
             {
               "name": "Crispy Onions",
@@ -19427,12 +19416,12 @@
           "end": "21:00",
           "items": [
             {
-              "name": "Noodles, Yakisoba",
+              "name": "Arroz Con Leche",
               "station": "360",
               "station_type": "main",
-              "dish_key": "ucsd:noodles-yakisoba",
+              "dish_key": "ucsd:arroz-con-leche",
               "nutrition": {
-                "kcal": 70.0,
+                "kcal": 265.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -19450,163 +19439,25 @@
                 "vitamin_a_iu": null
               },
               "allergens": [
-                "soy",
-                "wheat",
-                "gluten"
+                "milk"
               ],
               "diets": [
-                "vegan"
+                "vegetarian"
               ],
               "tags": [
                 "lighter",
-                "vegan"
+                "vegetarian"
               ],
               "carbon_kg": null,
-              "source_id": "453:643004"
+              "source_id": "1758:217000"
             },
             {
-              "name": "Mongolian BBQ Beef Bowl",
+              "name": "Avocado, Seasoned",
               "station": "360",
               "station_type": "main",
-              "dish_key": "ucsd:mongolian-bbq-beef-bowl",
+              "dish_key": "ucsd:avocado-seasoned",
               "nutrition": {
-                "kcal": 934.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "wheat",
-                "gluten",
-                "sesame"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "2209:813004"
-            },
-            {
-              "name": "Mongolian BBQ Chicken Bowl",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:mongolian-bbq-chicken-bowl",
-              "nutrition": {
-                "kcal": 845.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "wheat",
-                "gluten",
-                "sesame"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "2210:813005"
-            },
-            {
-              "name": "Mongolian BBQ Tofu Bowl",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:mongolian-bbq-tofu-bowl",
-              "nutrition": {
-                "kcal": 940.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "wheat",
-                "gluten",
-                "sesame"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "2208:813000"
-            },
-            {
-              "name": "Mongolian BBQ Vegetable Bowl",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:mongolian-bbq-vegetable-bowl",
-              "nutrition": {
-                "kcal": 770.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "wheat",
-                "gluten",
-                "sesame"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "2206:813006"
-            },
-            {
-              "name": "Baby Corn",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:baby-corn",
-              "nutrition": {
-                "kcal": 9.0,
+                "kcal": 57.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -19632,15 +19483,15 @@
                 "vegan"
               ],
               "carbon_kg": null,
-              "source_id": "2200:193116"
+              "source_id": "119:010012"
             },
             {
-              "name": "Bamboo Shoots",
+              "name": "Chile de Arbol Salsa",
               "station": "360",
               "station_type": "main",
-              "dish_key": "ucsd:bamboo-shoots",
+              "dish_key": "ucsd:chile-de-arbol-salsa",
               "nutrition": {
-                "kcal": 4.0,
+                "kcal": 13.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -19666,15 +19517,15 @@
                 "vegan"
               ],
               "carbon_kg": null,
-              "source_id": "1267:192001"
+              "source_id": "243:253038"
             },
             {
-              "name": "Bean Sprouts",
+              "name": "Salsa, Roasted Verde",
               "station": "360",
               "station_type": "main",
-              "dish_key": "ucsd:bean-sprouts",
+              "dish_key": "ucsd:salsa-roasted-verde",
               "nutrition": {
-                "kcal": 9.0,
+                "kcal": 37.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -19700,389 +19551,15 @@
                 "vegan"
               ],
               "carbon_kg": null,
-              "source_id": "2202:193023"
+              "source_id": "1810:172028"
             },
             {
-              "name": "Chinese Long Beans",
+              "name": "Achiote Chicken Quesadilla",
               "station": "360",
               "station_type": "main",
-              "dish_key": "ucsd:chinese-long-beans",
+              "dish_key": "ucsd:achiote-chicken-quesadilla",
               "nutrition": {
-                "kcal": 12.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "1266:193227"
-            },
-            {
-              "name": "Rice Noodles",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:rice-noodles",
-              "nutrition": {
-                "kcal": 314.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "1268:643067"
-            },
-            {
-              "name": "Shiitake Mushrooms",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:shiitake-mushrooms",
-              "nutrition": {
-                "kcal": 6.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "1110:193134"
-            },
-            {
-              "name": "Shredded Napa Cabbage",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:shredded-napa-cabbage",
-              "nutrition": {
-                "kcal": 3.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "971:193038"
-            },
-            {
-              "name": "Sliced Carrot",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:sliced-carrot",
-              "nutrition": {
-                "kcal": 11.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "2196:193024"
-            },
-            {
-              "name": "Sliced Green Onion",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:sliced-green-onion",
-              "nutrition": {
-                "kcal": 9.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "969:193022"
-            },
-            {
-              "name": "Sliced Jalapeno",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:sliced-jalapeno",
-              "nutrition": {
-                "kcal": 8.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "2166:193149"
-            },
-            {
-              "name": "Sliced Red Bell Pepper",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:sliced-red-bell-pepper",
-              "nutrition": {
-                "kcal": 8.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "2198:193069"
-            },
-            {
-              "name": "Sliced Red Onion",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:sliced-red-onion",
-              "nutrition": {
-                "kcal": 12.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "2199:193070"
-            },
-            {
-              "name": "Snap Peas",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:snap-peas",
-              "nutrition": {
-                "kcal": 8.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "2197:041040"
-            },
-            {
-              "name": "Water Chestnuts",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:water-chestnuts",
-              "nutrition": {
-                "kcal": 11.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "2382:192002"
-            },
-            {
-              "name": "Milk Tea Pudding",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:milk-tea-pudding",
-              "nutrition": {
-                "kcal": 446.0,
+                "kcal": 801.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -20101,58 +19578,21 @@
               },
               "allergens": [
                 "milk",
-                "egg"
-              ],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": "2211:217043"
-            },
-            {
-              "name": "360 Garnish Mix",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:360-garnish-mix",
-              "nutrition": {
-                "kcal": 10.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "sesame"
+                "wheat",
+                "gluten"
               ],
               "diets": [],
-              "tags": [
-                "lighter"
-              ],
+              "tags": [],
               "carbon_kg": null,
-              "source_id": "2203:811267"
+              "source_id": "2314:811265"
             },
             {
-              "name": "Fried Wonton Chips",
+              "name": "Mushroom Quesadilla",
               "station": "360",
               "station_type": "main",
-              "dish_key": "ucsd:fried-wonton-chips",
+              "dish_key": "ucsd:mushroom-quesadilla",
               "nutrition": {
-                "kcal": 86.0,
+                "kcal": 707.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -20170,27 +19610,26 @@
                 "vitamin_a_iu": null
               },
               "allergens": [
+                "milk",
                 "wheat",
-                "egg",
                 "gluten"
               ],
               "diets": [
                 "vegetarian"
               ],
               "tags": [
-                "lighter",
                 "vegetarian"
               ],
               "carbon_kg": null,
-              "source_id": "898:012003"
+              "source_id": "2313:811264"
             },
             {
-              "name": "House Mongolian Sauce",
+              "name": "Surf n Turf Quesadilla",
               "station": "360",
               "station_type": "main",
-              "dish_key": "ucsd:house-mongolian-sauce",
+              "dish_key": "ucsd:surf-n-turf-quesadilla",
               "nutrition": {
-                "kcal": 5.0,
+                "kcal": 997.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -20208,90 +19647,24 @@
                 "vitamin_a_iu": null
               },
               "allergens": [
-                "soy"
+                "milk",
+                "wheat",
+                "fish",
+                "shellfish",
+                "gluten"
               ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "2195:813026"
-            },
-            {
-              "name": "Lemongrass Ginger Stir Fry Sauce",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:lemongrass-ginger-stir-fry-sauce",
-              "nutrition": {
-                "kcal": 76.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "2193:170145"
-            },
-            {
-              "name": "Oil, Chili Garlic",
-              "station": "360",
-              "station_type": "main",
-              "dish_key": "ucsd:oil-chili-garlic",
-              "nutrition": {
-                "kcal": 223.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
               "diets": [],
-              "tags": [
-                "lighter"
-              ],
+              "tags": [],
               "carbon_kg": null,
-              "source_id": "458:170072"
+              "source_id": "2317:811176"
             },
             {
-              "name": "Spicy Chili Dragon Sauce",
+              "name": "Salsa Macha",
               "station": "360",
               "station_type": "main",
-              "dish_key": "ucsd:spicy-chili-dragon-sauce",
+              "dish_key": "ucsd:salsa-macha",
               "nutrition": {
-                "kcal": 40.0,
+                "kcal": 218.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -20308,9 +19681,7 @@
                 "vitamin_d_iu": null,
                 "vitamin_a_iu": null
               },
-              "allergens": [
-                "soy"
-              ],
+              "allergens": [],
               "diets": [
                 "vegan"
               ],
@@ -20319,7 +19690,41 @@
                 "vegan"
               ],
               "carbon_kg": null,
-              "source_id": "2194:813318"
+              "source_id": "1687:253040"
+            },
+            {
+              "name": "Aztec Black Beans",
+              "station": "360",
+              "station_type": "main",
+              "dish_key": "ucsd:aztec-black-beans",
+              "nutrition": {
+                "kcal": 24.0,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "1628:550033"
             },
             {
               "name": "Calrose Rice",
@@ -21560,12 +20965,12 @@
               "source_id": "894:141153"
             },
             {
-              "name": "Tomato and Red Pepper Bisque",
+              "name": "Chicken Pozole Verde Soup",
               "station": "Fresh",
               "station_type": "main",
-              "dish_key": "ucsd:tomato-and-red-pepper-bisque",
+              "dish_key": "ucsd:chicken-pozole-verde-soup",
               "nutrition": {
-                "kcal": 350.0,
+                "kcal": 168.0,
                 "protein_g": null,
                 "carbs_g": null,
                 "fat_g": null,
@@ -21582,18 +20987,13 @@
                 "vitamin_d_iu": null,
                 "vitamin_a_iu": null
               },
-              "allergens": [
-                "milk"
-              ],
-              "diets": [
-                "vegetarian"
-              ],
+              "allergens": [],
+              "diets": [],
               "tags": [
-                "lighter",
-                "vegetarian"
+                "lighter"
               ],
               "carbon_kg": null,
-              "source_id": "1773:021002"
+              "source_id": "2174:811211"
             },
             {
               "name": "Crispy Onions",
@@ -22761,287 +22161,6 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "6979:812091"
-            },
-            {
-              "name": "Jasmine Rice",
-              "station": "Quick Service",
-              "station_type": "main",
-              "dish_key": "ucsd:jasmine-rice",
-              "nutrition": {
-                "kcal": 130.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "108:272013"
-            },
-            {
-              "name": "Bowl, Orange Chicken Halal",
-              "station": "Quick Service",
-              "station_type": "main",
-              "dish_key": "ucsd:bowl-orange-chicken-halal",
-              "nutrition": {
-                "kcal": 1092.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "wheat",
-                "gluten",
-                "sesame"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "5546:131038"
-            },
-            {
-              "name": "Thai Mango Sticky Rice",
-              "station": "Quick Service",
-              "station_type": "main",
-              "dish_key": "ucsd:thai-mango-sticky-rice",
-              "nutrition": {
-                "kcal": 397.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk"
-              ],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": "483:770700"
-            },
-            {
-              "name": "Bowl, Bulgogi Vegan Halal",
-              "station": "Quick Service",
-              "station_type": "main",
-              "dish_key": "ucsd:bowl-bulgogi-vegan-halal",
-              "nutrition": {
-                "kcal": 602.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "wheat",
-                "gluten",
-                "sesame"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "5559:813012"
-            },
-            {
-              "name": "Bowl, Szechuan Beef Halal",
-              "station": "Quick Service",
-              "station_type": "main",
-              "dish_key": "ucsd:bowl-szechuan-beef-halal",
-              "nutrition": {
-                "kcal": 563.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "sesame"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "5543:272041"
-            },
-            {
-              "name": "Sauce, Sweet Chili Orange",
-              "station": "Quick Service",
-              "station_type": "main",
-              "dish_key": "ucsd:sauce-sweet-chili-orange",
-              "nutrition": {
-                "kcal": 35.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "5545:170023"
-            },
-            {
-              "name": "Spicy Chili Dragon Sauce",
-              "station": "Quick Service",
-              "station_type": "main",
-              "dish_key": "ucsd:spicy-chili-dragon-sauce",
-              "nutrition": {
-                "kcal": 40.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "2194:813318"
-            },
-            {
-              "name": "Stir Fry Vegetables",
-              "station": "Quick Service",
-              "station_type": "main",
-              "dish_key": "ucsd:stir-fry-vegetables",
-              "nutrition": {
-                "kcal": 27.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "sesame"
-              ],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "3362:194067"
             }
           ]
         }
@@ -27160,139 +26279,6 @@
               "source_id": "1941:330210"
             },
             {
-              "name": "Avocado",
-              "station": "Foodworx Impinger",
-              "station_type": "main",
-              "dish_key": "ucsd:avocado",
-              "nutrition": {
-                "kcal": 90.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [
-                "vegan"
-              ],
-              "tags": [
-                "lighter",
-                "vegan"
-              ],
-              "carbon_kg": null,
-              "source_id": "193:200006"
-            },
-            {
-              "name": "Beef Patty",
-              "station": "Foodworx Impinger",
-              "station_type": "main",
-              "dish_key": "ucsd:beef-patty",
-              "nutrition": {
-                "kcal": 289.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "217:641427"
-            },
-            {
-              "name": "Black Bean Burger",
-              "station": "Foodworx Impinger",
-              "station_type": "main",
-              "dish_key": "ucsd:black-bean-burger",
-              "nutrition": {
-                "kcal": 469.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "wheat",
-                "gluten"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "1944:331019"
-            },
-            {
-              "name": "Cheeseburger",
-              "station": "Foodworx Impinger",
-              "station_type": "main",
-              "dish_key": "ucsd:cheeseburger",
-              "nutrition": {
-                "kcal": 683.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "soy",
-                "wheat",
-                "egg",
-                "gluten"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "1946:330096"
-            },
-            {
               "name": "Chocolate Chunk Cookie",
               "station": "Foodworx Impinger",
               "station_type": "main",
@@ -27331,6 +26317,46 @@
               ],
               "carbon_kg": null,
               "source_id": "210:212001"
+            },
+            {
+              "name": "Cinnamon Sugar Churro",
+              "station": "Foodworx Impinger",
+              "station_type": "main",
+              "dish_key": "ucsd:cinnamon-sugar-churro",
+              "nutrition": {
+                "kcal": 224.0,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk",
+                "soy",
+                "wheat",
+                "egg",
+                "gluten"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "lighter",
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "751:219052"
             },
             {
               "name": "White Chocolate Macadamia Cookie",
@@ -27372,106 +26398,6 @@
               ],
               "carbon_kg": null,
               "source_id": "211:212009"
-            },
-            {
-              "name": "Cheddar Cheese",
-              "station": "Foodworx Impinger",
-              "station_type": "main",
-              "dish_key": "ucsd:cheddar-cheese",
-              "nutrition": {
-                "kcal": 81.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk"
-              ],
-              "diets": [
-                "vegetarian"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": null,
-              "source_id": "1667:152009"
-            },
-            {
-              "name": "Pepper Jack Cheese",
-              "station": "Foodworx Impinger",
-              "station_type": "main",
-              "dish_key": "ucsd:pepper-jack-cheese",
-              "nutrition": {
-                "kcal": 81.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk"
-              ],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "2611:152006"
-            },
-            {
-              "name": "Bacon",
-              "station": "Foodworx Impinger",
-              "station_type": "main",
-              "dish_key": "ucsd:bacon",
-              "nutrition": {
-                "kcal": 39.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [],
-              "diets": [],
-              "tags": [
-                "lighter"
-              ],
-              "carbon_kg": null,
-              "source_id": "1697:110999"
             },
             {
               "name": "Personal Cheese Pizza",
@@ -27718,40 +26644,6 @@
               "source_id": "194:880174"
             },
             {
-              "name": "Chimichurri Grilled Chicken Sandwich",
-              "station": "Foodworx Impinger",
-              "station_type": "main",
-              "dish_key": "ucsd:chimichurri-grilled-chicken-sandwich",
-              "nutrition": {
-                "kcal": 774.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "milk",
-                "wheat",
-                "egg",
-                "gluten"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "1947:131022"
-            },
-            {
               "name": "City Slicker Sandwich",
               "station": "Foodworx Impinger",
               "station_type": "main",
@@ -27785,40 +26677,6 @@
               "tags": [],
               "carbon_kg": null,
               "source_id": "197:910189"
-            },
-            {
-              "name": "Hot Dog",
-              "station": "Foodworx Impinger",
-              "station_type": "main",
-              "dish_key": "ucsd:hot-dog",
-              "nutrition": {
-                "kcal": 429.0,
-                "protein_g": null,
-                "carbs_g": null,
-                "fat_g": null,
-                "fiber_g": null,
-                "sugar_g": null,
-                "sodium_mg": null,
-                "serving": "",
-                "sat_fat_g": null,
-                "cholesterol_mg": null,
-                "calcium_mg": null,
-                "iron_mg": null,
-                "potassium_mg": null,
-                "vitamin_c_mg": null,
-                "vitamin_d_iu": null,
-                "vitamin_a_iu": null
-              },
-              "allergens": [
-                "soy",
-                "wheat",
-                "gluten",
-                "sesame"
-              ],
-              "diets": [],
-              "tags": [],
-              "carbon_kg": null,
-              "source_id": "1945:061012"
             },
             {
               "name": "Italian Sub",
@@ -27924,6 +26782,107 @@
               ],
               "carbon_kg": null,
               "source_id": "208:023006"
+            },
+            {
+              "name": "Carne Asada Tacos",
+              "station": "Foodworx Impinger",
+              "station_type": "main",
+              "dish_key": "ucsd:carne-asada-tacos",
+              "nutrition": {
+                "kcal": 296.0,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1950:331022"
+            },
+            {
+              "name": "Ensenada Fishless Tacos",
+              "station": "Foodworx Impinger",
+              "station_type": "main",
+              "dish_key": "ucsd:ensenada-fishless-tacos",
+              "nutrition": {
+                "kcal": 334.0,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "wheat",
+                "gluten"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1951:123000"
+            },
+            {
+              "name": "Grilled Chicken Tacos",
+              "station": "Foodworx Impinger",
+              "station_type": "main",
+              "dish_key": "ucsd:grilled-chicken-tacos",
+              "nutrition": {
+                "kcal": 272.0,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "1948:331023"
             }
           ]
         }
