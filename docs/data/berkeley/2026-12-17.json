@@ -1,7 +1,7 @@
 {
   "school": "berkeley",
   "date": "2026-12-17",
-  "scraped_at": "2026-12-16T21:50:05+00:00",
+  "scraped_at": "2026-12-17T03:15:20+00:00",
   "timezone": "America/Los_Angeles",
   "locations": [
     {
@@ -5628,45 +5628,6 @@
               "source_id": "2874"
             },
             {
-              "name": "Egg Pasta Noodle",
-              "station": "Center Plate",
-              "station_type": "main",
-              "dish_key": "berkeley:egg-pasta-noodle",
-              "nutrition": {
-                "kcal": 177.0,
-                "protein_g": 6.4,
-                "carbs_g": 32.1,
-                "fat_g": 2.0,
-                "fiber_g": 1.6,
-                "sugar_g": 1.6,
-                "sodium_mg": 12.1,
-                "serving": "3.97 oz",
-                "sat_fat_g": 0.4,
-                "cholesterol_mg": 48.2,
-                "calcium_mg": 16.1,
-                "iron_mg": 1.5,
-                "potassium_mg": 112.5,
-                "vitamin_c_mg": 0.0,
-                "vitamin_d_iu": 0.0,
-                "vitamin_a_iu": 0.0
-              },
-              "allergens": [
-                "egg",
-                "wheat",
-                "gluten"
-              ],
-              "diets": [
-                "vegetarian",
-                "halal"
-              ],
-              "tags": [
-                "lighter",
-                "vegetarian"
-              ],
-              "carbon_kg": 0.1,
-              "source_id": "715"
-            },
-            {
               "name": "Steamed Carrots and Green Beans",
               "station": "Center Plate",
               "station_type": "main",
@@ -5733,6 +5694,44 @@
               ],
               "carbon_kg": 0.1,
               "source_id": "473"
+            },
+            {
+              "name": "Mashed Yukon Potato",
+              "station": "Center Plate",
+              "station_type": "main",
+              "dish_key": "berkeley:mashed-yukon-potato",
+              "nutrition": {
+                "kcal": 123.3,
+                "protein_g": 2.7,
+                "carbs_g": 15.0,
+                "fat_g": 6.1,
+                "fiber_g": 1.8,
+                "sugar_g": 1.0,
+                "sodium_mg": 506.0,
+                "serving": "4 oz",
+                "sat_fat_g": 3.5,
+                "cholesterol_mg": 17.4,
+                "calcium_mg": 46.9,
+                "iron_mg": 0.3,
+                "potassium_mg": 394.3,
+                "vitamin_c_mg": 2.1,
+                "vitamin_d_iu": 0.0,
+                "vitamin_a_iu": 7.7
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [
+                "vegetarian",
+                "halal",
+                "kosher"
+              ],
+              "tags": [
+                "lighter",
+                "vegetarian"
+              ],
+              "carbon_kg": 0.2,
+              "source_id": "1121"
             },
             {
               "name": "Kosher BBQ Baked Chicken",
