@@ -1,0 +1,1410 @@
+{
+  "school": "ucla",
+  "date": "2026-12-18",
+  "scraped_at": "2026-12-18T18:12:52+00:00",
+  "timezone": "America/Los_Angeles",
+  "locations": [
+    {
+      "name": "De Neve",
+      "kind": "dining_hall",
+      "meals": [
+        {
+          "period": "Lunch",
+          "raw_period": "Lunch",
+          "start": "11:00",
+          "end": "14:00",
+          "items": [
+            {
+              "name": "LA Street Food",
+              "station": "Theme of the Day",
+              "station_type": "main",
+              "dish_key": "ucla:la-street-food",
+              "nutrition": {
+                "kcal": 0.0,
+                "protein_g": 0.0,
+                "carbs_g": null,
+                "fat_g": 0.0,
+                "fiber_g": 0.0,
+                "sugar_g": null,
+                "sodium_mg": 0.1,
+                "serving": "0.1oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "1230"
+            },
+            {
+              "name": "Carne Asada Bowl",
+              "station": "The Front Burner",
+              "station_type": "main",
+              "dish_key": "ucla:carne-asada-bowl",
+              "nutrition": {
+                "kcal": 410.0,
+                "protein_g": 24.6,
+                "carbs_g": 42.0,
+                "fat_g": 15.0,
+                "fiber_g": 4.1,
+                "sugar_g": 1.5,
+                "sodium_mg": 1010.6,
+                "serving": "7.68oz",
+                "sat_fat_g": 4.6,
+                "cholesterol_mg": 59.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": null,
+              "source_id": "6269"
+            },
+            {
+              "name": "Beyond Beef Bowl",
+              "station": "The Front Burner",
+              "station_type": "main",
+              "dish_key": "ucla:beyond-beef-bowl",
+              "nutrition": {
+                "kcal": 353.0,
+                "protein_g": 17.3,
+                "carbs_g": 50.6,
+                "fat_g": 8.5,
+                "fiber_g": 5.1,
+                "sugar_g": 2.9,
+                "sodium_mg": 704.1,
+                "serving": "7.28oz",
+                "sat_fat_g": 1.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "wheat"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "6270"
+            },
+            {
+              "name": "Pork Carnitas Nachos w/ Monterrey Jack Cheese Sauce",
+              "station": "The Kitchen",
+              "station_type": "main",
+              "dish_key": "ucla:pork-carnitas-nachos-w-monterrey-jack-cheese-sauce",
+              "nutrition": {
+                "kcal": 498.0,
+                "protein_g": 13.6,
+                "carbs_g": 48.3,
+                "fat_g": 27.9,
+                "fiber_g": 5.0,
+                "sugar_g": 3.2,
+                "sodium_mg": 693.4,
+                "serving": "6.91oz",
+                "sat_fat_g": 7.1,
+                "cholesterol_mg": 36.2,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "gluten",
+                "wheat",
+                "milk"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "3367"
+            },
+            {
+              "name": "Guacamole Nachos",
+              "station": "The Kitchen",
+              "station_type": "main",
+              "dish_key": "ucla:guacamole-nachos",
+              "nutrition": {
+                "kcal": 509.0,
+                "protein_g": 13.9,
+                "carbs_g": 60.7,
+                "fat_g": 23.7,
+                "fiber_g": 14.0,
+                "sugar_g": 0.9,
+                "sodium_mg": 1027.5,
+                "serving": "6.42oz",
+                "sat_fat_g": 4.1,
+                "cholesterol_mg": 3.8,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "gluten",
+                "wheat",
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "3403"
+            },
+            {
+              "name": "Flaming Hot Cheetos Pizza",
+              "station": "The Pizzeria",
+              "station_type": "main",
+              "dish_key": "ucla:flaming-hot-cheetos-pizza",
+              "nutrition": {
+                "kcal": 346.0,
+                "protein_g": 7.9,
+                "carbs_g": 29.5,
+                "fat_g": 21.3,
+                "fiber_g": 1.4,
+                "sugar_g": 0.4,
+                "sodium_mg": 490.6,
+                "serving": "3.74oz",
+                "sat_fat_g": 4.3,
+                "cholesterol_mg": 12.2,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "gluten",
+                "wheat",
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "lighter",
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "3426"
+            },
+            {
+              "name": "Pepper & Mushroom Pizza",
+              "station": "The Pizzeria",
+              "station_type": "main",
+              "dish_key": "ucla:pepper-mushroom-pizza",
+              "nutrition": {
+                "kcal": 274.0,
+                "protein_g": 8.1,
+                "carbs_g": 24.1,
+                "fat_g": 16.3,
+                "fiber_g": 1.4,
+                "sugar_g": 0.6,
+                "sodium_mg": 497.1,
+                "serving": "3.67oz",
+                "sat_fat_g": 3.6,
+                "cholesterol_mg": 15.2,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk",
+                "gluten",
+                "wheat"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "lighter",
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "3821"
+            },
+            {
+              "name": "Jalapeño Popper Pizza",
+              "station": "The Pizzeria",
+              "station_type": "main",
+              "dish_key": "ucla:jalape-o-popper-pizza",
+              "nutrition": {
+                "kcal": 375.0,
+                "protein_g": 12.7,
+                "carbs_g": 24.3,
+                "fat_g": 25.4,
+                "fiber_g": 1.4,
+                "sugar_g": 1.3,
+                "sodium_mg": 751.2,
+                "serving": "3.74oz",
+                "sat_fat_g": 7.2,
+                "cholesterol_mg": 33.3,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk",
+                "gluten",
+                "wheat"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "3094"
+            },
+            {
+              "name": "Bruin Burger",
+              "station": "The Grill",
+              "station_type": "main",
+              "dish_key": "ucla:bruin-burger",
+              "nutrition": {
+                "kcal": 449.0,
+                "protein_g": 31.9,
+                "carbs_g": 35.1,
+                "fat_g": 19.5,
+                "fiber_g": 2.3,
+                "sugar_g": 4.8,
+                "sodium_mg": 769.1,
+                "serving": "8.61oz",
+                "sat_fat_g": 5.7,
+                "cholesterol_mg": 77.2,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "gluten",
+                "egg",
+                "wheat",
+                "soy",
+                "sesame"
+              ],
+              "diets": [
+                "halal"
+              ],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": null,
+              "source_id": "6204"
+            },
+            {
+              "name": "Bruin Cheeseburger",
+              "station": "The Grill",
+              "station_type": "main",
+              "dish_key": "ucla:bruin-cheeseburger",
+              "nutrition": {
+                "kcal": 500.0,
+                "protein_g": 34.1,
+                "carbs_g": 35.8,
+                "fat_g": 24.0,
+                "fiber_g": 2.3,
+                "sugar_g": 4.8,
+                "sodium_mg": 1394.3,
+                "serving": "9.14oz",
+                "sat_fat_g": 8.3,
+                "cholesterol_mg": 92.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk",
+                "gluten",
+                "egg",
+                "wheat",
+                "soy",
+                "sesame"
+              ],
+              "diets": [
+                "halal"
+              ],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": null,
+              "source_id": "6205"
+            },
+            {
+              "name": "LA Hot Chicken Sandwich",
+              "station": "The Grill",
+              "station_type": "main",
+              "dish_key": "ucla:la-hot-chicken-sandwich",
+              "nutrition": {
+                "kcal": 522.0,
+                "protein_g": 21.4,
+                "carbs_g": 66.0,
+                "fat_g": 22.7,
+                "fiber_g": 2.8,
+                "sugar_g": 17.6,
+                "sodium_mg": 1597.5,
+                "serving": "9.16oz",
+                "sat_fat_g": 6.6,
+                "cholesterol_mg": 41.7,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk",
+                "gluten",
+                "egg",
+                "wheat",
+                "soy",
+                "sesame"
+              ],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": null,
+              "source_id": "1922"
+            },
+            {
+              "name": "Pastrami Burger",
+              "station": "The Grill",
+              "station_type": "main",
+              "dish_key": "ucla:pastrami-burger",
+              "nutrition": {
+                "kcal": 593.0,
+                "protein_g": 41.4,
+                "carbs_g": 34.7,
+                "fat_g": 32.9,
+                "fiber_g": 1.8,
+                "sugar_g": 5.8,
+                "sodium_mg": 1439.0,
+                "serving": "10.06oz",
+                "sat_fat_g": 10.4,
+                "cholesterol_mg": 112.3,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "gluten",
+                "wheat",
+                "sesame",
+                "milk",
+                "egg",
+                "alcohol"
+              ],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": null,
+              "source_id": "2601"
+            },
+            {
+              "name": "Baja Fish Sandwich",
+              "station": "The Grill",
+              "station_type": "main",
+              "dish_key": "ucla:baja-fish-sandwich",
+              "nutrition": {
+                "kcal": 497.0,
+                "protein_g": 23.0,
+                "carbs_g": 50.1,
+                "fat_g": 21.9,
+                "fiber_g": 2.7,
+                "sugar_g": 5.1,
+                "sodium_mg": 842.2,
+                "serving": "7.68oz",
+                "sat_fat_g": 6.1,
+                "cholesterol_mg": 81.9,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "gluten",
+                "wheat",
+                "sesame",
+                "milk",
+                "egg"
+              ],
+              "diets": [],
+              "tags": [
+                "high_protein"
+              ],
+              "carbon_kg": null,
+              "source_id": "10039"
+            },
+            {
+              "name": "Beyond Burger",
+              "station": "The Grill",
+              "station_type": "main",
+              "dish_key": "ucla:beyond-burger",
+              "nutrition": {
+                "kcal": 394.0,
+                "protein_g": 26.5,
+                "carbs_g": 39.4,
+                "fat_g": 16.3,
+                "fiber_g": 1.6,
+                "sugar_g": 4.8,
+                "sodium_mg": 667.9,
+                "serving": "7.63oz",
+                "sat_fat_g": 2.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "gluten",
+                "wheat",
+                "sesame"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "high_protein",
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "8468"
+            },
+            {
+              "name": "Curly Fries",
+              "station": "The Grill",
+              "station_type": "main",
+              "dish_key": "ucla:curly-fries",
+              "nutrition": {
+                "kcal": 214.0,
+                "protein_g": 2.7,
+                "carbs_g": 26.7,
+                "fat_g": 10.7,
+                "fiber_g": 2.7,
+                "sugar_g": 1.3,
+                "sodium_mg": 559.8,
+                "serving": "4oz",
+                "sat_fat_g": 2.7,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "gluten",
+                "wheat"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "9043"
+            },
+            {
+              "name": "BBQ Chipotle Chicken Thigh",
+              "station": "Harvest Kitchen",
+              "station_type": "main",
+              "dish_key": "ucla:bbq-chipotle-chicken-thigh",
+              "nutrition": {
+                "kcal": 111.0,
+                "protein_g": 11.9,
+                "carbs_g": 6.5,
+                "fat_g": 3.4,
+                "fiber_g": 0.1,
+                "sugar_g": 5.0,
+                "sodium_mg": 279.9,
+                "serving": "3.01oz",
+                "sat_fat_g": 0.6,
+                "cholesterol_mg": 56.4,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "6912"
+            },
+            {
+              "name": "Quinoa Pilaf",
+              "station": "Harvest Kitchen",
+              "station_type": "main",
+              "dish_key": "ucla:quinoa-pilaf",
+              "nutrition": {
+                "kcal": 228.0,
+                "protein_g": 8.6,
+                "carbs_g": 39.4,
+                "fat_g": 4.0,
+                "fiber_g": 4.4,
+                "sugar_g": 0.3,
+                "sodium_mg": 6.3,
+                "serving": "4.45oz",
+                "sat_fat_g": 0.5,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "6915"
+            },
+            {
+              "name": "Espinacas con Garbanzos",
+              "station": "Harvest Kitchen",
+              "station_type": "main",
+              "dish_key": "ucla:espinacas-con-garbanzos",
+              "nutrition": {
+                "kcal": 101.0,
+                "protein_g": 3.9,
+                "carbs_g": 11.8,
+                "fat_g": 4.5,
+                "fiber_g": 3.3,
+                "sugar_g": 2.3,
+                "sodium_mg": 386.3,
+                "serving": "3.69oz",
+                "sat_fat_g": 0.3,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "lighter",
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "6785"
+            },
+            {
+              "name": "Boston Clam Chowder",
+              "station": "Harvest Kitchen",
+              "station_type": "main",
+              "dish_key": "ucla:boston-clam-chowder",
+              "nutrition": {
+                "kcal": 157.0,
+                "protein_g": 6.7,
+                "carbs_g": 14.0,
+                "fat_g": 7.7,
+                "fiber_g": 1.2,
+                "sugar_g": 1.9,
+                "sodium_mg": 1129.9,
+                "serving": "6oz",
+                "sat_fat_g": 4.9,
+                "cholesterol_mg": 33.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "fish",
+                "soy",
+                "shellfish",
+                "gluten",
+                "wheat",
+                "milk",
+                "egg",
+                "alcohol"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "108"
+            },
+            {
+              "name": "Broccoli Cheddar Soup",
+              "station": "Harvest Kitchen",
+              "station_type": "main",
+              "dish_key": "ucla:broccoli-cheddar-soup",
+              "nutrition": {
+                "kcal": 385.0,
+                "protein_g": 8.5,
+                "carbs_g": 13.8,
+                "fat_g": 31.7,
+                "fiber_g": 0.6,
+                "sugar_g": 4.3,
+                "sodium_mg": 545.2,
+                "serving": "6oz",
+                "sat_fat_g": 20.4,
+                "cholesterol_mg": 118.7,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "gluten",
+                "wheat",
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "lighter",
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "116"
+            },
+            {
+              "name": "Roasted Carrots",
+              "station": "Seasonal Sides",
+              "station_type": "side",
+              "dish_key": "ucla:roasted-carrots",
+              "nutrition": {
+                "kcal": 69.0,
+                "protein_g": 1.0,
+                "carbs_g": 10.4,
+                "fat_g": 2.9,
+                "fiber_g": 3.0,
+                "sugar_g": 5.1,
+                "sodium_mg": 126.8,
+                "serving": "3.91oz",
+                "sat_fat_g": 0.2,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "7339"
+            },
+            {
+              "name": "Roasted Broccoli w/ Garlic",
+              "station": "Seasonal Sides",
+              "station_type": "side",
+              "dish_key": "ucla:roasted-broccoli-w-garlic",
+              "nutrition": {
+                "kcal": 80.0,
+                "protein_g": 2.6,
+                "carbs_g": 5.2,
+                "fat_g": 6.4,
+                "fiber_g": 2.0,
+                "sugar_g": 1.2,
+                "sodium_mg": 176.3,
+                "serving": "3.24oz",
+                "sat_fat_g": 0.5,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "7335"
+            },
+            {
+              "name": "Pan Roasted Mushrooms with Onions",
+              "station": "Seasonal Sides",
+              "station_type": "side",
+              "dish_key": "ucla:pan-roasted-mushrooms-with-onions",
+              "nutrition": {
+                "kcal": 35.0,
+                "protein_g": 2.1,
+                "carbs_g": 4.4,
+                "fat_g": 1.5,
+                "fiber_g": 1.1,
+                "sugar_g": 2.0,
+                "sodium_mg": 107.3,
+                "serving": "2.8oz",
+                "sat_fat_g": 0.1,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "6903"
+            },
+            {
+              "name": "Ranch Dressing",
+              "station": "Field Greens Bar",
+              "station_type": "main",
+              "dish_key": "ucla:ranch-dressing",
+              "nutrition": {
+                "kcal": 112.0,
+                "protein_g": 0.4,
+                "carbs_g": 0.6,
+                "fat_g": 12.8,
+                "fiber_g": 0.0,
+                "sugar_g": 0.6,
+                "sodium_mg": 186.7,
+                "serving": "1.01oz",
+                "sat_fat_g": 2.2,
+                "cholesterol_mg": 11.1,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk",
+                "egg",
+                "soy"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "lighter",
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "3210"
+            },
+            {
+              "name": "Caesar Salad Dressing",
+              "station": "Field Greens Bar",
+              "station_type": "main",
+              "dish_key": "ucla:caesar-salad-dressing",
+              "nutrition": {
+                "kcal": 302.0,
+                "protein_g": 1.3,
+                "carbs_g": 0.9,
+                "fat_g": 34.8,
+                "fiber_g": 0.0,
+                "sugar_g": 0.4,
+                "sodium_mg": 254.2,
+                "serving": "2oz",
+                "sat_fat_g": 6.2,
+                "cholesterol_mg": 28.4,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "fish",
+                "soy",
+                "milk",
+                "egg"
+              ],
+              "diets": [],
+              "tags": [
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "112"
+            },
+            {
+              "name": "Grilled Rosemary Chicken Breast",
+              "station": "Field Greens Bar",
+              "station_type": "main",
+              "dish_key": "ucla:grilled-rosemary-chicken-breast",
+              "nutrition": {
+                "kcal": 165.0,
+                "protein_g": 26.1,
+                "carbs_g": 0.3,
+                "fat_g": 3.3,
+                "fiber_g": 0.1,
+                "sugar_g": 0.1,
+                "sodium_mg": 86.9,
+                "serving": "4oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 65.1,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [],
+              "tags": [
+                "high_protein",
+                "lighter"
+              ],
+              "carbon_kg": null,
+              "source_id": "142"
+            },
+            {
+              "name": "Salad Bar",
+              "station": "Field Greens Bar",
+              "station_type": "main",
+              "dish_key": "ucla:salad-bar",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "tree_nuts",
+                "milk",
+                "gluten",
+                "egg",
+                "wheat",
+                "fish",
+                "soy",
+                "shellfish",
+                "alcohol"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "5939"
+            },
+            {
+              "name": "Watermelon",
+              "station": "Market Salads & Fruit",
+              "station_type": "bar",
+              "dish_key": "ucla:watermelon",
+              "nutrition": {
+                "kcal": 9.0,
+                "protein_g": 0.2,
+                "carbs_g": 2.1,
+                "fat_g": 0.0,
+                "fiber_g": 0.1,
+                "sugar_g": 1.8,
+                "sodium_mg": 0.3,
+                "serving": "1oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "465"
+            },
+            {
+              "name": "Pineapple",
+              "station": "Market Salads & Fruit",
+              "station_type": "bar",
+              "dish_key": "ucla:pineapple",
+              "nutrition": {
+                "kcal": 15.0,
+                "protein_g": 0.1,
+                "carbs_g": 3.7,
+                "fat_g": 0.0,
+                "fiber_g": 0.4,
+                "sugar_g": 2.8,
+                "sodium_mg": 0.3,
+                "serving": "1oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "813"
+            },
+            {
+              "name": "Cantaloupe",
+              "station": "Market Salads & Fruit",
+              "station_type": "bar",
+              "dish_key": "ucla:cantaloupe",
+              "nutrition": {
+                "kcal": 10.0,
+                "protein_g": 0.2,
+                "carbs_g": 2.3,
+                "fat_g": 0.1,
+                "fiber_g": 0.2,
+                "sugar_g": 2.2,
+                "sodium_mg": 4.5,
+                "serving": "1oz",
+                "sat_fat_g": 0.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "463"
+            },
+            {
+              "name": "Twinkie Cake",
+              "station": "The Sweet Stop",
+              "station_type": "dessert",
+              "dish_key": "ucla:twinkie-cake",
+              "nutrition": {
+                "kcal": 315.0,
+                "protein_g": 2.9,
+                "carbs_g": 33.9,
+                "fat_g": 20.3,
+                "fiber_g": 0.7,
+                "sugar_g": 22.3,
+                "sodium_mg": 182.5,
+                "serving": "2.05oz",
+                "sat_fat_g": 5.0,
+                "cholesterol_mg": 22.8,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "gluten",
+                "peanuts",
+                "tree_nuts",
+                "wheat",
+                "sesame",
+                "milk",
+                "egg",
+                "alcohol"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "248"
+            },
+            {
+              "name": "Sugar Cookies",
+              "station": "The Sweet Stop",
+              "station_type": "dessert",
+              "dish_key": "ucla:sugar-cookies",
+              "nutrition": {
+                "kcal": 180.0,
+                "protein_g": 2.1,
+                "carbs_g": 19.0,
+                "fat_g": 10.7,
+                "fiber_g": 0.4,
+                "sugar_g": 7.8,
+                "sodium_mg": 17.0,
+                "serving": "1.3oz",
+                "sat_fat_g": 6.5,
+                "cholesterol_mg": 33.4,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "gluten",
+                "wheat",
+                "milk",
+                "egg",
+                "alcohol"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "302"
+            },
+            {
+              "name": "Cherry Almond Crumble Pie",
+              "station": "The Sweet Stop",
+              "station_type": "dessert",
+              "dish_key": "ucla:cherry-almond-crumble-pie",
+              "nutrition": {
+                "kcal": 226.0,
+                "protein_g": 3.5,
+                "carbs_g": 27.1,
+                "fat_g": 11.4,
+                "fiber_g": 2.0,
+                "sugar_g": 10.7,
+                "sodium_mg": 170.6,
+                "serving": "3.2oz",
+                "sat_fat_g": 3.0,
+                "cholesterol_mg": 0.0,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "gluten",
+                "peanuts",
+                "tree_nuts",
+                "wheat",
+                "milk",
+                "alcohol"
+              ],
+              "diets": [
+                "vegan"
+              ],
+              "tags": [
+                "vegan"
+              ],
+              "carbon_kg": null,
+              "source_id": "307"
+            },
+            {
+              "name": "Almond Fudge Bar",
+              "station": "The Sweet Stop",
+              "station_type": "dessert",
+              "dish_key": "ucla:almond-fudge-bar",
+              "nutrition": {
+                "kcal": 268.0,
+                "protein_g": 4.2,
+                "carbs_g": 38.3,
+                "fat_g": 13.8,
+                "fiber_g": 2.0,
+                "sugar_g": 28.3,
+                "sodium_mg": 19.7,
+                "serving": "2.26oz",
+                "sat_fat_g": 8.0,
+                "cholesterol_mg": 24.8,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "gluten",
+                "wheat",
+                "milk",
+                "egg",
+                "alcohol"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "312"
+            },
+            {
+              "name": "Chocolate Cream Mousse",
+              "station": "The Sweet Stop",
+              "station_type": "dessert",
+              "dish_key": "ucla:chocolate-cream-mousse",
+              "nutrition": {
+                "kcal": 413.0,
+                "protein_g": 3.7,
+                "carbs_g": 22.3,
+                "fat_g": 33.1,
+                "fiber_g": 2.0,
+                "sugar_g": 13.5,
+                "sodium_mg": 105.6,
+                "serving": "4.07oz",
+                "sat_fat_g": 22.0,
+                "cholesterol_mg": 129.8,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "milk"
+              ],
+              "diets": [],
+              "tags": [],
+              "carbon_kg": null,
+              "source_id": "4114"
+            },
+            {
+              "name": "Chocolate Tres Leches Cake",
+              "station": "The Sweet Stop",
+              "station_type": "dessert",
+              "dish_key": "ucla:chocolate-tres-leches-cake",
+              "nutrition": {
+                "kcal": 459.0,
+                "protein_g": 7.8,
+                "carbs_g": 50.8,
+                "fat_g": 24.4,
+                "fiber_g": 0.5,
+                "sugar_g": 39.3,
+                "sodium_mg": 287.6,
+                "serving": "5.16oz",
+                "sat_fat_g": 12.5,
+                "cholesterol_mg": 109.8,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "gluten",
+                "tree_nuts",
+                "wheat",
+                "sesame",
+                "milk",
+                "egg",
+                "alcohol"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "8570"
+            },
+            {
+              "name": "Yogurt Bar",
+              "station": "The Sweet Stop",
+              "station_type": "dessert",
+              "dish_key": "ucla:yogurt-bar",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "gluten",
+                "wheat",
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "9599"
+            },
+            {
+              "name": "Ice Cream & Frozen Yogurt Bar",
+              "station": "The Sweet Stop",
+              "station_type": "dessert",
+              "dish_key": "ucla:ice-cream-frozen-yogurt-bar",
+              "nutrition": {
+                "kcal": null,
+                "protein_g": null,
+                "carbs_g": null,
+                "fat_g": null,
+                "fiber_g": null,
+                "sugar_g": null,
+                "sodium_mg": null,
+                "serving": "",
+                "sat_fat_g": null,
+                "cholesterol_mg": null,
+                "calcium_mg": null,
+                "iron_mg": null,
+                "potassium_mg": null,
+                "vitamin_c_mg": null,
+                "vitamin_d_iu": null,
+                "vitamin_a_iu": null
+              },
+              "allergens": [
+                "soy",
+                "gluten",
+                "peanuts",
+                "wheat",
+                "milk"
+              ],
+              "diets": [
+                "vegetarian"
+              ],
+              "tags": [
+                "vegetarian"
+              ],
+              "carbon_kg": null,
+              "source_id": "9600"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
